@@ -60,6 +60,16 @@
   "image": "https://allowanyany.github.io/videos/2026-12-02-wannacry-the-ransomware-stopped-by-a-domain-name/thumb.jpg"
  },
  {
+  "slug": "2026-12-02-why-a-78-minute-crowdstrike-mistake-took-days-to-fix",
+  "title": "Why a 78-Minute CrowdStrike Mistake Took Days to Fix",
+  "date": "2026-12-02T05:58:41.542Z",
+  "url": "https://allowanyany.github.io/videos/2026-12-02-why-a-78-minute-crowdstrike-mistake-took-days-to-fix/",
+  "description": "On July 19, 2024, CrowdStrike sent a faulty content update to its Falcon security software on Windows.",
+  "youtubeId": "AeD4URVoiZw",
+  "formatLabel": "Deep dive",
+  "image": "https://allowanyany.github.io/videos/2026-12-02-why-a-78-minute-crowdstrike-mistake-took-days-to-fix/thumb.jpg"
+ },
+ {
   "slug": "2026-12-01-wp-rocket-flaw-why-updating-your-website-isnt-enough",
   "title": "WP Rocket Flaw: Why Updating Your Website Isn't Enough",
   "date": "2026-12-01T14:40:18.407Z",
