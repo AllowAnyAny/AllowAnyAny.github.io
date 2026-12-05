@@ -28,5 +28,15 @@
   "youtubeId": "XipgwiodCs8",
   "formatLabel": "Should you update?",
   "image": "https://allowanyany.github.io/videos/2026-12-03-whatsapp-is-forcing-iphone-updates-the-ios-version-you-need/thumb.jpg"
+ },
+ {
+  "slug": "2026-12-02-hpe-central-on-premises-25813-fixes-21-cves-but-not-all-of-them",
+  "title": "HPE Central On-Premises 2.5.8.13 fixes 21 CVEs, but not all of them",
+  "date": "2026-12-02T21:27:49.494Z",
+  "url": "https://allowanyany.github.io/videos/2026-12-02-hpe-central-on-premises-25813-fixes-21-cves-but-not-all-of-them/",
+  "description": "On December 1, 2026, HPE released Networking Central On-Premises 2.5.8.13 and bulletin HPESBNW05189, which covers 21 CVEs.",
+  "youtubeId": "o7PD1MlyRo8",
+  "formatLabel": "Exploited now",
+  "image": "https://allowanyany.github.io/videos/2026-12-02-hpe-central-on-premises-25813-fixes-21-cves-but-not-all-of-them/thumb.jpg"
  }
 ]
