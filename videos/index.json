@@ -78,5 +78,15 @@
   "youtubeId": "gUUg0kXBOoQ",
   "formatLabel": "Data breach",
   "image": "https://allowanyany.github.io/videos/2026-12-01-wp-rocket-flaw-why-updating-your-website-isnt-enough/thumb.jpg"
+ },
+ {
+  "slug": "2026-12-01-nginx2root-five-nginx-bugs-disabling-http2-covers-two",
+  "title": "NGINX2Root: Five nginx Bugs. Disabling HTTP/2 Covers Two.",
+  "date": "2026-12-01T14:00:00.000Z",
+  "url": "https://allowanyany.github.io/videos/2026-12-01-nginx2root-five-nginx-bugs-disabling-http2-covers-two/",
+  "description": "nginx 1.30.7 and 1.31.9 fixed the five memory-safety bugs covered in this video.",
+  "youtubeId": "mW0RoyNj284",
+  "formatLabel": "",
+  "image": "https://allowanyany.github.io/videos/2026-12-01-nginx2root-five-nginx-bugs-disabling-http2-covers-two/thumb.jpg"
  }
 ]
