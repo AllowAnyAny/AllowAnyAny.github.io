@@ -38,5 +38,15 @@
   "youtubeId": "o7PD1MlyRo8",
   "formatLabel": "Exploited now",
   "image": "https://allowanyany.github.io/videos/2026-12-02-hpe-central-on-premises-25813-fixes-21-cves-but-not-all-of-them/thumb.jpg"
+ },
+ {
+  "slug": "2026-12-02-rejetto-hfs-and-typo3-exploited-two-kev-bugs-two-different-fixes",
+  "title": "Rejetto HFS and TYPO3 Exploited: Two KEV Bugs, Two Different Fixes",
+  "date": "2026-12-02T20:01:16.682Z",
+  "url": "https://allowanyany.github.io/videos/2026-12-02-rejetto-hfs-and-typo3-exploited-two-kev-bugs-two-different-fixes/",
+  "description": "CISA added two exploited bugs to its KEV catalog on November 30, 2026.",
+  "youtubeId": "qjSpRymw2jk",
+  "formatLabel": "Exploited now",
+  "image": "https://allowanyany.github.io/videos/2026-12-02-rejetto-hfs-and-typo3-exploited-two-kev-bugs-two-different-fixes/thumb.jpg"
  }
 ]
