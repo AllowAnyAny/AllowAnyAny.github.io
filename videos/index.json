@@ -1,5 +1,15 @@
 [
  {
+  "slug": "2026-12-05-stuxnet-the-worm-that-told-operators-everything-was-fine",
+  "title": "Stuxnet: The Worm That Told Operators Everything Was Fine",
+  "date": "2026-12-05T06:06:33.753Z",
+  "url": "https://allowanyany.github.io/videos/2026-12-05-stuxnet-the-worm-that-told-operators-everything-was-fine/",
+  "description": "Stuxnet was a worm built to sabotage the uranium enrichment centrifuges at Iran's Natanz plant.",
+  "youtubeId": "LH0KrDxuMIE",
+  "formatLabel": "Deep dive",
+  "image": "https://allowanyany.github.io/videos/2026-12-05-stuxnet-the-worm-that-told-operators-everything-was-fine/thumb.jpg"
+ },
+ {
   "slug": "2026-12-04-solarwinds-18000-downloads-fewer-than-100-victims",
   "title": "SolarWinds: 18,000 Downloads, Fewer Than 100 Victims",
   "date": "2026-12-04T14:00:00.000Z",
