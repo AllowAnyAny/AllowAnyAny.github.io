@@ -58,5 +58,15 @@
   "youtubeId": "SzuXMxYPWqo",
   "formatLabel": "Deep dive",
   "image": "https://allowanyany.github.io/videos/2026-12-02-wannacry-the-ransomware-stopped-by-a-domain-name/thumb.jpg"
+ },
+ {
+  "slug": "2026-12-01-wp-rocket-flaw-why-updating-your-website-isnt-enough",
+  "title": "WP Rocket Flaw: Why Updating Your Website Isn't Enough",
+  "date": "2026-12-01T14:40:18.407Z",
+  "url": "https://allowanyany.github.io/videos/2026-12-01-wp-rocket-flaw-why-updating-your-website-isnt-enough/",
+  "description": "WP Rocket, a paid plugin that speeds up WordPress websites, has a critical flaw that attackers are actively trying to use.",
+  "youtubeId": "gUUg0kXBOoQ",
+  "formatLabel": "Data breach",
+  "image": "https://allowanyany.github.io/videos/2026-12-01-wp-rocket-flaw-why-updating-your-website-isnt-enough/thumb.jpg"
  }
 ]
