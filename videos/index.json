@@ -1,5 +1,15 @@
 [
  {
+  "slug": "2026-12-05-exploited-brotli-bug-find-the-decoder-you-didnt-know-you-ran",
+  "title": "Exploited Brotli bug: find the decoder you didn't know you ran",
+  "date": "2026-12-05T06:13:13.853Z",
+  "url": "https://allowanyany.github.io/videos/2026-12-05-exploited-brotli-bug-find-the-decoder-you-didnt-know-you-ran/",
+  "description": "A buffer overflow in Google Brotli's C decoder (1.0.3 through 1.2.0) is in CISA's Known Exploited Vulnerabilities catalog.",
+  "youtubeId": "vevNq9Vhgnc",
+  "formatLabel": "Exploited now",
+  "image": "https://allowanyany.github.io/videos/2026-12-05-exploited-brotli-bug-find-the-decoder-you-didnt-know-you-ran/thumb.jpg"
+ },
+ {
   "slug": "2026-12-05-stuxnet-the-worm-that-told-operators-everything-was-fine",
   "title": "Stuxnet: The Worm That Told Operators Everything Was Fine",
   "date": "2026-12-05T06:06:33.753Z",
