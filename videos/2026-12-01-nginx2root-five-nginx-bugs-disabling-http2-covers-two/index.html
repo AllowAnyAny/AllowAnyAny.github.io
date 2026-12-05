@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NGINX2Root: Five nginx Bugs. Disabling HTTP/2 Covers Two. | Allow Any Any</title>
+<meta name="description" content="nginx 1.30.7 and 1.31.9 fixed the five memory-safety bugs covered in this video.">
+<link rel="canonical" href="https://allowanyany.github.io/videos/2026-12-01-nginx2root-five-nginx-bugs-disabling-http2-covers-two/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="NGINX2Root: Five nginx Bugs. Disabling HTTP/2 Covers Two. | Allow Any Any">
+<meta property="og:description" content="nginx 1.30.7 and 1.31.9 fixed the five memory-safety bugs covered in this video.">
+<meta property="og:url" content="https://allowanyany.github.io/videos/2026-12-01-nginx2root-five-nginx-bugs-disabling-http2-covers-two/">
+<meta property="og:image" content="https://allowanyany.github.io/videos/2026-12-01-nginx2root-five-nginx-bugs-disabling-http2-covers-two/thumb.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/rss+xml" title="Allow Any Any" href="https://allowanyany.github.io/videos/feed.xml">
+<style>:root{--ink:#0F1D2E;--ink2:#16283D;--paper:#F7F5F0;--text:#1B2533;--soft:#5A6778;--amber:#FFB547;--rule:#E2DED5}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--text);font:18px/1.65 Georgia,'Iowan Old Style','Palatino Linotype',serif}
+a{color:#0E5DA8}a:hover{color:var(--ink)}
+.top{background:var(--ink);color:#EAF0F6;padding:14px 20px}.top a{color:#EAF0F6;text-decoration:none;font:700 17px/1 system-ui,'Segoe UI',sans-serif;letter-spacing:.01em}
+.top a span{color:var(--amber)}
+main{max-width:720px;margin:0 auto;padding:36px 20px 64px}
+.kicker{font:600 13px/1.4 system-ui,'Segoe UI',sans-serif;color:var(--soft)}
+h1{font:800 clamp(28px,4.6vw,42px)/1.15 system-ui,'Segoe UI',sans-serif;letter-spacing:-.01em;color:var(--ink);margin:8px 0 18px}
+h2{font:750 23px/1.3 system-ui,'Segoe UI',sans-serif;color:var(--ink);margin:38px 0 8px}
+.lede{font-size:21px;line-height:1.55;color:var(--ink)}
+.video{position:relative;padding-top:56.25%;margin:22px 0 8px;background:#000;border-radius:6px;overflow:hidden}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.watch{font:600 15px/1.4 system-ui,'Segoe UI',sans-serif}
+.sources{margin-top:42px;padding-top:18px;border-top:1px solid var(--rule);font:15px/1.55 system-ui,'Segoe UI',sans-serif}
+.sources ol{padding-left:22px}.sources li{margin:6px 0}.sources .pub{color:var(--soft)}
+.note{margin-top:28px;font:14px/1.5 system-ui,'Segoe UI',sans-serif;color:var(--soft)}
+.list{list-style:none;padding:0;margin:24px 0 0}.list li{display:grid;grid-template-columns:200px 1fr;gap:18px;padding:18px 0;border-top:1px solid var(--rule)}
+.list li.no-img{grid-template-columns:1fr}.list img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:4px;background:var(--ink2)}
+.list h3{font:750 20px/1.3 system-ui,'Segoe UI',sans-serif;margin:0 0 6px}.list h3 a{color:var(--ink);text-decoration:none}.list h3 a:hover{text-decoration:underline}
+.list p{margin:0;font-size:16px;color:var(--soft)}
+.links{display:grid;gap:10px;margin:24px 0 32px}.lnk{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:14px 18px;border:1px solid var(--rule);border-radius:10px;color:var(--ink);text-decoration:none;background:#fff}
+.lnk:hover{border-color:var(--ink)}.lnk b{font:750 19px/1.2 system-ui,'Segoe UI',sans-serif}.lnk span{color:var(--soft);font-size:15px}
+.latest{padding-left:20px}.latest li{margin:6px 0}
+@media (max-width:600px){.list li{grid-template-columns:1fr}body{font-size:17px}}</style>
+</head>
+<body>
+<header class="top"><a href="https://allowanyany.github.io/videos/">Allow Any Any <span>·</span> Articles</a></header>
+<main>
+<div class="kicker">Video · <time datetime="2026-12-01T14:00:00.000Z">December 1, 2026</time></div>
+<h1>NGINX2Root: Five nginx Bugs. Disabling HTTP/2 Covers Two.</h1>
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/mW0RoyNj284" title="NGINX2Root: Five nginx Bugs. Disabling HTTP/2 Covers Two." allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+<p class="watch"><a href="https://www.youtube.com/watch?v=mW0RoyNj284">Watch on YouTube</a></p>
+<h2>The exploit</h2>
+<p>A public exploit for an nginx HTTP/2 bug needs about 128 gigabytes of traffic. The demo took about two and a half minutes. That bug is one of five nginx flaws we&#39;re covering from the November 18 releases. You may run nginx in three places: servers you patch, Kubernetes ingress, and vendor appliances. The obvious stopgap, disabling HTTP/2, covers only two of the five. It also misses a separate bug, and for it, one ingress-nginx fork&#39;s pull request lists no mitigation short of patching. We&#39;ll come back to that one.</p>
+<p>Xint dates its report to F5 to October 16. The fixes, nginx 1.30.7 and 1.31.9, were out by the November 18 disclosure. Cisco published its advisory on November 20, then lowered its rating from Critical to High on the 23rd. As of November 30 that advisory is at version 1.7, and still Interim.</p>
+<h2>How the bugs work</h2>
+<p>Start with the flow-control bug, CVE-2026-123007. The input is HTTP/2 traffic from an unauthenticated client. It can push the flow control window past its allowed threshold. NVD says the potential result is a heap buffer overflow, typically followed by a worker segfault. The upstream commit shows the accounting problem. The old check compared a WINDOW_UPDATE increment with the maximum window minus the send window. It did not count queued frames. The new check subtracts those as well.</p>
+<p>Rapid7 demonstrated its proof of concept on a linux/amd64 Docker image of nginx 1.31.8, with HTTP/2 and TLS. Below about 300 megabits per second, it would likely time out. It depends on a specific x86-64 glibc memcpy routine, and probably would not work through HTTP/2 proxies. The result is code execution as the nginx worker; root has not been established.</p>
+<p>NVD says attackers can execute code on systems where ASLR is disabled, or where they can bypass it. Wiz says it confirmed this one with an ASLR bypass, on official 1.31.7 and 1.31.8 builds, and is not releasing its exploits. The root chain Xint describes needs a separate Linux kernel SCTP flaw. Per Tenable, that flaw had no CVE as of November 19.</p>
+<p>The other four are use-after-free bugs, and each needs its own check. The second HTTP/2 bug needs HTTP/2 clients, a proxied backend, and a worker running low on worker_connections. The HTTP/3 and mail proxy bugs need those features configured. The resolver bug involves the same name being resolved in subrequests. nginx.org gives each bug its own affected range. Flow control starts at 1.9.5. The mail proxy bug goes back to 0.5.33, so the single range in Cisco&#39;s summary, 1.9.5 to 1.31.8, does not describe all five. All five are fixed in stable 1.30.7 and mainline 1.31.9.</p>
+<h2>Exploitation status</h2>
+<p>None of the five was in CISA KEV at research time, and no source we found reports exploitation in the wild. We also found no dated telemetry for November 25 to 30, so treat that as an absence of reports. Cisco says it is aware of proof-of-concept code, but not of malicious use. EPSS puts the flow-control bug at 46.13 percent over 30 days, the highest of the five.</p>
+<p>How severe is this in practice? A score alone won&#39;t tell you. NVD scores the flow-control bug 9.2 on CVSS 4.0, while Cisco rates its advisory 8.1 on CVSS 3.1, a different CVSS version. Censys crashed nginx with the second HTTP/2 bug and the mail proxy bug, but achieved no code execution with any of them. BleepingComputer quoted researcher Florian Roth saying risk does not appear &quot;imminent&quot; for most deployments, because the flaws are exploitable in non-default configurations.</p>
+<h2>Kubernetes and Cisco</h2>
+<p>What counts as default depends on the build. Chainguard&#39;s ingress-nginx fork bundles nginx 1.27.1, and its pull request rates both HTTP/2 bugs as reachable by default. The HTTP/3 and resolver bugs need snippets, and the mail module is not compiled in. The pull request sets image tag v2.2.26; we did not confirm that image has shipped. The author did no runtime reproduction, and we did not verify other forks.</p>
+<p>Now the Cisco clock. ISE is listed as affected only on release 3.5, with Patch 5 due in December. Standalone NX-OS on Nexus 3000 and 9000 has targets from December to February, and Smart PHY is dated March 2027. Catalyst Center&#39;s fixed releases have no dates yet, and UCS Director&#39;s fix is still TBD. Cisco&#39;s not-affected list includes IOS XE, Nexus 9000 in ACI mode, and Secure Firewall ASA, FMC and FTD. IOS XR is unclear, because the two copies of the advisory we checked did not match. The advisory text we extracted also does not map the five bugs to products. So we cannot tell you whether the vulnerable feature is reachable on your box.</p>
+<h2>What to do</h2>
+<p>First, inventory nginx in those three groups. On open source nginx, go to 1.30.8 or 1.31.10, which also fix a later CPU-consumption flaw, then do a full restart or binary upgrade. On distro packages, check the security tracker per CVE, because Debian&#39;s flow-control fix in bookworm is still numbered 1.22.1. On NGINX Plus, read F5&#39;s advisory directly: Tenable reported no fix for R34 to R36, and we could not load F5&#39;s page.</p>
+<p>If you can&#39;t patch yet, disabling HTTP/2 is an interim step for the two HTTP/2 bugs. Here is what it misses. The same nginx releases also fixed an endless loop when reading request bodies over SSL. For its ingress-nginx fork, Chainguard&#39;s pull request rates that reachable by default over HTTP/1.x with TLS, says disabling HTTP/2 doesn&#39;t avoid it, and lists no mitigation short of patching.</p>
+<p>For the rest, remove HTTP/3 and QUIC listeners, and firewall or loopback-bind mail listeners. For the resolver bug, use a fixed upstream group instead of a request-derived proxy_pass, and disable mirror where you don&#39;t need it. Disabling mirror alone is not enough. Watch error logs for workers exiting on a signal, which CERT-EU calls a possible, not confirmed, sign of exploitation attempts.</p>
+<p>For Cisco, open the live advisory and follow the bug for your product. The header says no workarounds are available, and that any will appear in those bugs. The nginx steps above are not Cisco-published workarounds, so don&#39;t assume they apply. And don&#39;t run untrusted NGINX2Root repositories, because fakes were reported on day one.</p>
+<h2>The bigger picture</h2>
+<p>One nginx version number answers very little here. Exposure depends on which features are configured, and timing depends on who builds your copy. You can upgrade open source nginx today. For nginx inside an affected Cisco product, put Cisco&#39;s dates, where it gives them, in the change calendar as targets, and recheck the advisory.</p>
+<p>Check each feature, patch what you own, and track what you don&#39;t. Config it. Allow it. Subscribe for the next one.</p>
+<section class="sources"><h2>Sources</h2><ol><li><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-113425" rel="nofollow noopener">Structured vulnerability data</a> <span class="pub">(NVD / CISA KEV / FIRST EPSS)</span></li><li><a href="https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20nginx%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1" rel="nofollow noopener">Cisco Security Advisory: Vulnerabilities in nginx Affecting Cisco Products: November 2026</a> <span class="pub">(Cisco PSIRT)</span></li><li><a href="https://github.com/chainguard-forks/ingress-nginx/pull/69" rel="nofollow noopener">fix(nginx): backport CVE-2026-123007 (HTTP/2 window) by 8none1 · Pull Request #69 · chainguard-forks/ingress-nginx</a> <span class="pub">(GitHub)</span></li><li><a href="https://github.com/nginx/nginx/commit/b89c4100bf6762a45e4a6463eaf4b70368277c94" rel="nofollow noopener">HTTP/2: account for queued frames when validating WINDOW_UPDATE · nginx/nginx@b89c410</a> <span class="pub">(GitHub)</span></li></ol></section>
+<p class="note">This article is the script of the video. It was narrated with AI and every claim was checked against the sources above before publishing.</p>
+</main>
+</body>
+</html>
