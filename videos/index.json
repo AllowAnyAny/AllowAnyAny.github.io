@@ -1,5 +1,15 @@
 [
  {
+  "slug": "2026-12-06-classic-outlook-exploited-bug-yes-update-office-check-your-build",
+  "title": "Classic Outlook exploited bug: Yes, update Office. Check your build",
+  "date": "2026-12-06T01:41:59.243Z",
+  "url": "https://allowanyany.github.io/videos/2026-12-06-classic-outlook-exploited-bug-yes-update-office-check-your-build/",
+  "description": "Microsoft fixed an Outlook bug in the November 10, 2026 Office security updates, and attackers were already using it before the fix.",
+  "youtubeId": "uvM23q54bwI",
+  "formatLabel": "Should you update?",
+  "image": "https://allowanyany.github.io/videos/2026-12-06-classic-outlook-exploited-bug-yes-update-office-check-your-build/thumb.jpg"
+ },
+ {
   "slug": "2026-12-06-azure-center-for-sap-the-cvss-10-you-cant-patch-and-dont-need-to",
   "title": "Azure Center for SAP: The CVSS 10 You Can't Patch (and Don't Need To)",
   "date": "2026-12-06T01:25:01.877Z",
