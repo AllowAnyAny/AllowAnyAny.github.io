@@ -1,5 +1,15 @@
 [
  {
+  "slug": "2026-12-06-apple-calls-it-a-crash-nvd-says-sandbox-escape-same-chrome-bug",
+  "title": "Apple calls it a crash. NVD says sandbox escape. Same Chrome bug",
+  "date": "2026-12-06T00:00:00.000Z",
+  "url": "https://allowanyany.github.io/videos/2026-12-06-apple-calls-it-a-crash-nvd-says-sandbox-escape-same-chrome-bug/",
+  "description": "A Chrome flaw in ANGLE and the GPU code fails to validate untrusted input.",
+  "youtubeId": "vzE4EmMFYi0",
+  "formatLabel": "Exploited now",
+  "image": "https://allowanyany.github.io/videos/2026-12-06-apple-calls-it-a-crash-nvd-says-sandbox-escape-same-chrome-bug/thumb.jpg"
+ },
+ {
   "slug": "2026-12-05-acronis-says-downgrade-exploited-plugin-bug-plus-4-more-stories",
   "title": "Acronis says downgrade: exploited plugin bug, plus 4 more stories",
   "date": "2026-12-05T17:00:00.000Z",
