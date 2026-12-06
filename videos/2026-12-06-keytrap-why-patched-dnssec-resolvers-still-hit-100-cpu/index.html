@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KeyTrap: Why Patched DNSSEC Resolvers Still Hit 100% CPU | Allow Any Any</title>
+<meta name="description" content="KeyTrap is a denial-of-service flaw in the DNSSEC standard itself.">
+<link rel="canonical" href="https://allowanyany.github.io/videos/2026-12-06-keytrap-why-patched-dnssec-resolvers-still-hit-100-cpu/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="KeyTrap: Why Patched DNSSEC Resolvers Still Hit 100% CPU | Allow Any Any">
+<meta property="og:description" content="KeyTrap is a denial-of-service flaw in the DNSSEC standard itself.">
+<meta property="og:url" content="https://allowanyany.github.io/videos/2026-12-06-keytrap-why-patched-dnssec-resolvers-still-hit-100-cpu/">
+<meta property="og:image" content="https://allowanyany.github.io/videos/2026-12-06-keytrap-why-patched-dnssec-resolvers-still-hit-100-cpu/thumb.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/rss+xml" title="Allow Any Any" href="https://allowanyany.github.io/videos/feed.xml">
+<style>:root{--ink:#0F1D2E;--ink2:#16283D;--paper:#F7F5F0;--text:#1B2533;--soft:#5A6778;--amber:#FFB547;--rule:#E2DED5}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--text);font:18px/1.65 Georgia,'Iowan Old Style','Palatino Linotype',serif}
+a{color:#0E5DA8}a:hover{color:var(--ink)}
+.top{background:var(--ink);color:#EAF0F6;padding:14px 20px}.top a{color:#EAF0F6;text-decoration:none;font:700 17px/1 system-ui,'Segoe UI',sans-serif;letter-spacing:.01em}
+.top a span{color:var(--amber)}
+main{max-width:720px;margin:0 auto;padding:36px 20px 64px}
+.kicker{font:600 13px/1.4 system-ui,'Segoe UI',sans-serif;color:var(--soft)}
+h1{font:800 clamp(28px,4.6vw,42px)/1.15 system-ui,'Segoe UI',sans-serif;letter-spacing:-.01em;color:var(--ink);margin:8px 0 18px}
+h2{font:750 23px/1.3 system-ui,'Segoe UI',sans-serif;color:var(--ink);margin:38px 0 8px}
+.lede{font-size:21px;line-height:1.55;color:var(--ink)}
+.video{position:relative;padding-top:56.25%;margin:22px 0 8px;background:#000;border-radius:6px;overflow:hidden}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.watch{font:600 15px/1.4 system-ui,'Segoe UI',sans-serif}
+.sources{margin-top:42px;padding-top:18px;border-top:1px solid var(--rule);font:15px/1.55 system-ui,'Segoe UI',sans-serif}
+.sources ol{padding-left:22px}.sources li{margin:6px 0}.sources .pub{color:var(--soft)}
+.note{margin-top:28px;font:14px/1.5 system-ui,'Segoe UI',sans-serif;color:var(--soft)}
+.list{list-style:none;padding:0;margin:24px 0 0}.list li{display:grid;grid-template-columns:200px 1fr;gap:18px;padding:18px 0;border-top:1px solid var(--rule)}
+.list li.no-img{grid-template-columns:1fr}.list img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:4px;background:var(--ink2)}
+.list h3{font:750 20px/1.3 system-ui,'Segoe UI',sans-serif;margin:0 0 6px}.list h3 a{color:var(--ink);text-decoration:none}.list h3 a:hover{text-decoration:underline}
+.list p{margin:0;font-size:16px;color:var(--soft)}
+.links{display:grid;gap:10px;margin:24px 0 32px}.lnk{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:14px 18px;border:1px solid var(--rule);border-radius:10px;color:var(--ink);text-decoration:none;background:#fff}
+.lnk:hover{border-color:var(--ink)}.lnk b{font:750 19px/1.2 system-ui,'Segoe UI',sans-serif}.lnk span{color:var(--soft);font-size:15px}
+.latest{padding-left:20px}.latest li{margin:6px 0}
+@media (max-width:600px){.list li{grid-template-columns:1fr}body{font-size:17px}}</style>
+</head>
+<body>
+<header class="top"><a href="https://allowanyany.github.io/videos/">Allow Any Any <span>·</span> Articles</a></header>
+<main>
+<div class="kicker">Exploited now · <time datetime="2026-12-06T17:00:00.000Z">December 6, 2026</time></div>
+<h1>KeyTrap: Why Patched DNSSEC Resolvers Still Hit 100% CPU</h1>
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/QvQLazjjPag" title="KeyTrap: Why Patched DNSSEC Resolvers Still Hit 100% CPU" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+<p class="watch"><a href="https://www.youtube.com/watch?v=QvQLazjjPag">Watch on YouTube</a></p>
+<p class="lede">Patching KeyTrap doesn&#39;t eliminate it. One of its discoverers says a patched resolver still hits 100 percent CPU. It just keeps answering.</p>
+<h2>The bug</h2>
+<p>KeyTrap is CVE-2023-50387. It&#39;s a denial of service in DNSSEC validation, scored 7.5 on CVSS, with availability impact only. It affects recursive resolvers that have validation turned on. Vendor advisories cover BIND, Unbound and PowerDNS Recursor. NVD&#39;s CPE list names Windows Server and Red Hat Enterprise Linux. FIRST&#39;s EPSS model gives it a 99.99 percent chance of exploitation in the next 30 days. This series is called Exploited now. Hold that thought. Later we&#39;ll check what the sources actually confirm, and it&#39;s less than that number suggests.</p>
+<h2>Timeline</h2>
+<p>Researchers at ATHENE found it: Elias Heftrig, Haya Schulmann, Niklas Vogel and Michael Waidner. They disclosed privately on 2 November 2023. ISC sent early notification on 6 February 2024. Public disclosure and coordinated patches came on 13 February, and NVD published the next day. Before the patches, the researchers found the big public resolvers vulnerable, including Google Public DNS, Cloudflare 1.1.1.1, OpenDNS and Quad9. Vendor advisories went out the same day. Google told The Register it had rolled out a fix in coordination with the researchers.</p>
+<h2>How it works</h2>
+<p>The attacker publishes a zone with many DNSKEY and RRSIG records, using colliding key tags and colliding keys. They get your resolver to look up a name in that zone. The spec tells validators to use any cryptographic material they receive until validation succeeds. So the resolver tries every key against every signature, and that thread stops doing anything else.</p>
+<p>The paper reports a CPU instruction count spike of about two million times. A single response packet stalled resolvers for between 170 seconds and 16 hours, depending on the software. ATHENE&#39;s own page says about one minute to 16 hours. The exact range isn&#39;t settled. This isn&#39;t one vendor&#39;s coding mistake. The requirements go back to RFC 2535 from 1999 and carry into RFC 6781 and 6840. PowerDNS says so directly.</p>
+<p>For BIND 9, ISC lists 9.0.0 through 9.16.46, 9.18.0 through 9.18.22, and 9.19.0 through 9.19.20 as affected. The fixes are 9.16.48, 9.18.24 and 9.19.21. On the Preview Edition, the fixes are 9.16.48-S1 and 9.18.24-S1. ISC didn&#39;t assess anything older than 9.11.37. Unbound fixed it in 1.19.1, together with a related NSEC3 bug. PowerDNS Recursor is affected up to and including 4.8.5, 4.9.2 and 5.0.1. It&#39;s fixed in 4.8.6, 4.9.3 and 5.0.2.</p>
+<p>NVD also lists Windows Server 2008 R2, 2012 R2, 2016, 2019 and 2022, plus Red Hat Enterprise Linux 6 through 9. Microsoft has an MSRC entry for it. Our sources don&#39;t give KB or build numbers for Windows, so don&#39;t guess them.</p>
+<h2>Is it exploited?</h2>
+<p>Back to the 99.99 percent. EPSS is a prediction, not an observation. CISA had not added it to KEV at research time. ISC says it isn&#39;t aware of active exploits, and Google said there was no evidence of exploitation. No source names an actor, an incident or a first exploitation date. On scale: The Register puts DNSSEC-validating resolvers at about 31 percent of web clients as of December 2023. APNIC data cited by Akamai says about 30 percent globally. We found no published count of vulnerable resolvers still reachable.</p>
+<p>Two more caveats. Feedly lists a public GitHub proof of concept, but we haven&#39;t verified what it does. And one aggregator, Huntress, labels this remote code execution. Every primary source says CPU-exhaustion DoS, and PowerDNS rates the risk of system compromise as none.</p>
+<h2>What to do</h2>
+<p>First, list every recursive resolver that validates DNSSEC. Only validating resolvers are affected. Include the Windows Server boxes nobody has looked at in years. Then upgrade each one to the fixed versions. For Windows, confirm your build against Microsoft&#39;s MSRC entry. Now the catch from the opening. Haya Shulman says the patches break the standard, and the attack is hard to solve completely. Here&#39;s what she told The Register.</p>
+<p>So keep CPU and query latency alerts on your resolvers after patching. Don&#39;t turn off validation as your fix. ISC says that&#39;s not recommended and ATHENE discourages it. PowerDNS documents dnssec=off as an option, but warns that it affects clients that rely on validation. If you can&#39;t patch a box, ATHENE suggests forwarding its queries to a patched resolver.</p>
+<h2>The bigger picture</h2>
+<p>Look at what the fixes actually do. Unbound allows at most 4 key collisions. It treats an RRset as bogus after 8 failed validation attempts. More than 8 attempts per answer suspends validation, and the query errors out after 16 suspensions. These are budgets layered on top of the spec, not a correction to it. The researchers say fully removing the problem needs a revision of the DNSSEC standard.</p>
+<p>Patch your validating resolvers, keep validation on, and keep watching their CPU, because the patch limits the damage but doesn&#39;t remove the bug. Config it. Allow it. Subscribe for the next one.</p>
+<section class="sources"><h2>Sources</h2><ol><li><a href="https://nvd.nist.gov/vuln/detail/CVE-2023-50387" rel="nofollow noopener">Structured vulnerability data</a> <span class="pub">(NVD / CISA KEV / FIRST EPSS)</span></li><li><a href="https://nlnetlabs.nl/news/2024/Feb/13/unbound-1.19.1-released/" rel="nofollow noopener">News - Unbound 1.19.1 released</a> <span class="pub">(NLnet Labs)</span></li><li><a href="https://www.theregister.com/2024/02/13/dnssec_vulnerability_internet/" rel="nofollow noopener">DNSSEC vulnerability puts big chunk of the internet at risk</a> <span class="pub">(theregister)</span></li><li><a href="https://access.redhat.com/security/cve/CVE-2023-50387" rel="nofollow noopener">2023-50387 - Red Hat Customer Portal</a> <span class="pub">(access.redhat.com)</span></li><li><a href="https://docs.powerdns.com/recursor/security-advisories/powerdns-advisory-2024-01.html" rel="nofollow noopener">PowerDNS Security Advisory 2024-01: crafted DNSSEC records in a zone can lead to a denial of service in Recursor</a> <span class="pub">(docs.powerdns.com)</span></li><li><a href="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-50387" rel="nofollow noopener">CVE-2023-50387 MITRE: CVE-2023-50387 DNSSEC verification complexity can be exploited to exhaust CPU resources and stall DNS resolvers</a> <span class="pub">(Microsoft MSRC)</span></li></ol></section>
+<p class="note">This article is the script of the video. It was narrated with AI and every claim was checked against the sources above before publishing.</p>
+</main>
+</body>
+</html>
