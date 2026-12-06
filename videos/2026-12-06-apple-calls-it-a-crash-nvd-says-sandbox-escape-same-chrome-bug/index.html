@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Apple calls it a crash. NVD says sandbox escape. Same Chrome bug | Allow Any Any</title>
+<meta name="description" content="A Chrome flaw in ANGLE and the GPU code fails to validate untrusted input.">
+<link rel="canonical" href="https://allowanyany.github.io/videos/2026-12-06-apple-calls-it-a-crash-nvd-says-sandbox-escape-same-chrome-bug/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Apple calls it a crash. NVD says sandbox escape. Same Chrome bug | Allow Any Any">
+<meta property="og:description" content="A Chrome flaw in ANGLE and the GPU code fails to validate untrusted input.">
+<meta property="og:url" content="https://allowanyany.github.io/videos/2026-12-06-apple-calls-it-a-crash-nvd-says-sandbox-escape-same-chrome-bug/">
+<meta property="og:image" content="https://allowanyany.github.io/videos/2026-12-06-apple-calls-it-a-crash-nvd-says-sandbox-escape-same-chrome-bug/thumb.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/rss+xml" title="Allow Any Any" href="https://allowanyany.github.io/videos/feed.xml">
+<style>:root{--ink:#0F1D2E;--ink2:#16283D;--paper:#F7F5F0;--text:#1B2533;--soft:#5A6778;--amber:#FFB547;--rule:#E2DED5}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--text);font:18px/1.65 Georgia,'Iowan Old Style','Palatino Linotype',serif}
+a{color:#0E5DA8}a:hover{color:var(--ink)}
+.top{background:var(--ink);color:#EAF0F6;padding:14px 20px}.top a{color:#EAF0F6;text-decoration:none;font:700 17px/1 system-ui,'Segoe UI',sans-serif;letter-spacing:.01em}
+.top a span{color:var(--amber)}
+main{max-width:720px;margin:0 auto;padding:36px 20px 64px}
+.kicker{font:600 13px/1.4 system-ui,'Segoe UI',sans-serif;color:var(--soft)}
+h1{font:800 clamp(28px,4.6vw,42px)/1.15 system-ui,'Segoe UI',sans-serif;letter-spacing:-.01em;color:var(--ink);margin:8px 0 18px}
+h2{font:750 23px/1.3 system-ui,'Segoe UI',sans-serif;color:var(--ink);margin:38px 0 8px}
+.lede{font-size:21px;line-height:1.55;color:var(--ink)}
+.video{position:relative;padding-top:56.25%;margin:22px 0 8px;background:#000;border-radius:6px;overflow:hidden}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.watch{font:600 15px/1.4 system-ui,'Segoe UI',sans-serif}
+.sources{margin-top:42px;padding-top:18px;border-top:1px solid var(--rule);font:15px/1.55 system-ui,'Segoe UI',sans-serif}
+.sources ol{padding-left:22px}.sources li{margin:6px 0}.sources .pub{color:var(--soft)}
+.note{margin-top:28px;font:14px/1.5 system-ui,'Segoe UI',sans-serif;color:var(--soft)}
+.list{list-style:none;padding:0;margin:24px 0 0}.list li{display:grid;grid-template-columns:200px 1fr;gap:18px;padding:18px 0;border-top:1px solid var(--rule)}
+.list li.no-img{grid-template-columns:1fr}.list img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:4px;background:var(--ink2)}
+.list h3{font:750 20px/1.3 system-ui,'Segoe UI',sans-serif;margin:0 0 6px}.list h3 a{color:var(--ink);text-decoration:none}.list h3 a:hover{text-decoration:underline}
+.list p{margin:0;font-size:16px;color:var(--soft)}
+.links{display:grid;gap:10px;margin:24px 0 32px}.lnk{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:14px 18px;border:1px solid var(--rule);border-radius:10px;color:var(--ink);text-decoration:none;background:#fff}
+.lnk:hover{border-color:var(--ink)}.lnk b{font:750 19px/1.2 system-ui,'Segoe UI',sans-serif}.lnk span{color:var(--soft);font-size:15px}
+.latest{padding-left:20px}.latest li{margin:6px 0}
+@media (max-width:600px){.list li{grid-template-columns:1fr}body{font-size:17px}}</style>
+</head>
+<body>
+<header class="top"><a href="https://allowanyany.github.io/videos/">Allow Any Any <span>·</span> Articles</a></header>
+<main>
+<div class="kicker">Exploited now · <time datetime="2026-12-06T00:00:00.000Z">December 5, 2026</time></div>
+<h1>Apple calls it a crash. NVD says sandbox escape. Same Chrome bug</h1>
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/vzE4EmMFYi0" title="Apple calls it a crash. NVD says sandbox escape. Same Chrome bug" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+<p class="watch"><a href="https://www.youtube.com/watch?v=vzE4EmMFYi0">Watch on YouTube</a></p>
+<h2>The bug</h2>
+<p>NVD says this Chrome bug could allow a potential sandbox escape. Apple&#39;s advisory for the same CVE says Safari may crash. Don&#39;t let &quot;crash&quot; set your patch priority. The bug is CVE-2025-6558, an input validation flaw in the ANGLE and GPU code in Google Chrome. Google says an exploit exists in the wild, and CISA lists it as known exploited. Because it sits in shared open-source code, it was also fixed in Edge and across Apple&#39;s WebKit platforms. Later on, I&#39;ll show you a GitHub repo that calls itself a confirmed proof of concept, and explain why you should treat it as suspicious.</p>
+<h2>What happened</h2>
+<p>Here&#39;s the sequence. Clément Lecigne and Vlad Stolyarov of Google&#39;s Threat Analysis Group reported it on June 23, 2025. Google shipped the fix on July 15, twenty-two days later. CISA added it to the Known Exploited Vulnerabilities catalog on July 22, with a federal remediation deadline of August 12. The exploitation claim comes from Google itself, as quoted by SecurityWeek. Google shared no details of the attacks. BleepingComputer counted it as the fifth actively exploited Chrome flaw fixed in 2025. This is a July 2025 bug, and we&#39;re covering it now because, as of December 4, 2026, its EPSS score ranks in the 97th percentile.</p>
+<h2>How it works</h2>
+<p>Here&#39;s what&#39;s public about the mechanism. The input is a crafted HTML page. ANGLE and the GPU code don&#39;t properly validate that untrusted input, and NVD classes it as CWE-20. According to NVD, a remote attacker could then potentially escape the browser sandbox. The CVSS 3.1 base score is 8.8, which is high. It has a network vector, low complexity and needs no privileges, but it does require user interaction, so someone has to load the page. At the time of the July 2025 coverage, Google hadn&#39;t published technical details of the escape. Our searches didn&#39;t confirm any detailed root-cause write-up or working public exploit chain.</p>
+<p>Here&#39;s Apple&#39;s version. Apple fixed it in WebKit, Bugzilla 296459, and credits the same two TAG researchers. Its impact line says only that maliciously crafted web content may cause an unexpected Safari crash. NVD calls it a potential sandbox escape, so base your triage on NVD&#39;s description and the KEV listing, not on Apple&#39;s wording.</p>
+<h2>Fixed versions</h2>
+<p>Browsers first. Chrome is fixed in 138.0.7204.157 or .158 on Windows and macOS, and in 138.0.7204.157 on Linux. Edge gets its own fix in Edge Stable 138.0.3351.95. In that release, Microsoft noted that the Chromium team had reported an exploit in the wild. Apple&#39;s fixes each come through their own update path. Safari 18.6 covers macOS Ventura and Sonoma, and macOS Sequoia is fixed in 15.6. iOS and iPadOS are fixed in 18.6. iPadOS 17.7.9 covers the iPad Pro 12.9-inch second generation, the iPad Pro 10.5-inch and the iPad sixth generation. Then there&#39;s watchOS 11.6, visionOS 2.6 and tvOS 18.6.</p>
+<h2>Who&#39;s behind it</h2>
+<p>On impact, most of the answers weren&#39;t found in our sources. Google hasn&#39;t said who exploited this, who they targeted, or why. Help Net Security suggested state-sponsored actors or mercenary spyware vendors, but that&#39;s the outlet&#39;s own inference from TAG being the reporter, not an attribution. June 23 is the report date, not the start of exploitation, and The Hacker News reported no evidence that anyone used it against Apple users.</p>
+<p>Seventeen months later, EPSS still puts the chance of exploitation in the next 30 days at 17.87 percent. That&#39;s the 97th percentile, as of December 4, 2026. CISA lists ransomware use as unknown. Our sources found no count of exposed or vulnerable systems. Now, the GitHub repos I promised. The DevBuiHieu repo exercises WebGL2 transform feedback, and an automated reading of the file says it doesn&#39;t escape the sandbox. That file wasn&#39;t executed, and its so-called leak only reads back a value the script wrote itself. The gmh5225 repo calls itself a confirmed proof of concept, but it shows only a README with no exploit code. Its Exploit section is just a bit.ly link we didn&#39;t follow. Treat it as a suspected lure, and warn your red team and help desk.</p>
+<h2>What to do</h2>
+<p>Start with the endpoints. In Chrome, open chrome://settings/help, let the check finish, and restart the browser. Don&#39;t skip the restart. Our sources name no workaround other than updating. Then move to the fleet. Query Chrome and Edge versions separately, because they come from different vendors with different fixed version numbers. Check Macs for Sequoia 15.6, or for Safari 18.6 on Ventura and Sonoma. Flag any device stuck on iOS 16 or 15, since our sources found no confirmed backport. NVD also lists Debian 11 as affected, so for Debian 11 hosts that run a browser, check Debian&#39;s security advisories for a fixed package.</p>
+<h2>Bigger picture</h2>
+<p>This is one bug with many patch surfaces. Google, Microsoft and Apple each shipped the fix with their own version numbers, and Apple&#39;s description of the impact differs from NVD&#39;s. The slowest of those paths sets your exposure, not the fastest. With EPSS still at the 97th percentile, this belongs in recurring compliance checks, not a one-off ticket.</p>
+<p>Patch every Chromium and WebKit surface you own, and triage this as a potential sandbox escape, not just a crash. Config it. Allow it. Subscribe for the next one.</p>
+<section class="sources"><h2>Sources</h2><ol><li><a href="https://nvd.nist.gov/vuln/detail/CVE-2025-6558" rel="nofollow noopener">Structured vulnerability data</a> <span class="pub">(NVD / CISA KEV / FIRST EPSS)</span></li><li><a href="http://seclists.org/fulldisclosure/2025/Aug/0" rel="nofollow noopener">Full Disclosure: APPLE-SA-07-30-2025-1 Safari 18.6</a> <span class="pub">(seclists.org)</span></li><li><a href="http://seclists.org/fulldisclosure/2025/Jul/30" rel="nofollow noopener">APPLE-SA-07-29-2025-1 iOS 18.6 and iPadOS 18.6</a> <span class="pub">(seclists.org)</span></li><li><a href="http://seclists.org/fulldisclosure/2025/Jul/32" rel="nofollow noopener">Full Disclosure: APPLE-SA-07-29-2025-3 macOS Sequoia 15.6</a> <span class="pub">(seclists.org)</span></li><li><a href="http://seclists.org/fulldisclosure/2025/Jul/35" rel="nofollow noopener">Full Disclosure: APPLE-SA-07-29-2025-6 watchOS 11.6</a> <span class="pub">(seclists.org)</span></li><li><a href="http://seclists.org/fulldisclosure/2025/Jul/37" rel="nofollow noopener">Full Disclosure: APPLE-SA-07-29-2025-8 visionOS 2.6</a> <span class="pub">(seclists.org)</span></li><li><a href="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-6558" rel="nofollow noopener">Chromium: CVE-2025-6558 Incorrect validation of untrusted input in ANGLE and GPU</a> <span class="pub">(Microsoft MSRC)</span></li></ol></section>
+<p class="note">This article is the script of the video. It was narrated with AI and every claim was checked against the sources above before publishing.</p>
+</main>
+</body>
+</html>
