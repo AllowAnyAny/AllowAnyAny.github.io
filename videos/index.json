@@ -1,5 +1,15 @@
 [
  {
+  "slug": "2026-12-06-equifax-2017-the-patch-notice-that-missed-its-target",
+  "title": "Equifax 2017: The Patch Notice That Missed Its Target",
+  "date": "2026-12-06T08:52:21.945Z",
+  "url": "https://allowanyany.github.io/videos/2026-12-06-equifax-2017-the-patch-notice-that-missed-its-target/",
+  "description": "In March 2017, Apache fixed a critical bug in its Struts web framework, and Equifax was warned within days.",
+  "youtubeId": "j2IDypR93ME",
+  "formatLabel": "Deep dive",
+  "image": "https://allowanyany.github.io/videos/2026-12-06-equifax-2017-the-patch-notice-that-missed-its-target/thumb.jpg"
+ },
+ {
   "slug": "2026-12-06-the-xz-backdoor-two-years-of-patience-undone-by-half-a-second",
   "title": "The xz Backdoor: Two Years of Patience, Undone by Half a Second",
   "date": "2026-12-06T08:04:25.230Z",
@@ -8,16 +18,6 @@
   "youtubeId": "r2ey1X64Ne4",
   "formatLabel": "Deep dive",
   "image": "https://allowanyany.github.io/videos/2026-12-06-the-xz-backdoor-two-years-of-patience-undone-by-half-a-second/thumb.jpg"
- },
- {
-  "slug": "2026-12-06-equifax-2017-the-patch-notice-that-missed-its-target",
-  "title": "Equifax 2017: The Patch Notice That Missed Its Target",
-  "date": "2026-12-06T02:51:17.877Z",
-  "url": "https://allowanyany.github.io/videos/2026-12-06-equifax-2017-the-patch-notice-that-missed-its-target/",
-  "description": "In March 2017, Apache fixed a critical bug in its Struts web framework, and Equifax was warned within days.",
-  "youtubeId": "jtnAp5yjwwo",
-  "formatLabel": "Deep dive",
-  "image": "https://allowanyany.github.io/videos/2026-12-06-equifax-2017-the-patch-notice-that-missed-its-target/thumb.jpg"
  },
  {
   "slug": "2026-12-06-classic-outlook-exploited-bug-yes-update-office-check-your-build",
