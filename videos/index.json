@@ -1,5 +1,15 @@
 [
  {
+  "slug": "2026-12-06-keytrap-why-patched-dnssec-resolvers-still-hit-100-cpu",
+  "title": "KeyTrap: Why Patched DNSSEC Resolvers Still Hit 100% CPU",
+  "date": "2026-12-06T17:00:00.000Z",
+  "url": "https://allowanyany.github.io/videos/2026-12-06-keytrap-why-patched-dnssec-resolvers-still-hit-100-cpu/",
+  "description": "KeyTrap is a denial-of-service flaw in the DNSSEC standard itself.",
+  "youtubeId": "QvQLazjjPag",
+  "formatLabel": "Exploited now",
+  "image": "https://allowanyany.github.io/videos/2026-12-06-keytrap-why-patched-dnssec-resolvers-still-hit-100-cpu/thumb.jpg"
+ },
+ {
   "slug": "2026-12-06-colonial-pipeline-the-pumps-worked-the-pipeline-stopped-anyway",
   "title": "Colonial Pipeline: The Pumps Worked. The Pipeline Stopped Anyway.",
   "date": "2026-12-06T14:00:00.000Z",
