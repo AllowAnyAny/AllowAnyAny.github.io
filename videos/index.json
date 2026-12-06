@@ -1,5 +1,15 @@
 [
  {
+  "slug": "2026-12-05-acronis-says-downgrade-exploited-plugin-bug-plus-4-more-stories",
+  "title": "Acronis says downgrade: exploited plugin bug, plus 4 more stories",
+  "date": "2026-12-06T09:38:41.928Z",
+  "url": "https://allowanyany.github.io/videos/2026-12-05-acronis-says-downgrade-exploited-plugin-bug-plus-4-more-stories/",
+  "description": "Attackers are exploiting a new flaw in the Acronis Backup plugin for cPanel and WHM.",
+  "youtubeId": "HHYvLfkqxUg",
+  "formatLabel": "Week in review",
+  "image": "https://allowanyany.github.io/videos/2026-12-05-acronis-says-downgrade-exploited-plugin-bug-plus-4-more-stories/thumb.jpg"
+ },
+ {
   "slug": "2026-12-06-equifax-2017-the-patch-notice-that-missed-its-target",
   "title": "Equifax 2017: The Patch Notice That Missed Its Target",
   "date": "2026-12-06T08:52:21.945Z",
@@ -48,16 +58,6 @@
   "youtubeId": "vzE4EmMFYi0",
   "formatLabel": "Exploited now",
   "image": "https://allowanyany.github.io/videos/2026-12-06-apple-calls-it-a-crash-nvd-says-sandbox-escape-same-chrome-bug/thumb.jpg"
- },
- {
-  "slug": "2026-12-05-acronis-says-downgrade-exploited-plugin-bug-plus-4-more-stories",
-  "title": "Acronis says downgrade: exploited plugin bug, plus 4 more stories",
-  "date": "2026-12-05T17:00:00.000Z",
-  "url": "https://allowanyany.github.io/videos/2026-12-05-acronis-says-downgrade-exploited-plugin-bug-plus-4-more-stories/",
-  "description": "Attackers are exploiting a new flaw in the Acronis Backup plugin for cPanel and WHM.",
-  "youtubeId": "Kwczby7cVFM",
-  "formatLabel": "Week in review",
-  "image": "https://allowanyany.github.io/videos/2026-12-05-acronis-says-downgrade-exploited-plugin-bug-plus-4-more-stories/thumb.jpg"
  },
  {
   "slug": "2026-12-05-android-17-december-update-install-it-no-need-to-rush",
