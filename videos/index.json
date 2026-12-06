@@ -1,5 +1,15 @@
 [
  {
+  "slug": "2026-12-06-the-xz-backdoor-two-years-of-patience-undone-by-half-a-second",
+  "title": "The xz Backdoor: Two Years of Patience, Undone by Half a Second",
+  "date": "2026-12-06T01:56:02.421Z",
+  "url": "https://allowanyany.github.io/videos/2026-12-06-the-xz-backdoor-two-years-of-patience-undone-by-half-a-second/",
+  "description": "For more than two years, someone calling themselves \"Jia Tan\" sent polite patches to XZ Utils.",
+  "youtubeId": "8eRKMLievQ8",
+  "formatLabel": "Deep dive",
+  "image": "https://allowanyany.github.io/videos/2026-12-06-the-xz-backdoor-two-years-of-patience-undone-by-half-a-second/thumb.jpg"
+ },
+ {
   "slug": "2026-12-06-classic-outlook-exploited-bug-yes-update-office-check-your-build",
   "title": "Classic Outlook exploited bug: Yes, update Office. Check your build",
   "date": "2026-12-06T01:41:59.243Z",
