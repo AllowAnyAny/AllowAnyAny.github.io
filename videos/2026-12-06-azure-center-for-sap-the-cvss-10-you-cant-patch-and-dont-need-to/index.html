@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Azure Center for SAP: The CVSS 10 You Can&#39;t Patch (and Don&#39;t Need To) | Allow Any Any</title>
+<meta name="description" content="Microsoft disclosed a CVSS 10.0 incorrect-authorization flaw in Azure Center for SAP Solutions.">
+<link rel="canonical" href="https://allowanyany.github.io/videos/2026-12-06-azure-center-for-sap-the-cvss-10-you-cant-patch-and-dont-need-to/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Azure Center for SAP: The CVSS 10 You Can&#39;t Patch (and Don&#39;t Need To) | Allow Any Any">
+<meta property="og:description" content="Microsoft disclosed a CVSS 10.0 incorrect-authorization flaw in Azure Center for SAP Solutions.">
+<meta property="og:url" content="https://allowanyany.github.io/videos/2026-12-06-azure-center-for-sap-the-cvss-10-you-cant-patch-and-dont-need-to/">
+<meta property="og:image" content="https://allowanyany.github.io/videos/2026-12-06-azure-center-for-sap-the-cvss-10-you-cant-patch-and-dont-need-to/thumb.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/rss+xml" title="Allow Any Any" href="https://allowanyany.github.io/videos/feed.xml">
+<style>:root{--ink:#0F1D2E;--ink2:#16283D;--paper:#F7F5F0;--text:#1B2533;--soft:#5A6778;--amber:#FFB547;--rule:#E2DED5}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--text);font:18px/1.65 Georgia,'Iowan Old Style','Palatino Linotype',serif}
+a{color:#0E5DA8}a:hover{color:var(--ink)}
+.top{background:var(--ink);color:#EAF0F6;padding:14px 20px}.top a{color:#EAF0F6;text-decoration:none;font:700 17px/1 system-ui,'Segoe UI',sans-serif;letter-spacing:.01em}
+.top a span{color:var(--amber)}
+main{max-width:720px;margin:0 auto;padding:36px 20px 64px}
+.kicker{font:600 13px/1.4 system-ui,'Segoe UI',sans-serif;color:var(--soft)}
+h1{font:800 clamp(28px,4.6vw,42px)/1.15 system-ui,'Segoe UI',sans-serif;letter-spacing:-.01em;color:var(--ink);margin:8px 0 18px}
+h2{font:750 23px/1.3 system-ui,'Segoe UI',sans-serif;color:var(--ink);margin:38px 0 8px}
+.lede{font-size:21px;line-height:1.55;color:var(--ink)}
+.video{position:relative;padding-top:56.25%;margin:22px 0 8px;background:#000;border-radius:6px;overflow:hidden}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.watch{font:600 15px/1.4 system-ui,'Segoe UI',sans-serif}
+.sources{margin-top:42px;padding-top:18px;border-top:1px solid var(--rule);font:15px/1.55 system-ui,'Segoe UI',sans-serif}
+.sources ol{padding-left:22px}.sources li{margin:6px 0}.sources .pub{color:var(--soft)}
+.note{margin-top:28px;font:14px/1.5 system-ui,'Segoe UI',sans-serif;color:var(--soft)}
+.list{list-style:none;padding:0;margin:24px 0 0}.list li{display:grid;grid-template-columns:200px 1fr;gap:18px;padding:18px 0;border-top:1px solid var(--rule)}
+.list li.no-img{grid-template-columns:1fr}.list img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:4px;background:var(--ink2)}
+.list h3{font:750 20px/1.3 system-ui,'Segoe UI',sans-serif;margin:0 0 6px}.list h3 a{color:var(--ink);text-decoration:none}.list h3 a:hover{text-decoration:underline}
+.list p{margin:0;font-size:16px;color:var(--soft)}
+.links{display:grid;gap:10px;margin:24px 0 32px}.lnk{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:14px 18px;border:1px solid var(--rule);border-radius:10px;color:var(--ink);text-decoration:none;background:#fff}
+.lnk:hover{border-color:var(--ink)}.lnk b{font:750 19px/1.2 system-ui,'Segoe UI',sans-serif}.lnk span{color:var(--soft);font-size:15px}
+.latest{padding-left:20px}.latest li{margin:6px 0}
+@media (max-width:600px){.list li{grid-template-columns:1fr}body{font-size:17px}}</style>
+</head>
+<body>
+<header class="top"><a href="https://allowanyany.github.io/videos/">Allow Any Any <span>·</span> Articles</a></header>
+<main>
+<div class="kicker">Exploited now · <time datetime="2026-12-06T01:25:01.877Z">December 5, 2026</time></div>
+<h1>Azure Center for SAP: The CVSS 10 You Can&#39;t Patch (and Don&#39;t Need To)</h1>
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/Vh0yOcx6ETo" title="Azure Center for SAP: The CVSS 10 You Can&#39;t Patch (and Don&#39;t Need To)" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+<p class="watch"><a href="https://www.youtube.com/watch?v=Vh0yOcx6ETo">Watch on YouTube</a></p>
+<h2>The bug</h2>
+<p>A perfect 10.0 RCE in Azure Center for SAP Solutions. No fixed version, no workaround, no update link. Microsoft&#39;s reason: it&#39;s already fully mitigated. Azure Center for SAP Solutions is the Azure service for deploying and managing SAP systems, including registering ones you already run. Microsoft Learn now calls it Azure Workload Center for SAP. If you run SAP on Azure, this score may be showing up in your feeds. And at least one feed is telling you to apply an update that does not exist. We&#39;ll get to that.</p>
+<p>First, a correction. This episode is filed as exploited now, and the evidence doesn&#39;t support that. Microsoft&#39;s advisory data marks it exploited: No, and publicly disclosed: No. No source we reviewed reports in-the-wild exploitation, a start date or an actor. For the record, it&#39;s CVE-2026-133300, incorrect authorization, CWE-863. As of our research it is not in CISA&#39;s Known Exploited Vulnerabilities catalog.</p>
+<h2>Timeline</h2>
+<p>The timeline is short. The CVE ID was reserved on November 19. That&#39;s a reservation date, not a discovery date. Microsoft released the advisory on December 3 at 8 a.m. Pacific. The CVE record went public at 23:20 UTC that day. NVD published it on December 4, and it&#39;s still awaiting analysis there. The MSRC entry has a single revision, and the record credits no finder.</p>
+<h2>Mechanism</h2>
+<p>The CVSS 3.1 base score is 10.0, critical. The scorer is Microsoft. Read the vector. Network attack vector, low complexity, no privileges, no user interaction. Scope changed, so the impact reaches beyond the vulnerable component. High confidentiality, integrity and availability impact. In plain terms: an unauthorized attacker, over the network, getting code execution.</p>
+<p>Which versions are affected? The CVE record says all versions, with no build breakdown. There&#39;s no build on your side to check. The product is tagged as an exclusively hosted service, and Microsoft says the fix is already in place on its side. The advisory names no fixed version and no workaround. Beyond that, the mechanism is undisclosed. Microsoft names the weakness class and nothing more. It doesn&#39;t say which component, which input or which authorization check failed. It gives no date for when the mitigation went in. Nothing we found says whether any customer was affected before then.</p>
+<h2>Exploitation status</h2>
+<p>The temporal score is the more useful number here: 8.7. The temporal metrics read: exploit maturity, unproven. Remediation level, official fix. Report confidence, confirmed. Microsoft&#39;s FAQ says the vulnerability has already been fully mitigated by Microsoft. Users of the service need take no action. The customer action required field is false. Microsoft says it published the CVE for transparency.</p>
+<p>Independent checks agree. OffSeq Radar reports no KEV listing, no public Metasploit or Exploit-DB exploit, no nuclei template, and no attack traffic on its own sensors. It also warns that missing evidence is not proof of safety, and that&#39;s the right caveat. A search for public proof-of-concept code found nothing specific to this CVE. The KEV catalog release we checked came out before the CVE record was published, and we only read part of it. Secondary trackers say it isn&#39;t listed. We found no exposure measurement in our searches, so we have no instance counts.</p>
+<h2>Coverage got it wrong</h2>
+<p>Now, the update that doesn&#39;t exist. Aggregator ZeroHour told readers to apply Microsoft&#39;s update and said no workaround is provided. That contradicts Microsoft&#39;s statement that customers need take no action. Its GitHub PoCs link is just a generic search. Separately, a GitHub tracker issue titled six new critical slash exploited vulnerabilities lists this flaw at 10.0. That page doesn&#39;t mark this one as exploited. Put those two together and a cloud bug Microsoft already mitigated can end up as an emergency change ticket.</p>
+<h2>What to do</h2>
+<p>So, Monday morning. One: don&#39;t open an emergency patch window. There&#39;s no update or workaround to apply. Two: if a scanner, feed or ticket says to patch this, close it and cite Microsoft&#39;s fields, exploited No and customer action required false, plus the CVE record&#39;s exclusively-hosted-service tag. Three: watch the MSRC revision history. It was at version one when we checked on December 4. Four, optionally: one outlet suggests reviewing your Azure SAP configurations. That&#39;s the outlet&#39;s advice, not Microsoft&#39;s.</p>
+<h2>Bigger picture</h2>
+<p>The general lesson is how to read a cloud CVE. The base score says how bad the bug was. It says nothing about whether you have work to do. For hosted services, check four things before the score: the exploited flag, customer action required, the temporal exploit and remediation metrics, and the hosted-service tag. Disclosing fixes like this is useful, but your tooling has to separate them from on-prem patches.</p>
+<p>One question stays open: whether anyone used this flaw before Microsoft closed it. Microsoft says it wasn&#39;t exploited, and no source says otherwise. That&#39;s where the evidence ends. A 10.0 in a service you don&#39;t run is something to document, not something to patch. Subscribe if you want the next one triaged the same way. Config it. Allow it.</p>
+<section class="sources"><h2>Sources</h2><ol><li><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-133300" rel="nofollow noopener">Structured vulnerability data</a> <span class="pub">(NVD / CISA KEV / FIRST EPSS)</span></li><li><a href="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133300" rel="nofollow noopener">CVE-2026-133300 Azure Center for SAP Solutions Remote Code Execution Vulnerability</a> <span class="pub">(Microsoft MSRC)</span></li></ol></section>
+<p class="note">This article is the script of the video. It was narrated with AI and every claim was checked against the sources above before publishing.</p>
+</main>
+</body>
+</html>
