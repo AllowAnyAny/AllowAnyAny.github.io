@@ -1,5 +1,15 @@
 [
  {
+  "slug": "2026-12-06-azure-center-for-sap-the-cvss-10-you-cant-patch-and-dont-need-to",
+  "title": "Azure Center for SAP: The CVSS 10 You Can't Patch (and Don't Need To)",
+  "date": "2026-12-06T01:25:01.877Z",
+  "url": "https://allowanyany.github.io/videos/2026-12-06-azure-center-for-sap-the-cvss-10-you-cant-patch-and-dont-need-to/",
+  "description": "Microsoft disclosed a CVSS 10.0 incorrect-authorization flaw in Azure Center for SAP Solutions.",
+  "youtubeId": "Vh0yOcx6ETo",
+  "formatLabel": "Exploited now",
+  "image": "https://allowanyany.github.io/videos/2026-12-06-azure-center-for-sap-the-cvss-10-you-cant-patch-and-dont-need-to/thumb.jpg"
+ },
+ {
   "slug": "2026-12-06-apple-calls-it-a-crash-nvd-says-sandbox-escape-same-chrome-bug",
   "title": "Apple calls it a crash. NVD says sandbox escape. Same Chrome bug",
   "date": "2026-12-06T00:00:00.000Z",
