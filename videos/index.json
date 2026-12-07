@@ -1,5 +1,15 @@
 [
  {
+  "slug": "2026-12-07-exchange-azure-apim-pingidm-fixed-isnt-finished",
+  "title": "Exchange, Azure APIM, PingIDM: Fixed Isn't Finished",
+  "date": "2026-12-07T23:31:06.482Z",
+  "url": "https://allowanyany.github.io/videos/2026-12-07-exchange-azure-apim-pingidm-fixed-isnt-finished/",
+  "description": "CISA added four exploited bugs to its KEV catalog between December 4 and 7, 2026.",
+  "youtubeId": "EA2KWVsN95M",
+  "formatLabel": "Exploited now",
+  "image": "https://allowanyany.github.io/videos/2026-12-07-exchange-azure-apim-pingidm-fixed-isnt-finished/thumb.jpg"
+ },
+ {
   "slug": "2026-12-07-iloveyou-the-worm-its-author-was-never-prosecuted-for",
   "title": "ILOVEYOU: The Worm Its Author Was Never Prosecuted For",
   "date": "2026-12-07T17:00:00.000Z",
