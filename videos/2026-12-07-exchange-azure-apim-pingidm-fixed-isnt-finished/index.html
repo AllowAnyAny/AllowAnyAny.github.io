@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Exchange, Azure APIM, PingIDM: Fixed Isn&#39;t Finished | Allow Any Any</title>
+<meta name="description" content="CISA added four exploited bugs to its KEV catalog between December 4 and 7, 2026.">
+<link rel="canonical" href="https://allowanyany.github.io/videos/2026-12-07-exchange-azure-apim-pingidm-fixed-isnt-finished/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Exchange, Azure APIM, PingIDM: Fixed Isn&#39;t Finished | Allow Any Any">
+<meta property="og:description" content="CISA added four exploited bugs to its KEV catalog between December 4 and 7, 2026.">
+<meta property="og:url" content="https://allowanyany.github.io/videos/2026-12-07-exchange-azure-apim-pingidm-fixed-isnt-finished/">
+<meta property="og:image" content="https://allowanyany.github.io/videos/2026-12-07-exchange-azure-apim-pingidm-fixed-isnt-finished/thumb.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/rss+xml" title="Allow Any Any" href="https://allowanyany.github.io/videos/feed.xml">
+<style>:root{--ink:#0F1D2E;--ink2:#16283D;--paper:#F7F5F0;--text:#1B2533;--soft:#5A6778;--amber:#FFB547;--rule:#E2DED5}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--text);font:18px/1.65 Georgia,'Iowan Old Style','Palatino Linotype',serif}
+a{color:#0E5DA8}a:hover{color:var(--ink)}
+.top{background:var(--ink);color:#EAF0F6;padding:14px 20px}.top a{color:#EAF0F6;text-decoration:none;font:700 17px/1 system-ui,'Segoe UI',sans-serif;letter-spacing:.01em}
+.top a span{color:var(--amber)}
+main{max-width:720px;margin:0 auto;padding:36px 20px 64px}
+.kicker{font:600 13px/1.4 system-ui,'Segoe UI',sans-serif;color:var(--soft)}
+h1{font:800 clamp(28px,4.6vw,42px)/1.15 system-ui,'Segoe UI',sans-serif;letter-spacing:-.01em;color:var(--ink);margin:8px 0 18px}
+h2{font:750 23px/1.3 system-ui,'Segoe UI',sans-serif;color:var(--ink);margin:38px 0 8px}
+.lede{font-size:21px;line-height:1.55;color:var(--ink)}
+.video{position:relative;padding-top:56.25%;margin:22px 0 8px;background:#000;border-radius:6px;overflow:hidden}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.watch{font:600 15px/1.4 system-ui,'Segoe UI',sans-serif}
+.sources{margin-top:42px;padding-top:18px;border-top:1px solid var(--rule);font:15px/1.55 system-ui,'Segoe UI',sans-serif}
+.sources ol{padding-left:22px}.sources li{margin:6px 0}.sources .pub{color:var(--soft)}
+.note{margin-top:28px;font:14px/1.5 system-ui,'Segoe UI',sans-serif;color:var(--soft)}
+.list{list-style:none;padding:0;margin:24px 0 0}.list li{display:grid;grid-template-columns:200px 1fr;gap:18px;padding:18px 0;border-top:1px solid var(--rule)}
+.list li.no-img{grid-template-columns:1fr}.list img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:4px;background:var(--ink2)}
+.list h3{font:750 20px/1.3 system-ui,'Segoe UI',sans-serif;margin:0 0 6px}.list h3 a{color:var(--ink);text-decoration:none}.list h3 a:hover{text-decoration:underline}
+.list p{margin:0;font-size:16px;color:var(--soft)}
+.links{display:grid;gap:10px;margin:24px 0 32px}.lnk{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:14px 18px;border:1px solid var(--rule);border-radius:10px;color:var(--ink);text-decoration:none;background:#fff}
+.lnk:hover{border-color:var(--ink)}.lnk b{font:750 19px/1.2 system-ui,'Segoe UI',sans-serif}.lnk span{color:var(--soft);font-size:15px}
+.latest{padding-left:20px}.latest li{margin:6px 0}
+@media (max-width:600px){.list li{grid-template-columns:1fr}body{font-size:17px}}</style>
+</head>
+<body>
+<header class="top"><a href="https://allowanyany.github.io/videos/">Allow Any Any <span>·</span> Articles</a></header>
+<main>
+<div class="kicker">Exploited now · <time datetime="2026-12-07T23:31:06.482Z">December 7, 2026</time></div>
+<h1>Exchange, Azure APIM, PingIDM: Fixed Isn&#39;t Finished</h1>
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/EA2KWVsN95M" title="Exchange, Azure APIM, PingIDM: Fixed Isn&#39;t Finished" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+<p class="watch"><a href="https://www.youtube.com/watch?v=EA2KWVsN95M">Watch on YouTube</a></p>
+<h2>The bugs</h2>
+<p>Microsoft&#39;s answer to Sunday&#39;s Exchange zero-day? A mitigation from May. And some admins on the November update say their servers won&#39;t apply it. Four exploited bugs hit CISA&#39;s KEV list this week. They&#39;re in on-prem Exchange, Azure API Management and PingIDM. Your job is to confirm each fix actually landed. And on Azure, the log you&#39;d check first may not show the attack.</p>
+<h2>Exchange zero-day</h2>
+<p>Exchange first. On Sunday, Microsoft disclosed a cross-site scripting bug in Outlook on the web. It scores CVSS 9.3 and needs no authentication. CISA added it to KEV today, with a federal deadline of December 10. The input is an email. If it&#39;s opened in OWA and what Microsoft calls &#39;certain interaction conditions&#39; are met, it runs JavaScript in the user&#39;s browser session. CISA says that lets the attacker read or send mail as that user.</p>
+<p>It affects Exchange SE at any update level, plus 2016 and 2019. Those two are out of support, and Microsoft says to consider them permanently vulnerable. Exchange Online is not affected. Microsoft confirms exploitation. It hasn&#39;t said who is behind it. It hasn&#39;t described the attacks or named any victims. Blogs that tie this to Laundry Bear appear to be confusing it with the May bug.</p>
+<p>On scale, the only figure is from Shadowserver. It counts nearly 5,000 exposed Exchange instances, but that was measured for the May bug. Nobody has published a count for this one.</p>
+<h2>Exchange: what to do</h2>
+<p>There&#39;s no patch, and no date for one. What you have is the May mitigation, turned back on. The EM Service applies it on SE servers running the June 2026 update or later. For air-gapped servers, use EOMT. Then check it. CERT-EU says to run Get-ExchangeServer and confirm M2.1.0 is applied and not blocked. If you blocked it after the July update, the EM Service won&#39;t put it back.</p>
+<p>Now, the build problem from the top. Admins on the November SU, build 15.2.2562.57, report that the EM Service and EOMT skip the mitigation. A Microsoft employee suggested the mitigation XML may still be rolling out. Microsoft hasn&#39;t confirmed the reports. Even when it applies, there are gaps. It doesn&#39;t protect IE or Edge in IE mode, so block those from OWA. And warn the helpdesk about the side effects listed here.</p>
+<h2>Azure APIM</h2>
+<p>Azure API Management has the opposite problem: it&#39;s patched, and that isn&#39;t enough. Equinor disclosed an attack on November 17. Microsoft closed the access path on the 19th and only published a CVE on December 3. It&#39;s an incorrect authorization bug, CVSS 9.8. Unauthenticated, crafted requests allowed admin operations, including secrets management. The Classic Developer, Basic, Standard and Premium tiers are affected. Consumption and v2 are not.</p>
+<p>Microsoft says the fix does not invalidate exposed credentials. That covers Named Values, identity provider and OpenID Connect client secrets, subscription keys, and management API tokens. Until you rotate them, they still work. Norway&#39;s NSM says an unknown actor targeted these secrets. It was first found in Norway&#39;s energy sector, and organizations in other countries and sectors were hit too. Equinor later found no sign that data was stolen or altered.</p>
+<p>Now, the log from the start. Microsoft hasn&#39;t disclosed the root cause. Public analysis points to the retired direct Management API. Storebrand&#39;s Anders Kristiansen says its calls aren&#39;t recorded in the ARM Activity log. So rotate the secrets in APIM and any Key Vault secrets it references, unless you rotated after the MZK9-GH0 notices. Look for activity on the systems those secrets reach. Kristiansen also says to disable the management REST API.</p>
+<h2>PingIDM</h2>
+<p>On PingIDM, for the script-execution bug, upgrading alone isn&#39;t enough. NVD says it also needs a configuration update. There are two separate bugs. Both need only an authenticated, low-privileged account. One runs arbitrary scripts on the IDM server. The other bypasses field-level access controls. For the script bug, new installs of 8.1.2, 8.0.3 and 7.5.4 are unaffected by default. Fixed versions for the access bypass aren&#39;t confirmed. A third-party list of patched versions conflicts with NVD, so check Ping&#39;s advisory behind the support login.</p>
+<h2>Fixed isn&#39;t finished</h2>
+<p>So the vendor&#39;s fix is where your work starts. The Azure fix left stolen keys valid. Exchange only has a mitigation, and it has gaps. Ping upgrades need a config change. And CVE-keyed scanners couldn&#39;t flag November&#39;s Azure activity, because the ID came later. Check that the fix landed, not just that it exists. Config it. Allow it. Subscribe for the next one.</p>
+<section class="sources"><h2>Sources</h2><ol><li><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-139934" rel="nofollow noopener">Structured vulnerability data</a> <span class="pub">(NVD / CISA KEV / FIRST EPSS)</span></li><li><a href="https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog" rel="nofollow noopener">CISA Adds Three Known Exploited Vulnerabilities to Catalog | CISA</a> <span class="pub">(CISA Advisories)</span></li><li><a href="https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog" rel="nofollow noopener">CISA Adds One Known Exploited Vulnerability to Catalog | CISA</a> <span class="pub">(CISA Advisories)</span></li><li><a href="https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/" rel="nofollow noopener">Microsoft Warns of Exploited Exchange Zero-Day</a> <span class="pub">(SecurityWeek)</span></li><li><a href="https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/" rel="nofollow noopener">Microsoft warns of Exchange Server zero-day exploited in attacks</a> <span class="pub">(BleepingComputer)</span></li><li><a href="https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/" rel="nofollow noopener">CISA warns of Microsoft Azure vulnerability exploited in attacks</a> <span class="pub">(BleepingComputer)</span></li><li><a href="https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/" rel="nofollow noopener">CISA Adds Exploited Azure API Management Vulnerability to KEV</a> <span class="pub">(SecurityWeek)</span></li><li><a href="https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html" rel="nofollow noopener">CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation</a> <span class="pub">(The Hacker News)</span></li><li><a href="https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html" rel="nofollow noopener">New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available</a> <span class="pub">(The Hacker News)</span></li><li><a href="https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day" rel="nofollow noopener">Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw</a> <span class="pub">(Dark Reading)</span></li><li><a href="https://www.helpnetsecurity.com/2026/12/07/exchange-server-zero-day-cve-2026-145693-exploited/" rel="nofollow noopener">Exchange Server OWA zero-day exploited via crafted emails, no patch yet (CVE-2026-145693)</a> <span class="pub">(Help Net Security)</span></li><li><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-139934" rel="nofollow noopener">Microsoft Azure API Management Incorrect Authorization Vulnerability</a> <span class="pub">(CISA KEV)</span></li><li><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-80325" rel="nofollow noopener">Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability</a> <span class="pub">(CISA KEV)</span></li><li><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-80326" rel="nofollow noopener">Ping Identity PingIDM Improper Preservation of Permissions Vulnerability</a> <span class="pub">(CISA KEV)</span></li><li><a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-145693" rel="nofollow noopener">Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability</a> <span class="pub">(CISA KEV)</span></li></ol></section>
+<p class="note">This article is the script of the video. It was narrated with AI and every claim was checked against the sources above before publishing.</p>
+</main>
+</body>
+</html>
