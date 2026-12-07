@@ -1,5 +1,15 @@
 [
  {
+  "slug": "2026-12-07-facebooks-dns-servers-were-fine-that-was-the-problem",
+  "title": "Facebook's DNS Servers Were Fine. That Was the Problem.",
+  "date": "2026-12-07T00:00:00.000Z",
+  "url": "https://allowanyany.github.io/videos/2026-12-07-facebooks-dns-servers-were-fine-that-was-the-problem/",
+  "description": "On October 4, 2021, someone ran a maintenance command to check the capacity of Facebook's global backbone.",
+  "youtubeId": "nArKh-KRzDA",
+  "formatLabel": "Deep dive",
+  "image": "https://allowanyany.github.io/videos/2026-12-07-facebooks-dns-servers-were-fine-that-was-the-problem/thumb.jpg"
+ },
+ {
   "slug": "2026-12-06-keytrap-why-patched-dnssec-resolvers-still-hit-100-cpu",
   "title": "KeyTrap: Why Patched DNSSEC Resolvers Still Hit 100% CPU",
   "date": "2026-12-06T17:00:00.000Z",
