@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Heartbleed: Patched in a Day, Never Fully Cleaned Up | Allow Any Any</title>
+<meta name="description" content="In December 2011, a heartbeat feature was added to OpenSSL without one bounds check.">
+<link rel="canonical" href="https://allowanyany.github.io/videos/2026-12-08-heartbleed-patched-in-a-day-never-fully-cleaned-up/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Heartbleed: Patched in a Day, Never Fully Cleaned Up | Allow Any Any">
+<meta property="og:description" content="In December 2011, a heartbeat feature was added to OpenSSL without one bounds check.">
+<meta property="og:url" content="https://allowanyany.github.io/videos/2026-12-08-heartbleed-patched-in-a-day-never-fully-cleaned-up/">
+<meta property="og:image" content="https://allowanyany.github.io/videos/2026-12-08-heartbleed-patched-in-a-day-never-fully-cleaned-up/thumb.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/rss+xml" title="Allow Any Any" href="https://allowanyany.github.io/videos/feed.xml">
+<style>:root{--ink:#0F1D2E;--ink2:#16283D;--paper:#F7F5F0;--text:#1B2533;--soft:#5A6778;--amber:#FFB547;--rule:#E2DED5}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--text);font:18px/1.65 Georgia,'Iowan Old Style','Palatino Linotype',serif}
+a{color:#0E5DA8}a:hover{color:var(--ink)}
+.top{background:var(--ink);color:#EAF0F6;padding:14px 20px}.top a{color:#EAF0F6;text-decoration:none;font:700 17px/1 system-ui,'Segoe UI',sans-serif;letter-spacing:.01em}
+.top a span{color:var(--amber)}
+main{max-width:720px;margin:0 auto;padding:36px 20px 64px}
+.kicker{font:600 13px/1.4 system-ui,'Segoe UI',sans-serif;color:var(--soft)}
+h1{font:800 clamp(28px,4.6vw,42px)/1.15 system-ui,'Segoe UI',sans-serif;letter-spacing:-.01em;color:var(--ink);margin:8px 0 18px}
+h2{font:750 23px/1.3 system-ui,'Segoe UI',sans-serif;color:var(--ink);margin:38px 0 8px}
+.lede{font-size:21px;line-height:1.55;color:var(--ink)}
+.video{position:relative;padding-top:56.25%;margin:22px 0 8px;background:#000;border-radius:6px;overflow:hidden}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.watch{font:600 15px/1.4 system-ui,'Segoe UI',sans-serif}
+.sources{margin-top:42px;padding-top:18px;border-top:1px solid var(--rule);font:15px/1.55 system-ui,'Segoe UI',sans-serif}
+.sources ol{padding-left:22px}.sources li{margin:6px 0}.sources .pub{color:var(--soft)}
+.note{margin-top:28px;font:14px/1.5 system-ui,'Segoe UI',sans-serif;color:var(--soft)}
+.list{list-style:none;padding:0;margin:24px 0 0}.list li{display:grid;grid-template-columns:200px 1fr;gap:18px;padding:18px 0;border-top:1px solid var(--rule)}
+.list li.no-img{grid-template-columns:1fr}.list img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:4px;background:var(--ink2)}
+.list h3{font:750 20px/1.3 system-ui,'Segoe UI',sans-serif;margin:0 0 6px}.list h3 a{color:var(--ink);text-decoration:none}.list h3 a:hover{text-decoration:underline}
+.list p{margin:0;font-size:16px;color:var(--soft)}
+.links{display:grid;gap:10px;margin:24px 0 32px}.lnk{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:14px 18px;border:1px solid var(--rule);border-radius:10px;color:var(--ink);text-decoration:none;background:#fff}
+.lnk:hover{border-color:var(--ink)}.lnk b{font:750 19px/1.2 system-ui,'Segoe UI',sans-serif}.lnk span{color:var(--soft);font-size:15px}
+.latest{padding-left:20px}.latest li{margin:6px 0}
+@media (max-width:600px){.list li{grid-template-columns:1fr}body{font-size:17px}}</style>
+</head>
+<body>
+<header class="top"><a href="https://allowanyany.github.io/videos/">Allow Any Any <span>·</span> Articles</a></header>
+<main>
+<div class="kicker">Deep dive · <time datetime="2026-12-08T17:00:00.000Z">December 8, 2026</time></div>
+<h1>Heartbleed: Patched in a Day, Never Fully Cleaned Up</h1>
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/BN-jSMCvZ7s" title="Heartbleed: Patched in a Day, Never Fully Cleaned Up" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+<p class="watch"><a href="https://www.youtube.com/watch?v=BN-jSMCvZ7s">Watch on YouTube</a></p>
+<h2>The gap</h2>
+<p>Heartbleed&#39;s fix shipped the day it went public. Within three weeks, about 93% of sites patched. Only 13% also replaced their keys. That gap is the real story. Heartbleed was a bug in OpenSSL that let anyone read chunks of a server&#39;s memory, including passwords and private keys. A patch stops new leaks. It can&#39;t recall old ones. So why wasn&#39;t the patch enough? And later: what this code earned in donations each year. It&#39;s a small number.</p>
+<h2>The missing check</h2>
+<p>OpenSSL is an open-source library that does the encryption behind the padlock on many web servers. Ars Technica called it the Internet&#39;s most popular open-source TLS implementation. TLS is the protocol behind that padlock. In 2011, Robin Seggelmann wrote a heartbeat feature for OpenSSL. He was a PhD student and one of the authors of the heartbeat standard. A heartbeat is a small &quot;still there?&quot; message that keeps a secure connection alive.</p>
+<p>Stephen Henson, one of OpenSSL&#39;s four core developers, reviewed the change and committed it. He didn&#39;t notice the bug. Wikipedia dates the commit to 31 December 2011. We couldn&#39;t confirm that timestamp ourselves. It shipped in OpenSSL 1.0.1 on 14 March 2012, with heartbeat turned on by default. Every release from 1.0.1 through 1.0.1f had it, plus the 1.0.2-beta through 1.0.2-beta1 pre-releases. Officially, it&#39;s CVE-2014-0160. The older 1.0.0 and 0.9.8 branches were never affected.</p>
+<h2>How it bleeds</h2>
+<p>Here&#39;s the mechanism. A heartbeat request carries a payload, plus a number saying how long that payload is. The other side is supposed to send back exactly the same payload. Vulnerable OpenSSL trusted that number without checking it. Send &quot;bird&quot; but claim it&#39;s 500 letters long. You get &quot;bird&quot; back, plus 496 characters of whatever was next to it in memory.</p>
+<p>The limit was 64 kilobytes per request. The attacker controls how much comes back, but not which part of memory. CISA noted you could simply repeat the request to get more. That memory could hold private keys, usernames and passwords, session cookies, and protected content. It also worked in reverse. A malicious server could read a vulnerable client&#39;s memory.</p>
+<p>Normal logs showed nothing. Intrusion detection tools could catch it by comparing request size with reply size. That&#39;s why no one can say for sure whether it was used before April 2014.</p>
+<h2>Disclosure</h2>
+<p>Two teams found it independently. On 1 April 2014, at 11:09 UTC, Google&#39;s Neel Mehta reported it privately to OpenSSL. The Finnish firm Codenomicon gives 3 April as its discovery date and reported it to Finland&#39;s NCSC-FI. Adam Langley and Bodo Möller of Google wrote the fix. OpenSSL released 1.0.1g on 7 April, the same day the bug was disclosed. The fix throws away heartbeats that claim more data than they actually carry.</p>
+<p>The discoverers had already tested the attack on themselves. Codenomicon told TechCrunch it saw its own secret keys leak. In a blog post quoted by Ars Technica, the researchers said they got their own certificate keys, usernames and passwords, instant messages, emails and business documents. Heartbleed.com and the bleeding-heart logo came from Finland. TechCrunch credits Codenomicon. Wikipedia credits Synopsys. So sources disagree on exactly who named it and drew the logo. TechCrunch called it one of the first &quot;branded&quot; bugs.</p>
+<p>Early on, people weren&#39;t sure private keys could really be pulled out. Cloudflare set up a test server and invited people to try. Fedor Indutny submitted the first valid stolen key after sending at least 2.5 million requests. Others did it too, including Ilkka Mattila of NCSC-FI. So the worst case was real. Next: who actually got hurt.</p>
+<h2>Real victims</h2>
+<p>Canada Revenue Agency said about 900 social insurance numbers were taken through Heartbleed in a six-hour window on 8 April. It shut down its online services and moved the tax deadline from 30 April to 5 May. The RCMP arrested a 19-year-old Western University computer science student, Stephen Arthuro Solis-Reyes. He later pleaded guilty. He got an 18-month conditional sentence, two years of probation and 200 hours of community service. No prison time.</p>
+<p>Community Health Systems is a US hospital chain. TrustedSec reported that attackers used Heartbleed to pull credentials from the memory of a Juniper device. Then they logged in over VPN and moved through the network. About 4.5 million patient records were taken. The breach happened a week after Heartbleed went public. Our sources don&#39;t name the attacker.</p>
+<p>It wasn&#39;t only websites. Cisco listed 78 of its products as vulnerable, including IP phones and video-conferencing systems.</p>
+<h2>The cleanup</h2>
+<p>Remember that 13%? It came from a University of Maryland study. A separate study by researchers Durumeric and Halderman found a similar picture. Patching levelled off after about two weeks. Only about 10% of known vulnerable sites replaced their certificates within a month. And 14% of those reused the same private key.</p>
+<p>Netcraft&#39;s verdict: a new certificate on the old key leaves you facing exactly the same risks as not replacing it at all. A year later, Venafi found 74% of Forbes Global 2000 companies with vulnerable public-facing systems still hadn&#39;t finished the job. Vulnerable devices also stayed online for years. Shodan counted nearly 180,000 in January 2017 and 91,063 in July 2019. That&#39;s the most recent count in our sources.</p>
+<p>One thing clearly helped. When researchers directly notified the operators of more than 500,000 unpatched systems, patching went up by nearly 50%.</p>
+<h2>Who paid for it</h2>
+<p>Now the number I promised. Before Heartbleed, OpenSSL had been getting about $2,000 a year in donations. That&#39;s the library that encrypted a large share of the web&#39;s traffic. On 24 April 2014, the Linux Foundation launched the Core Infrastructure Initiative. Backers like Google, Microsoft, Facebook and Intel reportedly pledged $100,000 a year each. OpenSSL was the first project it funded. The Open Source Security Foundation later replaced it.</p>
+<p>One claim stays unresolved in our sources. Bloomberg, citing unnamed sources, reported that the NSA knew about the bug and used it. The NSA, ODNI and White House denied it. The government then made its first public statement on its zero-day policy. What still applies: patch, then treat any key used on a vulnerable version as compromised. Generate a new key, reissue the certificate, revoke the old one. Invalidate sessions, reset admin passwords, and turn on forward secrecy.</p>
+<p>Check your appliances, not just your web servers. The hospital breach started with a network device. As a user, follow password advice from the services you actually use, through their official channels. So why wasn&#39;t the patch enough? Heartbleed leaked secrets, and stolen secrets keep working until you replace them. A system isn&#39;t fixed when it&#39;s patched. It&#39;s fixed when the secrets have been rotated.</p>
+<p>And code everyone depends on also needs someone paying for it. Config it. Allow it. Subscribe for the next deep dive.</p>
+<section class="sources"><h2>Sources</h2><ol><li><a href="https://en.wikipedia.org/wiki/Heartbleed" rel="nofollow noopener">Heartbleed</a> <span class="pub">(Wikipedia)</span></li><li><a href="https://web.archive.org/web/20180211091948/https://techcrunch.com/2014/04/09/heartbleed-the-first-consumer-grade-exploit/" rel="nofollow noopener">Heartbleed, The First Security Bug With A Cool Logo</a> <span class="pub">(TechCrunch)</span></li><li><a href="https://web.archive.org/web/20180124041203/https://cve.mitre.org/cgi-bin/cvename.cgi?name=cve-2014-0160" rel="nofollow noopener">CVE - CVE-2014-0160</a> <span class="pub">(web.archive.org)</span></li><li><a href="https://web.archive.org/web/20180208124312/https://cwe.mitre.org/data/definitions/126.html" rel="nofollow noopener">CWE - CWE-126: Buffer Over-read (3.0)</a> <span class="pub">(web.archive.org)</span></li><li><a href="https://web.archive.org/web/20180208123701/https://cloudblogs.microsoft.com/microsoftsecure/2014/04/10/microsoft-services-unaffected-by-openssl-heartbleed-vulnerability/" rel="nofollow noopener">Microsoft Services unaffected by OpenSSL “Heartbleed” vulnerability</a> <span class="pub">(web.archive.org)</span></li><li><a href="https://web.archive.org/web/20180123214859/https://www.theregister.co.uk/2014/05/20/heartbleed_still_prevalent/" rel="nofollow noopener">AVG on Heartbleed: It&#39;s dangerous to go alone. Take this (an AVG tool)</a> <span class="pub">(web.archive.org)</span></li><li><a href="https://web.archive.org/web/20170705141135/https://arstechnica.com/security/2014/04/critical-crypto-bug-in-openssl-opens-two-thirds-of-the-web-to-eavesdropping/" rel="nofollow noopener">Critical crypto bug in OpenSSL opens two-thirds of the Web to eavesdropping</a> <span class="pub">(Ars Technica)</span></li></ol></section>
+<p class="note">This article is the script of the video. It was narrated with AI and every claim was checked against the sources above before publishing.</p>
+</main>
+</body>
+</html>
