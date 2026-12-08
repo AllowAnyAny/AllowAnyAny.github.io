@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Log4Shell: The Logging Feature That Ran Strangers&#39; Code | Allow Any Any</title>
+<meta name="description" content="In 2013, Log4j added a small feature that let a logged line of text contact a remote server and load an object from it.">
+<link rel="canonical" href="https://allowanyany.github.io/videos/2026-12-08-log4shell-the-logging-feature-that-ran-strangers-code/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Log4Shell: The Logging Feature That Ran Strangers&#39; Code | Allow Any Any">
+<meta property="og:description" content="In 2013, Log4j added a small feature that let a logged line of text contact a remote server and load an object from it.">
+<meta property="og:url" content="https://allowanyany.github.io/videos/2026-12-08-log4shell-the-logging-feature-that-ran-strangers-code/">
+<meta property="og:image" content="https://allowanyany.github.io/videos/2026-12-08-log4shell-the-logging-feature-that-ran-strangers-code/thumb.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/rss+xml" title="Allow Any Any" href="https://allowanyany.github.io/videos/feed.xml">
+<style>:root{--ink:#0F1D2E;--ink2:#16283D;--paper:#F7F5F0;--text:#1B2533;--soft:#5A6778;--amber:#FFB547;--rule:#E2DED5}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--text);font:18px/1.65 Georgia,'Iowan Old Style','Palatino Linotype',serif}
+a{color:#0E5DA8}a:hover{color:var(--ink)}
+.top{background:var(--ink);color:#EAF0F6;padding:14px 20px}.top a{color:#EAF0F6;text-decoration:none;font:700 17px/1 system-ui,'Segoe UI',sans-serif;letter-spacing:.01em}
+.top a span{color:var(--amber)}
+main{max-width:720px;margin:0 auto;padding:36px 20px 64px}
+.kicker{font:600 13px/1.4 system-ui,'Segoe UI',sans-serif;color:var(--soft)}
+h1{font:800 clamp(28px,4.6vw,42px)/1.15 system-ui,'Segoe UI',sans-serif;letter-spacing:-.01em;color:var(--ink);margin:8px 0 18px}
+h2{font:750 23px/1.3 system-ui,'Segoe UI',sans-serif;color:var(--ink);margin:38px 0 8px}
+.lede{font-size:21px;line-height:1.55;color:var(--ink)}
+.video{position:relative;padding-top:56.25%;margin:22px 0 8px;background:#000;border-radius:6px;overflow:hidden}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.watch{font:600 15px/1.4 system-ui,'Segoe UI',sans-serif}
+.sources{margin-top:42px;padding-top:18px;border-top:1px solid var(--rule);font:15px/1.55 system-ui,'Segoe UI',sans-serif}
+.sources ol{padding-left:22px}.sources li{margin:6px 0}.sources .pub{color:var(--soft)}
+.note{margin-top:28px;font:14px/1.5 system-ui,'Segoe UI',sans-serif;color:var(--soft)}
+.list{list-style:none;padding:0;margin:24px 0 0}.list li{display:grid;grid-template-columns:200px 1fr;gap:18px;padding:18px 0;border-top:1px solid var(--rule)}
+.list li.no-img{grid-template-columns:1fr}.list img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:4px;background:var(--ink2)}
+.list h3{font:750 20px/1.3 system-ui,'Segoe UI',sans-serif;margin:0 0 6px}.list h3 a{color:var(--ink);text-decoration:none}.list h3 a:hover{text-decoration:underline}
+.list p{margin:0;font-size:16px;color:var(--soft)}
+.links{display:grid;gap:10px;margin:24px 0 32px}.lnk{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:14px 18px;border:1px solid var(--rule);border-radius:10px;color:var(--ink);text-decoration:none;background:#fff}
+.lnk:hover{border-color:var(--ink)}.lnk b{font:750 19px/1.2 system-ui,'Segoe UI',sans-serif}.lnk span{color:var(--soft);font-size:15px}
+.latest{padding-left:20px}.latest li{margin:6px 0}
+@media (max-width:600px){.list li{grid-template-columns:1fr}body{font-size:17px}}</style>
+</head>
+<body>
+<header class="top"><a href="https://allowanyany.github.io/videos/">Allow Any Any <span>·</span> Articles</a></header>
+<main>
+<div class="kicker">Deep dive · <time datetime="2026-12-08T14:00:00.000Z">December 8, 2026</time></div>
+<h1>Log4Shell: The Logging Feature That Ran Strangers&#39; Code</h1>
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/9nJA9Jl2GZk" title="Log4Shell: The Logging Feature That Ran Strangers&#39; Code" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+<p class="watch"><a href="https://www.youtube.com/watch?v=9nJA9Jl2GZk">Watch on YouTube</a></p>
+<h2>The bug</h2>
+<p>In 2025, Log4j was downloaded nearly 300 million times. Roughly 40 million of those downloads were still vulnerable to Log4Shell, a bug fixed nearly four years earlier. Log4Shell let strangers run code on servers with one line of logged text. So why is a fixed bug still being downloaded? And why did an early recommended workaround fall short?</p>
+<h2>A feature, not a typo</h2>
+<p>Start with the library. Log4j is a free Java tool for writing application logs. Ceki Gülcü wrote the original in 2001. Today it&#39;s an Apache project, and it runs throughout enterprise Java. By default, Log4j 2 has a feature called lookups. Log a line containing dollar, brace, java colon version, and Log4j swaps in the real Java version before writing it down. Handy. Mostly harmless.</p>
+<p>In 2013, version 2.0-beta9 added another lookup: JNDI. That&#39;s a Java interface for fetching objects from a directory server, using protocols like LDAP. The server could be local, or anywhere on the internet. Logging exists to record whatever users send. Now it could act on it too. Free Wortley of LunaSec, who coined the name Log4Shell, later called it &quot;a design failure of catastrophic proportions.&quot; It sat unnoticed for eight years.</p>
+<h2>An email and a chat box</h2>
+<p>November 24, 2021, 2:51 p.m., by Bloomberg&#39;s account. An email reaches the small volunteer team behind Log4j. Chen Zhaojun of Alibaba Cloud&#39;s security team writes: &quot;I want to report a security bug.&quot; The vulnerability, he adds, &quot;has a major impact.&quot; Many people first heard about it from Minecraft community sites, not Apache. They warned that text typed into Java Edition chat could run code on servers and players&#39; computers. Spigot said versions 1.8.8 through 1.18 were vulnerable. Microsoft&#39;s fix landed in 1.18.1.</p>
+<p>Here are the dates as reported. Details were posted on a Chinese blogging platform on December 8. Public disclosure came December 9. On December 10 it got its official ID, CVE-2021-44228, and Apache rated it 10 out of 10. Two details vary by source. Wikipedia says a first fix, release candidate 2.15.0-rc1, appeared on December 6. Wired says Apache published patches on December 10. And Cloudflare&#39;s CEO reportedly cited signs of exploitation or scanning from December 1. But a US review board found no evidence of malicious exploitation before December 9.</p>
+<h2>The internet on fire</h2>
+<p>It took almost nothing. No account, no access. An attacker puts a string somewhere that gets logged, like a commonly logged HTTP header such as User-Agent. Log4j reads it, contacts the attacker&#39;s LDAP server, and loads what comes back. Even where code couldn&#39;t run, the lookup could leak secrets, like environment variables, by tucking them into the address it called. And the string didn&#39;t have to land right away. A first name could be logged later, during internal processing.</p>
+<p>By December 10, nearly every major software company was in crisis mode. Affected services included AWS, iCloud, Steam, Cloudflare and Tencent QQ. One engineer told Wired, &quot;The internet is on fire.&quot; Cloudflare&#39;s blocked attempts peaked at about 20,000 per minute, around 18:00 UTC on December 10. Most of it was reconnaissance: probes checking who was vulnerable.</p>
+<p>Akamai counted 10 million attempts per hour against the US. By December 14, almost half of corporate networks worldwide had been probed. Check Point called the situation &quot;a true cyber-pandemic.&quot; The defenders&#39; first moves had a catch.</p>
+<h2>Patch, bypass, repeat</h2>
+<p>Filters came first. Many blocked any request containing dollar, brace, jndi. Attackers wrote it differently, with a nested lookup that lowercases the letter j. Log4j rebuilt the word itself, and the filter never saw it. Over 60 exploit variants appeared within 24 hours. Now, that early recommended workaround. Teams were told to set one Java flag, format message no lookups, to true. It didn&#39;t stop the follow-on bug in 2.15.0. It was also later found not to disable lookups in every case.</p>
+<p>The patches came in a chain. 2.15.0 fixed the original bug, but not completely. 2.16.0 switched off JNDI features and message lookups. 2.17.0 fixed a denial of service. Wikipedia and SANS say 2.17.1 closed a fourth hole, for attackers who can edit the logging configuration. Four bugs in about a month. A US review board later called the effect &quot;patching fatigue.&quot; One federal department logged 33,000 hours on the response, which delayed other mission-critical work.</p>
+<p>Some things held up. AWS built a hot patch that disables the JNDI class inside the Java VM and released it as open source. It still told customers to update the library. Where patching wasn&#39;t possible, NCC Group and the UK&#39;s NCSC recommended filtering outbound traffic.</p>
+<h2>The long tail</h2>
+<p>Then came the disruption. Belgium&#39;s Defence Ministry shut down parts of its network after attackers triggered the bug. The Canada Revenue Agency temporarily took its online services down. Quebec closed almost 4,000 government websites as a precaution. Microsoft tracked who moved in. Iran&#39;s PHOSPHORUS and China-based HAFNIUM by December 14. Khonsari ransomware through Minecraft servers. And from January 2022, NightSky ransomware through VMware Horizon. Botnets like Mirai, plus coin miners, joined too.</p>
+<p>The clearest case came from CISA and the FBI. Iranian government-sponsored actors breached a US federal civilian agency through an unpatched VMware Horizon server, reportedly as early as February 2022. They installed a crypto miner and a credential harvester. The company that reported the bug paid a price too. China&#39;s industry ministry suspended Alibaba Cloud as a threat-intelligence partner for six months, for not reporting the flaw to the government promptly. Chinese rules require reporting within two days.</p>
+<p>In the US, the FTC warned on January 4, 2022, that it &quot;intends to use its full legal authority&quot; against companies that don&#39;t fix Log4j. We found no source showing that it ever took enforcement action.</p>
+<h2>Why it won&#39;t die</h2>
+<p>In July 2022, the Cyber Safety Review Board called Log4j an &quot;endemic vulnerability&quot; that may linger for a decade or longer. It found less exploitation than many experts predicted. Dark Reading countered that without reporting rules, that&#39;s closer to an assumption. Log4j often ships inside other software. Struts, Solr, Druid, Flink, vendor products, even smart TVs that may never get a patch. Upgrading one copy is easy. Finding every copy is harder. And new downloads are still pulling old versions. Sonatype found 13% of 2025 downloads were still vulnerable. Sonatype&#39;s figures don&#39;t say why.</p>
+<p>If you run Java, inventory every copy of Log4j, including copies inside vendor products. Look for log4j-core. Early advisories flagged log4j-api too, but only core was vulnerable. Then upgrade past all four bugs. Wikipedia and SANS give 2.17.1 for Java 8. Confirm that on Apache&#39;s security page. Don&#39;t treat the no-lookups flag as a fix, and don&#39;t trust string filters. Stuck on an old version? Remove the JndiLookup class from the classpath. Can&#39;t patch at all? Restrict outbound traffic. And if you ran Horizon and patched it late, CISA says assume you were compromised.</p>
+<p>You can&#39;t patch what you can&#39;t find. And if this was useful, subscribe for the next deep dive.</p>
+<section class="sources"><h2>Sources</h2><ol><li><a href="https://en.wikipedia.org/wiki/Log4Shell" rel="nofollow noopener">Log4Shell</a> <span class="pub">(Wikipedia)</span></li><li><a href="https://web.archive.org/web/20220207020204/https://www.wsj.com/articles/hackers-exploit-log4j-flaw-at-belgian-defense-ministry-11640020439" rel="nofollow noopener">Hackers Exploit Log4j Flaw at Belgian Defense Ministry</a> <span class="pub">(WSJ)</span></li><li><a href="https://www.bloomberg.com/news/articles/2021-12-13/how-apache-raced-to-fix-a-potentially-disastrous-software-flaw" rel="nofollow noopener">How Apache Raced to Fix a Potentially Disastrous Software Flaw</a> <span class="pub">(Bloomberg)</span></li><li><a href="https://www.wired.com/story/log4j-flaw-hacking-internet/" rel="nofollow noopener">A Log4J Vulnerability Has Set the Internet &#39;On Fire&#39;</a> <span class="pub">(WIRED)</span></li><li><a href="https://www.washingtonpost.com/technology/2021/12/20/log4j-hack-vulnerability-java/" rel="nofollow noopener">The ‘most serious’ security breach ever is unfolding right now. Here’s what you need to know.</a> <span class="pub">(The Washington Post)</span></li><li><a href="https://arstechnica.com/information-technology/2021/12/minecraft-and-other-apps-face-serious-threat-from-new-code-execution-bug/" rel="nofollow noopener">Zero-day in ubiquitous Log4j tool poses a grave threat to the Internet</a> <span class="pub">(Ars Technica)</span></li><li><a href="https://aws.amazon.com/security/security-bulletins/AWS-2021-006/" rel="nofollow noopener">Update for Apache Log4j2 Issue (CVE-2021-44228)</a> <span class="pub">(Amazon Web Services, Inc.)</span></li></ol></section>
+<p class="note">This article is the script of the video. It was narrated with AI and every claim was checked against the sources above before publishing.</p>
+</main>
+</body>
+</html>
