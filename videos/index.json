@@ -1,5 +1,15 @@
 [
  {
+  "slug": "2026-12-08-heartbleed-patched-in-a-day-never-fully-cleaned-up",
+  "title": "Heartbleed: Patched in a Day, Never Fully Cleaned Up",
+  "date": "2026-12-08T17:00:00.000Z",
+  "url": "https://allowanyany.github.io/videos/2026-12-08-heartbleed-patched-in-a-day-never-fully-cleaned-up/",
+  "description": "In December 2011, a heartbeat feature was added to OpenSSL without one bounds check.",
+  "youtubeId": "BN-jSMCvZ7s",
+  "formatLabel": "Deep dive",
+  "image": "https://allowanyany.github.io/videos/2026-12-08-heartbleed-patched-in-a-day-never-fully-cleaned-up/thumb.jpg"
+ },
+ {
   "slug": "2026-12-08-log4shell-the-logging-feature-that-ran-strangers-code",
   "title": "Log4Shell: The Logging Feature That Ran Strangers' Code",
   "date": "2026-12-08T14:00:00.000Z",
