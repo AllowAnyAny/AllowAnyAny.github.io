@@ -1,5 +1,15 @@
 [
  {
+  "slug": "2026-12-09-teamviewer-cvss-10-rce-patch-before-the-details-drop",
+  "title": "TeamViewer CVSS 10 RCE: Patch Before the Details Drop",
+  "date": "2026-12-09T17:00:00.000Z",
+  "url": "https://allowanyany.github.io/videos/2026-12-09-teamviewer-cvss-10-rce-patch-before-the-details-drop/",
+  "description": "TeamViewer has fixed a CVSS 10.0 vulnerability chain in its Remote, Tensor and ONE clients.",
+  "youtubeId": "pAatVHoLzMs",
+  "formatLabel": "Exploited now",
+  "image": "https://allowanyany.github.io/videos/2026-12-09-teamviewer-cvss-10-rce-patch-before-the-details-drop/thumb.jpg"
+ },
+ {
   "slug": "2026-12-09-windows-december-update-install-it-one-autodesk-catch",
   "title": "Windows December Update: Install It (One Autodesk Catch)",
   "date": "2026-12-09T14:00:00.000Z",
