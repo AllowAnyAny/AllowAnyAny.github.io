@@ -1,5 +1,15 @@
 [
  {
+  "slug": "2026-12-09-react2shell-one-year-on-997-epss-and-a-kev-ransomware-flag",
+  "title": "React2Shell one year on: 99.7% EPSS and a KEV ransomware flag",
+  "date": "2026-12-09T19:14:09.081Z",
+  "url": "https://allowanyany.github.io/videos/2026-12-09-react2shell-one-year-on-997-epss-and-a-kev-ransomware-flag/",
+  "description": "React2Shell is an unauthenticated remote code execution bug in React Server Components, and it affects Next.js and other RSC frameworks.",
+  "youtubeId": "is_aWlDY4_Y",
+  "formatLabel": "Exploited now",
+  "image": "https://allowanyany.github.io/videos/2026-12-09-react2shell-one-year-on-997-epss-and-a-kev-ransomware-flag/thumb.jpg"
+ },
+ {
   "slug": "2026-12-09-cisco-email-gateway-exploited-one-email-to-root-patched-isnt-clean",
   "title": "Cisco Email Gateway exploited: one email to root. Patched isn't clean",
   "date": "2026-12-09T17:47:26.573Z",
