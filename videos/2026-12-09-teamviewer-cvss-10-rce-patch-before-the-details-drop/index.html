@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TeamViewer CVSS 10 RCE: Patch Before the Details Drop | Allow Any Any</title>
+<meta name="description" content="TeamViewer has fixed a CVSS 10.0 vulnerability chain in its Remote, Tensor and ONE clients.">
+<link rel="canonical" href="https://allowanyany.github.io/videos/2026-12-09-teamviewer-cvss-10-rce-patch-before-the-details-drop/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="TeamViewer CVSS 10 RCE: Patch Before the Details Drop | Allow Any Any">
+<meta property="og:description" content="TeamViewer has fixed a CVSS 10.0 vulnerability chain in its Remote, Tensor and ONE clients.">
+<meta property="og:url" content="https://allowanyany.github.io/videos/2026-12-09-teamviewer-cvss-10-rce-patch-before-the-details-drop/">
+<meta property="og:image" content="https://allowanyany.github.io/videos/2026-12-09-teamviewer-cvss-10-rce-patch-before-the-details-drop/thumb.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/rss+xml" title="Allow Any Any" href="https://allowanyany.github.io/videos/feed.xml">
+<style>:root{--ink:#0F1D2E;--ink2:#16283D;--paper:#F7F5F0;--text:#1B2533;--soft:#5A6778;--amber:#FFB547;--rule:#E2DED5}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--text);font:18px/1.65 Georgia,'Iowan Old Style','Palatino Linotype',serif}
+a{color:#0E5DA8}a:hover{color:var(--ink)}
+.top{background:var(--ink);color:#EAF0F6;padding:14px 20px}.top a{color:#EAF0F6;text-decoration:none;font:700 17px/1 system-ui,'Segoe UI',sans-serif;letter-spacing:.01em}
+.top a span{color:var(--amber)}
+main{max-width:720px;margin:0 auto;padding:36px 20px 64px}
+.kicker{font:600 13px/1.4 system-ui,'Segoe UI',sans-serif;color:var(--soft)}
+h1{font:800 clamp(28px,4.6vw,42px)/1.15 system-ui,'Segoe UI',sans-serif;letter-spacing:-.01em;color:var(--ink);margin:8px 0 18px}
+h2{font:750 23px/1.3 system-ui,'Segoe UI',sans-serif;color:var(--ink);margin:38px 0 8px}
+.lede{font-size:21px;line-height:1.55;color:var(--ink)}
+.video{position:relative;padding-top:56.25%;margin:22px 0 8px;background:#000;border-radius:6px;overflow:hidden}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.watch{font:600 15px/1.4 system-ui,'Segoe UI',sans-serif}
+.sources{margin-top:42px;padding-top:18px;border-top:1px solid var(--rule);font:15px/1.55 system-ui,'Segoe UI',sans-serif}
+.sources ol{padding-left:22px}.sources li{margin:6px 0}.sources .pub{color:var(--soft)}
+.note{margin-top:28px;font:14px/1.5 system-ui,'Segoe UI',sans-serif;color:var(--soft)}
+.list{list-style:none;padding:0;margin:24px 0 0}.list li{display:grid;grid-template-columns:200px 1fr;gap:18px;padding:18px 0;border-top:1px solid var(--rule)}
+.list li.no-img{grid-template-columns:1fr}.list img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:4px;background:var(--ink2)}
+.list h3{font:750 20px/1.3 system-ui,'Segoe UI',sans-serif;margin:0 0 6px}.list h3 a{color:var(--ink);text-decoration:none}.list h3 a:hover{text-decoration:underline}
+.list p{margin:0;font-size:16px;color:var(--soft)}
+.links{display:grid;gap:10px;margin:24px 0 32px}.lnk{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:14px 18px;border:1px solid var(--rule);border-radius:10px;color:var(--ink);text-decoration:none;background:#fff}
+.lnk:hover{border-color:var(--ink)}.lnk b{font:750 19px/1.2 system-ui,'Segoe UI',sans-serif}.lnk span{color:var(--soft);font-size:15px}
+.latest{padding-left:20px}.latest li{margin:6px 0}
+@media (max-width:600px){.list li{grid-template-columns:1fr}body{font-size:17px}}</style>
+</head>
+<body>
+<header class="top"><a href="https://allowanyany.github.io/videos/">Allow Any Any <span>·</span> Articles</a></header>
+<main>
+<div class="kicker">Exploited now · <time datetime="2026-12-09T17:00:00.000Z">December 9, 2026</time></div>
+<h1>TeamViewer CVSS 10 RCE: Patch Before the Details Drop</h1>
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/pAatVHoLzMs" title="TeamViewer CVSS 10 RCE: Patch Before the Details Drop" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+<p class="watch"><a href="https://www.youtube.com/watch?v=pAatVHoLzMs">Watch on YouTube</a></p>
+<h2>The bug</h2>
+<p>TeamViewer now blocks new connections to its unpatched clients, server-side. Users can&#39;t override it. But partners that have connected before still get through. The bug is a chain in the TeamViewer Remote, Tensor and ONE clients. Unauthenticated remote code execution, no clicks, CVSS 10. TeamViewer reports no exploitation. The job today: update.</p>
+<p>And the fix has a catch. The version number most coverage leads with won&#39;t cover every machine you own. We&#39;ll get there. The timeline. Per The Hacker News, an independent researcher reported it through TeamViewer&#39;s bug bounty late on Friday, December 4. TeamViewer worked through the weekend and published bulletin TV-2026-1017, with fixes, on Monday, December 7.</p>
+<p>Technical details are being held back until customers patch. TeamViewer says they&#39;ll go up in its Trust Center bulletin. It hasn&#39;t given a date. Until then, defenders have a head start.</p>
+<h2>What&#39;s known</h2>
+<p>Almost everything public comes from the score. For CVE-2026-125690, the vector reads: network attack, low complexity, no privileges, no user interaction, and a scope change. The individual bugs and the affected component are not public. Affected: Remote, Tensor and ONE on Windows, macOS, Linux, Android and iOS. That includes the QuickSupport and Host apps. DEX, Frontline and Engage are not affected.</p>
+<h2>Exploitation status</h2>
+<p>Now, the episode label. As far as anyone has reported, this is not being exploited. TeamViewer says there&#39;s no indication of exploitation. BleepingComputer reports TeamViewer says no proof-of-concept exists. As of research time, it isn&#39;t in CISA KEV. EPSS puts the chance of exploitation in the next 30 days at 2.53 percent, the 85th percentile. No actor is attributed. Exposure scale is unknown. The only public figure is six hosts from one Shodan search, and that isn&#39;t a census.</p>
+<p>The counterweight: watchTowr says it reproduced the chain and that the impact is real. It adds that some preconditions exist for targeted exploitation. Nobody has said what they are.</p>
+<h2>The server block</h2>
+<p>Back to that server block. Unpatched clients only accept partners that have connected successfully before. New partners can connect only after the update. Users can&#39;t approve an exception, so nobody can be talked past it. The gap is the list of existing partners. Nobody has shown that a compromised partner that connected before could use the chain. That&#39;s just a gap in the block&#39;s scope. TeamViewer itself says the block does not replace the update.</p>
+<h2>Patch plan</h2>
+<p>Remember the catch? Here it is. 15.84.7 fixes current desktop builds: Full Client, Host, QuickSupport, Portable and Windows ARM. Machines on legacy branches need a different build. Windows 7 and 8 get 15.64.12. The 14 branch gets 14.7.48883. And 13.2 has separate builds for Windows, Linux and macOS. Check the branch before you push.</p>
+<p>Mobile updates go through Google Play or the App Store. QuickSupport is fixed in 15.84.325 on Android and 15.84.419 on iOS. Host for Android is fixed in 15.84.326. Assist AR, Smartglasses and the Android SDK have their own builds. The order. Inventory every TeamViewer artifact, including portable QuickSupport copies sitting in Downloads folders. Patch whatever has a legitimate use. Set a daily update policy on managed devices. Can&#39;t patch yet? Stop the apps and services.</p>
+<p>Where TeamViewer shouldn&#39;t run, remove it. watchTowr suggests blocking DNS for TeamViewer subdomains, and possibly port 5938 in both directions. Expect first-time support sessions to fail against unpatched clients. That&#39;s the block working. Get updates only from TeamViewer&#39;s official download page or the app stores. Malwarebytes warns that fake urgent-update emails and calls are a classic scam.</p>
+<h2>Bigger picture</h2>
+<p>The bigger picture. RMM tools are a known way into networks, and TeamViewer copies are easy to forget. BleepingComputer also notes that in late September, TeamViewer warned of separate high-severity client and host flaws. So the real deadline isn&#39;t exploitation. It&#39;s the day the technical details go public. TeamViewer&#39;s own warning: the time between a security update and the first attacks keeps getting shorter.</p>
+<p>Inventory first, then patch every branch before the details go public. Config it. Allow it. Subscribe for the next briefing.</p>
+<section class="sources"><h2>Sources</h2><ol><li><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-125690" rel="nofollow noopener">Structured vulnerability data</a> <span class="pub">(NVD / CISA KEV / FIRST EPSS)</span></li><li><a href="https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html" rel="nofollow noopener">TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution</a> <span class="pub">(The Hacker News)</span></li><li><a href="https://www.malwarebytes.com/blog/bugs/2026/12/update-teamviewer-now-to-fix-a-10-out-of-10-security-flaw" rel="nofollow noopener">Update TeamViewer now to fix a 10-out-of-10 security flaw</a> <span class="pub">(Malwarebytes Labs)</span></li><li><a href="https://www.helpnetsecurity.com/2026/12/08/teamviewer-fixes-critical-vulnerability-chain-update-quickly-cve-2026-125690/" rel="nofollow noopener">TeamViewer fixes critical vulnerability chain, update quickly! (CVE-2026-125690)</a> <span class="pub">(Help Net Security)</span></li></ol></section>
+<p class="note">This article is the script of the video. It was narrated with AI and every claim was checked against the sources above before publishing.</p>
+</main>
+</body>
+</html>
