@@ -1,5 +1,15 @@
 [
  {
+  "slug": "2026-12-09-exchange-owa-zero-day-exploited-unpatched-and-your-fix-might-be-off",
+  "title": "Exchange OWA Zero-Day: Exploited, Unpatched, and Your Fix Might Be Off",
+  "date": "2026-12-09T12:05:10.949Z",
+  "url": "https://allowanyany.github.io/videos/2026-12-09-exchange-owa-zero-day-exploited-unpatched-and-your-fix-might-be-off/",
+  "description": "Attackers are exploiting an unpatched cross-site scripting flaw in Outlook Web Access on on-premises Exchange Server.",
+  "youtubeId": "_ihawtiCHwk",
+  "formatLabel": "Exploited now",
+  "image": "https://allowanyany.github.io/videos/2026-12-09-exchange-owa-zero-day-exploited-unpatched-and-your-fix-might-be-off/thumb.jpg"
+ },
+ {
   "slug": "2026-12-09-64-default-passwords-and-the-day-dyn-went-down",
   "title": "64 Default Passwords and the Day Dyn Went Down",
   "date": "2026-12-09T00:00:00.000Z",
