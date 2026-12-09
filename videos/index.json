@@ -1,5 +1,15 @@
 [
  {
+  "slug": "2026-12-09-64-default-passwords-and-the-day-dyn-went-down",
+  "title": "64 Default Passwords and the Day Dyn Went Down",
+  "date": "2026-12-09T00:00:00.000Z",
+  "url": "https://allowanyany.github.io/videos/2026-12-09-64-default-passwords-and-the-day-dyn-went-down/",
+  "description": "On October 21, 2016, three waves of DDoS attacks hit Dyn, a DNS provider in Manchester, New Hampshire.",
+  "youtubeId": "cmFXHqnic_Y",
+  "formatLabel": "Deep dive",
+  "image": "https://allowanyany.github.io/videos/2026-12-09-64-default-passwords-and-the-day-dyn-went-down/thumb.jpg"
+ },
+ {
   "slug": "2026-12-08-heartbleed-patched-in-a-day-never-fully-cleaned-up",
   "title": "Heartbleed: Patched in a Day, Never Fully Cleaned Up",
   "date": "2026-12-08T17:00:00.000Z",
