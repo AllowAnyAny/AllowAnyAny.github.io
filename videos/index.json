@@ -1,5 +1,15 @@
 [
  {
+  "slug": "2026-12-09-siemens-industrial-edge-three-advisories-one-exploited-bug",
+  "title": "Siemens Industrial Edge: three advisories, one exploited bug",
+  "date": "2026-12-09T23:39:00.076Z",
+  "url": "https://allowanyany.github.io/videos/2026-12-09-siemens-industrial-edge-three-advisories-one-exploited-bug/",
+  "description": "On December 8, CISA published or updated Siemens Industrial Edge advisories covering three bug families: Java4Shell in the JVM's Base64 decoder, the Google Brotli decoder flaw, and five NGINX flaws.",
+  "youtubeId": "jo8Hd0FPu5g",
+  "formatLabel": "Exploited now",
+  "image": "https://allowanyany.github.io/videos/2026-12-09-siemens-industrial-edge-three-advisories-one-exploited-bug/thumb.jpg"
+ },
+ {
   "slug": "2026-12-09-react2shell-one-year-on-997-epss-and-a-kev-ransomware-flag",
   "title": "React2Shell one year on: 99.7% EPSS and a KEV ransomware flag",
   "date": "2026-12-09T19:14:09.081Z",
