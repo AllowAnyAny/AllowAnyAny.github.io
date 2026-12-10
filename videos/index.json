@@ -1,5 +1,15 @@
 [
  {
+  "slug": "2026-12-10-fortimanager-auth-bug-exploited-what-to-check-before-dec-13",
+  "title": "FortiManager auth bug exploited: what to check before Dec 13",
+  "date": "2026-12-10T16:03:10.449Z",
+  "url": "https://allowanyany.github.io/videos/2026-12-10-fortimanager-auth-bug-exploited-what-to-check-before-dec-13/",
+  "description": "Fortinet has confirmed in-the-wild exploitation of an improper authentication flaw in FortiManager's administrative interface.",
+  "youtubeId": "fW5UJTBX1nI",
+  "formatLabel": "Exploited now",
+  "image": "https://allowanyany.github.io/videos/2026-12-10-fortimanager-auth-bug-exploited-what-to-check-before-dec-13/thumb.jpg"
+ },
+ {
   "slug": "2026-12-10-chrome-159-273-security-fixes-update-soon-no-panic-needed",
   "title": "Chrome 159: 273 security fixes. Update soon, no panic needed",
   "date": "2026-12-10T14:00:00.000Z",
