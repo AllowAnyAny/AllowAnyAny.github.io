@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sunhillo SureLine: the 2021 KEV fix never closed the hole | Allow Any Any</title>
+<meta name="description" content="Sunhillo SureLine&#39;s 2021 unauthenticated command injection in networkDiag.cgi is in CISA&#39;s KEV catalog and has been used by Mirai botnets.">
+<link rel="canonical" href="https://allowanyany.github.io/videos/2026-12-11-sunhillo-sureline-the-2021-kev-fix-never-closed-the-hole/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Sunhillo SureLine: the 2021 KEV fix never closed the hole | Allow Any Any">
+<meta property="og:description" content="Sunhillo SureLine&#39;s 2021 unauthenticated command injection in networkDiag.cgi is in CISA&#39;s KEV catalog and has been used by Mirai botnets.">
+<meta property="og:url" content="https://allowanyany.github.io/videos/2026-12-11-sunhillo-sureline-the-2021-kev-fix-never-closed-the-hole/">
+<meta property="og:image" content="https://allowanyany.github.io/videos/2026-12-11-sunhillo-sureline-the-2021-kev-fix-never-closed-the-hole/thumb.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/rss+xml" title="Allow Any Any" href="https://allowanyany.github.io/videos/feed.xml">
+<style>:root{--ink:#0F1D2E;--ink2:#16283D;--paper:#F7F5F0;--text:#1B2533;--soft:#5A6778;--amber:#FFB547;--rule:#E2DED5}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--text);font:18px/1.65 Georgia,'Iowan Old Style','Palatino Linotype',serif}
+a{color:#0E5DA8}a:hover{color:var(--ink)}
+.top{background:var(--ink);color:#EAF0F6;padding:14px 20px}.top a{color:#EAF0F6;text-decoration:none;font:700 17px/1 system-ui,'Segoe UI',sans-serif;letter-spacing:.01em}
+.top a span{color:var(--amber)}
+main{max-width:720px;margin:0 auto;padding:36px 20px 64px}
+.kicker{font:600 13px/1.4 system-ui,'Segoe UI',sans-serif;color:var(--soft)}
+h1{font:800 clamp(28px,4.6vw,42px)/1.15 system-ui,'Segoe UI',sans-serif;letter-spacing:-.01em;color:var(--ink);margin:8px 0 18px}
+h2{font:750 23px/1.3 system-ui,'Segoe UI',sans-serif;color:var(--ink);margin:38px 0 8px}
+.lede{font-size:21px;line-height:1.55;color:var(--ink)}
+.video{position:relative;padding-top:56.25%;margin:22px 0 8px;background:#000;border-radius:6px;overflow:hidden}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.watch{font:600 15px/1.4 system-ui,'Segoe UI',sans-serif}
+.sources{margin-top:42px;padding-top:18px;border-top:1px solid var(--rule);font:15px/1.55 system-ui,'Segoe UI',sans-serif}
+.sources ol{padding-left:22px}.sources li{margin:6px 0}.sources .pub{color:var(--soft)}
+.note{margin-top:28px;font:14px/1.5 system-ui,'Segoe UI',sans-serif;color:var(--soft)}
+.list{list-style:none;padding:0;margin:24px 0 0}.list li{display:grid;grid-template-columns:200px 1fr;gap:18px;padding:18px 0;border-top:1px solid var(--rule)}
+.list li.no-img{grid-template-columns:1fr}.list img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:4px;background:var(--ink2)}
+.list h3{font:750 20px/1.3 system-ui,'Segoe UI',sans-serif;margin:0 0 6px}.list h3 a{color:var(--ink);text-decoration:none}.list h3 a:hover{text-decoration:underline}
+.list p{margin:0;font-size:16px;color:var(--soft)}
+.links{display:grid;gap:10px;margin:24px 0 32px}.lnk{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:14px 18px;border:1px solid var(--rule);border-radius:10px;color:var(--ink);text-decoration:none;background:#fff}
+.lnk:hover{border-color:var(--ink)}.lnk b{font:750 19px/1.2 system-ui,'Segoe UI',sans-serif}.lnk span{color:var(--soft);font-size:15px}
+.latest{padding-left:20px}.latest li{margin:6px 0}
+@media (max-width:600px){.list li{grid-template-columns:1fr}body{font-size:17px}}</style>
+</head>
+<body>
+<header class="top"><a href="https://allowanyany.github.io/videos/">Allow Any Any <span>·</span> Articles</a></header>
+<main>
+<div class="kicker">Exploited now · <time datetime="2026-12-11T14:00:00.000Z">December 11, 2026</time></div>
+<h1>Sunhillo SureLine: the 2021 KEV fix never closed the hole</h1>
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/biC8Aia9FzY" title="Sunhillo SureLine: the 2021 KEV fix never closed the hole" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+<p class="watch"><a href="https://www.youtube.com/watch?v=biC8Aia9FzY">Watch on YouTube</a></p>
+<h2>The bug</h2>
+<p>Sunhillo&#39;s 2021 fix for a root command injection relied on a character denylist. Research published in 2026 shows an encoded newline or ampersand slips past it. If you run SureLine below 9.1.5, you&#39;re affected, including units patched for the 2021 KEV entry. The fix is an upgrade to 9.1.5. Getting it has a catch, and I&#39;ll come back to that.</p>
+<h2>Background</h2>
+<p>The original bug is CVE-2021-36380. Shell metacharacters in the ipAddr or dnsAddr parameters of networkDiag.cgi gave unauthenticated command execution. NCC Group&#39;s write-up shows a root reverse shell. CVSS 9.8. NCC Group reported it in June 2021. Sunhillo patched it July 22. FortiGuard saw a Mirai campaign targeting it in October 2023. CISA added it to KEV in March 2024. On December 10, 2026, CISA published six more SureLine flaws.</p>
+<h2>How the bypass works</h2>
+<p>The 2021 fix filtered characters. The 2026 research shows it didn&#39;t filter all of them. On 8.6.0 and later, below 9.1.5, any web account can put a URL-encoded newline or ampersand into ipAddr or dnsAddr. After decoding, they act as command separators in ping, nslookup or traceroute mode. Commands run as root. That one needs a login. The next bug removes that requirement. SureLine&#39;s session cookie holds only a cleartext username. No random identifier, no integrity protection.</p>
+<p>An unauthenticated attacker guesses a default name like Admin or sftp_user and forges the cookie. It impersonates any user with an active session and passes the login check in networkDiag.cgi. CISA says this chains into root command execution. The radarUpdater.cgi endpoint has an unauthenticated path traversal in its filename parameter. It reads files as root: /etc/shadow, the web user database, the root SSH private key and the device TLS key.</p>
+<p>The support menu&#39;s challenge uses one hard-coded secret across all devices, so any user who reaches it gets a root shell. A malicious XML config runs as root at the next daemon start. Another CGI script allows unauthenticated root injection, rated 9.8. Ranges: the traversal and the cookie bypass start at 8.0.0. The denylist bypass starts at 8.6.0. For the other three, CISA lists only versions below 9.1.5. All six are fixed in 9.1.5.</p>
+<h2>Exploitation status</h2>
+<p>Now, what&#39;s actually been exploited. Only the 2021 bug is confirmed. FortiGuard saw the IZ1H9 Mirai campaign targeting SureLine. In April 2024 it reported about 1,000 blocked attempts per day. Attempts, not compromised devices. SonicWall described the payload chain. Injected commands download a script, l.sh, from 194.180.48.100 into /tmp and run it. EPSS currently puts the 2021 bug at 97.83 percent.</p>
+<p>For the six new bugs, CISA has no reports of exploitation, and none are in KEV. Whether the 2021 bug is still being attacked in 2026 isn&#39;t established. No exposure counts were found.</p>
+<h2>What to do</h2>
+<p>Remember the catch? Here it is. The 9.1.5 fix statement comes from CISA. Sunhillo&#39;s public support page shows no bulletin for it. Request it through the login-based support portal at sunhillo.com/support. First, inventory every SureLine unit and record firmware. Second, reopen the 2021 KEV item for anything below 9.1.5, including 8.7.0.1.1 and 8.7.1. Third, schedule the upgrade.</p>
+<p>Until then, follow CISA: no internet exposure, firewalls, isolation from business networks, updated VPNs for remote access. Treat every web account as root, and trim web, SSH, telnet and serial access. Don&#39;t import untrusted config files. Check for the known Mirai traces: l.sh in /tmp, and connections to 194.180.48.100. If a unit faced untrusted networks, rotate its SSH and TLS keys and passwords after upgrading. That&#39;s a precaution; no traversal exploitation is reported.</p>
+<h2>Bigger picture</h2>
+<p>Three of these bugs were public on October 27, about six weeks before CISA&#39;s advisory. And the KEV bug was fixed with a denylist, which only blocks the characters someone thought of. So a unit closed out for the 2021 KEV entry can still be one web account, or one forged cookie, from the same root shell. A SureLine unit patched only for 2021 is unpatched until it runs 9.1.5. Subscribe for the next one.</p>
+<section class="sources"><h2>Sources</h2><ol><li><a href="https://nvd.nist.gov/vuln/detail/CVE-2021-36380" rel="nofollow noopener">Structured vulnerability data</a> <span class="pub">(NVD / CISA KEV / FIRST EPSS)</span></li><li><a href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05" rel="nofollow noopener">Sunhillo Sureline | CISA</a> <span class="pub">(CISA Advisories)</span></li><li><a href="https://research.nccgroup.com/2021/07/26/technical-advisory-sunhillo-sureline-unauthenticated-os-command-injection-cve-2021-36380/" rel="nofollow noopener">Cyber Security Research</a> <span class="pub">(research.nccgroup.com)</span></li><li><a href="https://www.vulncheck.com/advisories/sunhillo-sureline-path-traversal-via-radarupdater-cgi" rel="nofollow noopener">Sunhillo SureLine Path Traversal via radarUpdater.cgi</a> <span class="pub">(VulnCheck)</span></li><li><a href="https://www.vulncheck.com/advisories/sunhillo-sureline-os-command-injection-via-networkdiag-cgi" rel="nofollow noopener">Sunhillo SureLine OS Command Injection via networkDiag.cgi</a> <span class="pub">(VulnCheck)</span></li></ol></section>
+<p class="note">This article is the script of the video. It was narrated with AI and every claim was checked against the sources above before publishing.</p>
+</main>
+</body>
+</html>
