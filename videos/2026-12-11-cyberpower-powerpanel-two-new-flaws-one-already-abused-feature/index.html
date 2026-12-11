@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CyberPower PowerPanel: two new flaws, one already-abused feature | Allow Any Any</title>
+<meta name="description" content="CISA has published two flaws in CyberPower PowerPanel Business 4.12.4.">
+<link rel="canonical" href="https://allowanyany.github.io/videos/2026-12-11-cyberpower-powerpanel-two-new-flaws-one-already-abused-feature/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="CyberPower PowerPanel: two new flaws, one already-abused feature | Allow Any Any">
+<meta property="og:description" content="CISA has published two flaws in CyberPower PowerPanel Business 4.12.4.">
+<meta property="og:url" content="https://allowanyany.github.io/videos/2026-12-11-cyberpower-powerpanel-two-new-flaws-one-already-abused-feature/">
+<meta property="og:image" content="https://allowanyany.github.io/videos/2026-12-11-cyberpower-powerpanel-two-new-flaws-one-already-abused-feature/thumb.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/rss+xml" title="Allow Any Any" href="https://allowanyany.github.io/videos/feed.xml">
+<style>:root{--ink:#0F1D2E;--ink2:#16283D;--paper:#F7F5F0;--text:#1B2533;--soft:#5A6778;--amber:#FFB547;--rule:#E2DED5}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--text);font:18px/1.65 Georgia,'Iowan Old Style','Palatino Linotype',serif}
+a{color:#0E5DA8}a:hover{color:var(--ink)}
+.top{background:var(--ink);color:#EAF0F6;padding:14px 20px}.top a{color:#EAF0F6;text-decoration:none;font:700 17px/1 system-ui,'Segoe UI',sans-serif;letter-spacing:.01em}
+.top a span{color:var(--amber)}
+main{max-width:720px;margin:0 auto;padding:36px 20px 64px}
+.kicker{font:600 13px/1.4 system-ui,'Segoe UI',sans-serif;color:var(--soft)}
+h1{font:800 clamp(28px,4.6vw,42px)/1.15 system-ui,'Segoe UI',sans-serif;letter-spacing:-.01em;color:var(--ink);margin:8px 0 18px}
+h2{font:750 23px/1.3 system-ui,'Segoe UI',sans-serif;color:var(--ink);margin:38px 0 8px}
+.lede{font-size:21px;line-height:1.55;color:var(--ink)}
+.video{position:relative;padding-top:56.25%;margin:22px 0 8px;background:#000;border-radius:6px;overflow:hidden}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.watch{font:600 15px/1.4 system-ui,'Segoe UI',sans-serif}
+.sources{margin-top:42px;padding-top:18px;border-top:1px solid var(--rule);font:15px/1.55 system-ui,'Segoe UI',sans-serif}
+.sources ol{padding-left:22px}.sources li{margin:6px 0}.sources .pub{color:var(--soft)}
+.note{margin-top:28px;font:14px/1.5 system-ui,'Segoe UI',sans-serif;color:var(--soft)}
+.list{list-style:none;padding:0;margin:24px 0 0}.list li{display:grid;grid-template-columns:200px 1fr;gap:18px;padding:18px 0;border-top:1px solid var(--rule)}
+.list li.no-img{grid-template-columns:1fr}.list img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:4px;background:var(--ink2)}
+.list h3{font:750 20px/1.3 system-ui,'Segoe UI',sans-serif;margin:0 0 6px}.list h3 a{color:var(--ink);text-decoration:none}.list h3 a:hover{text-decoration:underline}
+.list p{margin:0;font-size:16px;color:var(--soft)}
+.links{display:grid;gap:10px;margin:24px 0 32px}.lnk{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:14px 18px;border:1px solid var(--rule);border-radius:10px;color:var(--ink);text-decoration:none;background:#fff}
+.lnk:hover{border-color:var(--ink)}.lnk b{font:750 19px/1.2 system-ui,'Segoe UI',sans-serif}.lnk span{color:var(--soft);font-size:15px}
+.latest{padding-left:20px}.latest li{margin:6px 0}
+@media (max-width:600px){.list li{grid-template-columns:1fr}body{font-size:17px}}</style>
+</head>
+<body>
+<header class="top"><a href="https://allowanyany.github.io/videos/">Allow Any Any <span>·</span> Articles</a></header>
+<main>
+<div class="kicker">Exploited now · <time datetime="2026-12-11T17:00:00.000Z">December 11, 2026</time></div>
+<h1>CyberPower PowerPanel: two new flaws, one already-abused feature</h1>
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/1VqbeT64zHQ" title="CyberPower PowerPanel: two new flaws, one already-abused feature" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+<p class="watch"><a href="https://www.youtube.com/watch?v=1VqbeT64zHQ">Watch on YouTube</a></p>
+<h2>The short version</h2>
+<p>CyberPower&#39;s PowerPanel Business runs scripts as SYSTEM on power events. Symantec reports an attacker turned that feature into a remote shell. Now CISA has published two new flaws in PowerPanel Business 4.12.4. The fix is version 4.13. CISA says no public exploitation of either flaw has been reported to it. But Symantec has reported an intrusion that abused the product itself.</p>
+<p>If you run it, upgrade to 4.13 and check who can reach TCP 3052. There&#39;s one thing we can&#39;t say the upgrade changes. We&#39;ll come back to it.</p>
+<h2>Timeline</h2>
+<p>On November 18, Symantec described an intrusion that abused PowerPanel Business on a Windows domain controller. On December 10, CISA released advisory ICSA-26-344-02. The CVE records went public early on December 11, UTC.</p>
+<h2>The bugs</h2>
+<p>First bug: unrestricted file upload. An authenticated user can upload arbitrary files, because only the filename extension is checked against an allowlist. Content and format are never verified. CVSS 4.0 score: 8.2. Second bug: path traversal in profile import. An admin crafts a profile whose executable path points outside the intended command directory. On Windows, that could allow code execution with elevated privileges.</p>
+<p>That one scores 9.1 under CVSS 3.1 and 9.4 under 4.0. Both bugs require an authenticated, high-privilege account. Keep that in mind for the Symantec case. The version range is messier than it should be. CISA names 4.12.4 as affected. The CVE records encode &#39;less than 4.12.4&#39;, which would exclude it. Treat 4.12.4 and older as in scope.</p>
+<h2>Exploited or not</h2>
+<p>Now, about the label on this episode. CISA&#39;s advisory says no known public exploitation specifically targeting these vulnerabilities has been reported to it. Neither CVE was in KEV at research time. Brandefense reports that CyberPower said it was unaware of active exploitation. That&#39;s secondhand. Brandefense also logged one dark web chat item per CVE, and says that does not establish exploitation.</p>
+<p>So where&#39;s the real-world abuse? In the product. In Symantec&#39;s case, access came through the PowerPanel web service on TCP 3052, including its file-upload REST endpoint. The event-action feature became a SYSTEM shell. Then the attacker dumped ntds.dit. The attacker also ran a side-loaded implant: upnpcont.exe with a malicious atl.dll. Symantec saw no exfiltration or ransomware. It cited no CVE, named no actor or victim, and gave no PowerPanel version.</p>
+<p>How did they get console access? Symantec doesn&#39;t confirm it. It names public hard-coded credential, default password and path traversal issues, or stolen admin credentials. So don&#39;t lean on &#39;high privileges required&#39; as your only protection. We found no current count of exposed instances. The only figure we found is from May 2024, when Cyble counted over 600 internet-exposed PowerPanel Business instances. CISA lists deployments in energy, water, healthcare, emergency services and transportation.</p>
+<h2>What to do</h2>
+<p>Start with an inventory of every install and its version. Upgrade to 4.13, per CyberPower advisory PSA-051-26001. Then make sure TCP 3052 isn&#39;t reachable from the internet, and limit internal access to it. Next, review four things. Which hosts run it, especially domain controllers. Which event-action .cmd scripts are configured. What files were uploaded. Which admin accounts exist. Replace default or shared credentials.</p>
+<p>Hunt for Symantec&#39;s indicators: the staging server 84.200.205.145 on ports 55556 and 55557, upnpcont.exe with atl.dll, and about 19 published hashes. If you find activity, report it to CISA.</p>
+<h2>Bigger picture</h2>
+<p>Back to what we can&#39;t say the upgrade changes: the event-action feature. CISA&#39;s advisory doesn&#39;t say 4.13 changes it, and we couldn&#39;t read the text of CyberPower&#39;s. Per Symantec, it runs .cmd scripts as SYSTEM on power events, and that&#39;s what the attacker used. So don&#39;t stop at the patch status. Ask what PowerPanel can run on that host, who can log into it, and what can reach port 3052. CISA offers only generic guidance, with no product-specific workaround.</p>
+<p>PowerPanel on a domain controller can run scripts as SYSTEM, so patch it, then fence it off. Config it. Allow it. Subscribe for the next briefing.</p>
+<section class="sources"><h2>Sources</h2><ol><li><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-120992" rel="nofollow noopener">Structured vulnerability data</a> <span class="pub">(NVD / CISA KEV / FIRST EPSS)</span></li><li><a href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02" rel="nofollow noopener">CyberPower Systems PowerPanel Business Edition (PPBE) | CISA</a> <span class="pub">(CISA Advisories)</span></li></ol></section>
+<p class="note">This article is the script of the video. It was narrated with AI and every claim was checked against the sources above before publishing.</p>
+</main>
+</body>
+</html>
