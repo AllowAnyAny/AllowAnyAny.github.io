@@ -1,5 +1,15 @@
 [
  {
+  "slug": "2026-12-12-fortimanager-bug-exploited-cisa-deadline-dec-13-and-4-more-stories",
+  "title": "FortiManager bug exploited, CISA deadline Dec 13, and 4 more stories",
+  "date": "2026-12-12T14:00:00.000Z",
+  "url": "https://allowanyany.github.io/videos/2026-12-12-fortimanager-bug-exploited-cisa-deadline-dec-13-and-4-more-stories/",
+  "description": "This week, Fortinet confirmed that attackers are exploiting an authentication flaw in FortiManager and FortiAnalyzer.",
+  "youtubeId": "GaHui2nCCbM",
+  "formatLabel": "Week in review",
+  "image": "https://allowanyany.github.io/videos/2026-12-12-fortimanager-bug-exploited-cisa-deadline-dec-13-and-4-more-stories/thumb.jpg"
+ },
+ {
   "slug": "2026-12-12-cirrus-link-mqtt-for-ignition-empty-admin-password-gateway-rce",
   "title": "Cirrus Link MQTT for Ignition: empty admin password, Gateway RCE",
   "date": "2026-12-12T00:00:00.000Z",
