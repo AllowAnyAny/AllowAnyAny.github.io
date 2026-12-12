@@ -1,5 +1,15 @@
 [
  {
+  "slug": "2026-12-12-cirrus-link-mqtt-for-ignition-empty-admin-password-gateway-rce",
+  "title": "Cirrus Link MQTT for Ignition: empty admin password, Gateway RCE",
+  "date": "2026-12-12T00:00:00.000Z",
+  "url": "https://allowanyany.github.io/videos/2026-12-12-cirrus-link-mqtt-for-ignition-empty-admin-password-gateway-rce/",
+  "description": "Cirrus Link's MQTT Engine, MQTT Transmission and cloud Injector modules for Inductive Automation Ignition start an embedded H2 database that accepts connections from any network host.",
+  "youtubeId": "zy7lkjBLPa8",
+  "formatLabel": "Exploited now",
+  "image": "https://allowanyany.github.io/videos/2026-12-12-cirrus-link-mqtt-for-ignition-empty-admin-password-gateway-rce/thumb.jpg"
+ },
+ {
   "slug": "2026-12-11-cyberpower-powerpanel-two-new-flaws-one-already-abused-feature",
   "title": "CyberPower PowerPanel: two new flaws, one already-abused feature",
   "date": "2026-12-11T17:00:00.000Z",
