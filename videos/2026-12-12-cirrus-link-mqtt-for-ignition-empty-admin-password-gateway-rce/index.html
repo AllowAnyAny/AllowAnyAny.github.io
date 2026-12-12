@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cirrus Link MQTT for Ignition: empty admin password, Gateway RCE | Allow Any Any</title>
+<meta name="description" content="Cirrus Link&#39;s MQTT Engine, MQTT Transmission and cloud Injector modules for Inductive Automation Ignition start an embedded H2 database that accepts connections from any network host.">
+<link rel="canonical" href="https://allowanyany.github.io/videos/2026-12-12-cirrus-link-mqtt-for-ignition-empty-admin-password-gateway-rce/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Cirrus Link MQTT for Ignition: empty admin password, Gateway RCE | Allow Any Any">
+<meta property="og:description" content="Cirrus Link&#39;s MQTT Engine, MQTT Transmission and cloud Injector modules for Inductive Automation Ignition start an embedded H2 database that accepts connections from any network host.">
+<meta property="og:url" content="https://allowanyany.github.io/videos/2026-12-12-cirrus-link-mqtt-for-ignition-empty-admin-password-gateway-rce/">
+<meta property="og:image" content="https://allowanyany.github.io/videos/2026-12-12-cirrus-link-mqtt-for-ignition-empty-admin-password-gateway-rce/thumb.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/rss+xml" title="Allow Any Any" href="https://allowanyany.github.io/videos/feed.xml">
+<style>:root{--ink:#0F1D2E;--ink2:#16283D;--paper:#F7F5F0;--text:#1B2533;--soft:#5A6778;--amber:#FFB547;--rule:#E2DED5}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--text);font:18px/1.65 Georgia,'Iowan Old Style','Palatino Linotype',serif}
+a{color:#0E5DA8}a:hover{color:var(--ink)}
+.top{background:var(--ink);color:#EAF0F6;padding:14px 20px}.top a{color:#EAF0F6;text-decoration:none;font:700 17px/1 system-ui,'Segoe UI',sans-serif;letter-spacing:.01em}
+.top a span{color:var(--amber)}
+main{max-width:720px;margin:0 auto;padding:36px 20px 64px}
+.kicker{font:600 13px/1.4 system-ui,'Segoe UI',sans-serif;color:var(--soft)}
+h1{font:800 clamp(28px,4.6vw,42px)/1.15 system-ui,'Segoe UI',sans-serif;letter-spacing:-.01em;color:var(--ink);margin:8px 0 18px}
+h2{font:750 23px/1.3 system-ui,'Segoe UI',sans-serif;color:var(--ink);margin:38px 0 8px}
+.lede{font-size:21px;line-height:1.55;color:var(--ink)}
+.video{position:relative;padding-top:56.25%;margin:22px 0 8px;background:#000;border-radius:6px;overflow:hidden}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.watch{font:600 15px/1.4 system-ui,'Segoe UI',sans-serif}
+.sources{margin-top:42px;padding-top:18px;border-top:1px solid var(--rule);font:15px/1.55 system-ui,'Segoe UI',sans-serif}
+.sources ol{padding-left:22px}.sources li{margin:6px 0}.sources .pub{color:var(--soft)}
+.note{margin-top:28px;font:14px/1.5 system-ui,'Segoe UI',sans-serif;color:var(--soft)}
+.list{list-style:none;padding:0;margin:24px 0 0}.list li{display:grid;grid-template-columns:200px 1fr;gap:18px;padding:18px 0;border-top:1px solid var(--rule)}
+.list li.no-img{grid-template-columns:1fr}.list img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:4px;background:var(--ink2)}
+.list h3{font:750 20px/1.3 system-ui,'Segoe UI',sans-serif;margin:0 0 6px}.list h3 a{color:var(--ink);text-decoration:none}.list h3 a:hover{text-decoration:underline}
+.list p{margin:0;font-size:16px;color:var(--soft)}
+.links{display:grid;gap:10px;margin:24px 0 32px}.lnk{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:14px 18px;border:1px solid var(--rule);border-radius:10px;color:var(--ink);text-decoration:none;background:#fff}
+.lnk:hover{border-color:var(--ink)}.lnk b{font:750 19px/1.2 system-ui,'Segoe UI',sans-serif}.lnk span{color:var(--soft);font-size:15px}
+.latest{padding-left:20px}.latest li{margin:6px 0}
+@media (max-width:600px){.list li{grid-template-columns:1fr}body{font-size:17px}}</style>
+</head>
+<body>
+<header class="top"><a href="https://allowanyany.github.io/videos/">Allow Any Any <span>·</span> Articles</a></header>
+<main>
+<div class="kicker">Exploited now · <time datetime="2026-12-12T00:00:00.000Z">December 11, 2026</time></div>
+<h1>Cirrus Link MQTT for Ignition: empty admin password, Gateway RCE</h1>
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/zy7lkjBLPa8" title="Cirrus Link MQTT for Ignition: empty admin password, Gateway RCE" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+<p class="watch"><a href="https://www.youtube.com/watch?v=zy7lkjBLPa8">Watch on YouTube</a></p>
+<h2>The bug</h2>
+<p>Several Cirrus Link MQTT modules for Ignition had an open admin database. Patched October seventh. Disclosed December tenth. Are you updated? If you run Cirrus Link MQTT Engine, MQTT Transmission, or the AWS, Azure or Google Cloud Injectors, upgrade. 4.0.37 on Ignition 8.1, 5.0.5 on 8.3. The upgrade has one catch. I&#39;ll get to it.</p>
+<p>First, status: this is not an exploited-now story. Cirrus Link and CISA both say they know of no exploitation. No public exploit code was found. Ethan Thomason of CedarTech reported it on September fourth. Fixed builds shipped October seventh. The vendor and CISA advisories followed December tenth, and the CVE records a day later.</p>
+<h2>How it works</h2>
+<p>The mechanism. The affected modules start an embedded H2 database server that accepts connections from any network host. Its administrator account has an empty password. If you can reach the port, you connect without credentials and run arbitrary SQL. Because the account is an administrator, that becomes arbitrary Java code inside the Ignition Gateway process, with its privileges.</p>
+<p>That&#39;s the 9.3. The second bug is the one I&#39;d watch. A management password built into the software, the same on every install, can shut the database server down. Then alarm persistence or store-and-forward stops. There&#39;s no gateway log entry, and it stays down until the gateway restarts. To an operator, that looks like a fault, not an attack.</p>
+<p>Scoring on this one is inconsistent. The CVE record and the vendor say 8.7 under CVSS 4.0. CISA&#39;s page, as extracted, shows 9.3. The vendor says the credential exists in most affected versions, not all.</p>
+<h2>Who&#39;s exposed</h2>
+<p>Affected: MQTT Engine 4.0.23 through 4.0.36. Transmission 4.0.0 through 4.0.36. The cloud Injectors 4.0.17 through 4.0.36. On the 5 line, 5.0.0 through 5.0.4. Distributor, Recorder and the IBM Cloud Injector are not affected. MQTT Transmission 3.4.6 through 3.4.12, on Ignition 7.9, is affected by the empty-password bug. That line is end of life. No fix is planned.</p>
+<p>Exposure depends on configuration. MQTT Engine&#39;s database, on port 9098 by default, is exposed whenever alarm events are enabled, which is the default setting. Transmission on 9093 and the Injectors on 9094 to 9096 only with a disk-backed history store.</p>
+<h2>Real-world status</h2>
+<p>So how many are reachable from the internet? Unknown. We found no published count for these modules or ports. ShiftSix counted 3,805 internet-exposed Ignition gateways, but that&#39;s Ignition in general, many login-protected. Brandefense found two dark-chat records mentioning the CVE, and says they don&#39;t establish exploitation. Neither CVE was in CISA&#39;s KEV catalog at research time. No actor is attributed.</p>
+<h2>What to do</h2>
+<p>Start by listing every gateway running these modules and checking versions against those ranges. Now, the catch I promised. Rolling back below 4.0.37 or 5.0.5 after upgrading can delete embedded database data. So back up the embedded databases first, and keep each database&#39;s .h2db.secret file with it. Then upgrade from Inductive Automation&#39;s third-party module downloads.</p>
+<p>Can&#39;t upgrade yet? Block inbound access to the database ports. That&#39;s 9092 to 9098 depending on version, or your custom port if you changed it from 4.0.22 on. On 3.4.x, which won&#39;t be patched, move to a supported version. Until then, block the port. Or add the h2 bind-address localhost option as a wrapper java additional entry in data/ignition.conf, then restart the gateway service. It doesn&#39;t stop local users, and was validated only on 4.0 and 5.0.</p>
+<p>Last, go back over alarm or history gaps you wrote off as glitches. The vendor says to treat unexplained storage loss with no gateway error as a possible sign of attack.</p>
+<h2>Bigger picture</h2>
+<p>The fix binds the database to loopback, uses a per-install secret, and generates a random management credential at each gateway start. Reasonable defaults. They weren&#39;t the defaults before. And the fixed builds were public two months before the advisory explained why. We couldn&#39;t confirm whether the October release notes mentioned security. If you patch only on advisories, you lost those two months.</p>
+<p>Check the module version, back up the databases and their secret files, then upgrade. Config it. Allow it. Subscribe for the next briefing.</p>
+<section class="sources"><h2>Sources</h2><ol><li><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-129747" rel="nofollow noopener">Structured vulnerability data</a> <span class="pub">(NVD / CISA KEV / FIRST EPSS)</span></li><li><a href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01" rel="nofollow noopener">Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition | CISA</a> <span class="pub">(CISA Advisories)</span></li></ol></section>
+<p class="note">This article is the script of the video. It was narrated with AI and every claim was checked against the sources above before publishing.</p>
+</main>
+</body>
+</html>
