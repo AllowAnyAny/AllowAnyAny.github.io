@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Code Red: How One Small Change Infected 359,000 Servers | Allow Any Any</title>
+<meta name="description" content="In June 2001, a flaw in the indexing add-on for Microsoft&#39;s IIS web server was published, and Microsoft released a patch.">
+<link rel="canonical" href="https://allowanyany.github.io/videos/2026-12-13-code-red-how-one-small-change-infected-359000-servers/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Code Red: How One Small Change Infected 359,000 Servers | Allow Any Any">
+<meta property="og:description" content="In June 2001, a flaw in the indexing add-on for Microsoft&#39;s IIS web server was published, and Microsoft released a patch.">
+<meta property="og:url" content="https://allowanyany.github.io/videos/2026-12-13-code-red-how-one-small-change-infected-359000-servers/">
+<meta property="og:image" content="https://allowanyany.github.io/videos/2026-12-13-code-red-how-one-small-change-infected-359000-servers/thumb.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/rss+xml" title="Allow Any Any" href="https://allowanyany.github.io/videos/feed.xml">
+<style>:root{--ink:#0F1D2E;--ink2:#16283D;--paper:#F7F5F0;--text:#1B2533;--soft:#5A6778;--amber:#FFB547;--rule:#E2DED5}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--text);font:18px/1.65 Georgia,'Iowan Old Style','Palatino Linotype',serif}
+a{color:#0E5DA8}a:hover{color:var(--ink)}
+.top{background:var(--ink);color:#EAF0F6;padding:14px 20px}.top a{color:#EAF0F6;text-decoration:none;font:700 17px/1 system-ui,'Segoe UI',sans-serif;letter-spacing:.01em}
+.top a span{color:var(--amber)}
+main{max-width:720px;margin:0 auto;padding:36px 20px 64px}
+.kicker{font:600 13px/1.4 system-ui,'Segoe UI',sans-serif;color:var(--soft)}
+h1{font:800 clamp(28px,4.6vw,42px)/1.15 system-ui,'Segoe UI',sans-serif;letter-spacing:-.01em;color:var(--ink);margin:8px 0 18px}
+h2{font:750 23px/1.3 system-ui,'Segoe UI',sans-serif;color:var(--ink);margin:38px 0 8px}
+.lede{font-size:21px;line-height:1.55;color:var(--ink)}
+.video{position:relative;padding-top:56.25%;margin:22px 0 8px;background:#000;border-radius:6px;overflow:hidden}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.watch{font:600 15px/1.4 system-ui,'Segoe UI',sans-serif}
+.sources{margin-top:42px;padding-top:18px;border-top:1px solid var(--rule);font:15px/1.55 system-ui,'Segoe UI',sans-serif}
+.sources ol{padding-left:22px}.sources li{margin:6px 0}.sources .pub{color:var(--soft)}
+.note{margin-top:28px;font:14px/1.5 system-ui,'Segoe UI',sans-serif;color:var(--soft)}
+.list{list-style:none;padding:0;margin:24px 0 0}.list li{display:grid;grid-template-columns:200px 1fr;gap:18px;padding:18px 0;border-top:1px solid var(--rule)}
+.list li.no-img{grid-template-columns:1fr}.list img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:4px;background:var(--ink2)}
+.list h3{font:750 20px/1.3 system-ui,'Segoe UI',sans-serif;margin:0 0 6px}.list h3 a{color:var(--ink);text-decoration:none}.list h3 a:hover{text-decoration:underline}
+.list p{margin:0;font-size:16px;color:var(--soft)}
+.links{display:grid;gap:10px;margin:24px 0 32px}.lnk{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:14px 18px;border:1px solid var(--rule);border-radius:10px;color:var(--ink);text-decoration:none;background:#fff}
+.lnk:hover{border-color:var(--ink)}.lnk b{font:750 19px/1.2 system-ui,'Segoe UI',sans-serif}.lnk span{color:var(--soft);font-size:15px}
+.latest{padding-left:20px}.latest li{margin:6px 0}
+@media (max-width:600px){.list li{grid-template-columns:1fr}body{font-size:17px}}</style>
+</head>
+<body>
+<header class="top"><a href="https://allowanyany.github.io/videos/">Allow Any Any <span>·</span> Articles</a></header>
+<main>
+<div class="kicker">Deep dive · <time datetime="2026-12-13T17:00:00.000Z">December 13, 2026</time></div>
+<h1>Code Red: How One Small Change Infected 359,000 Servers</h1>
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/mTcvFhuJm5U" title="Code Red: How One Small Change Infected 359,000 Servers" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+<p class="watch"><a href="https://www.youtube.com/watch?v=mTcvFhuJm5U">Watch on YouTube</a></p>
+<h2>Code Red</h2>
+<p>Microsoft patched the IIS flaw in June 2001. About a month later, more than 359,000 unpatched servers were infected in roughly fourteen hours. This is Code Red, a 2001 worm. The pattern still repeats today: known flaw, published fix, unpatched servers. The question is what made it so fast. The answer was one small change.</p>
+<h2>A known flaw</h2>
+<p>The flaw was found by Riley Hassell, and eEye Digital Security published it on June 18, 2001. Microsoft&#39;s fix is bulletin MS01-033. The bug was in idq.dll, an add-on library IIS uses for its search and indexing feature. It handled incoming data without checking the length. Send the right oversized request, and attacker code runs as Local System. That means complete control of the server. The overflow even happened before the credential check, so anyone could trigger it.</p>
+<p>The file came with every IIS install, even if indexing was off. Default Windows 2000 Server installs were vulnerable. CNET put IIS behind nearly 6 million websites. Microsoft also offered a workaround: remove two script mappings, the settings that send those file types to idq.dll. That workaround had a catch. We&#39;ll come back to it.</p>
+<h2>First signs</h2>
+<p>July 12. At Chemical Abstract Services, an intrusion detection system logs three suspicious web requests from one address. Senior security engineer Ken Eichman doesn&#39;t notice until the next day. On July 13, his logs show 611 attacks from 27 sources. On Saturday, the number of attacking servers passes 1,000. He hopes it&#39;s gone by Sunday morning. It isn&#39;t.</p>
+<p>That Sunday he posts his findings to the DShield mailing list, expecting help. Some replies are sarcastic. DShield&#39;s Johannes Ullrich takes him seriously, because Eichman is a longtime submitter. On Monday, July 16, researchers confirm it. It&#39;s a worm: a program that spreads between computers by itself.</p>
+<h2>Inside the worm</h2>
+<p>A hosting company, Left Coast Systems, found an infected server on July 13 and contacted eEye directly. eEye&#39;s own advisory says it received logs that same day. By Sunday night the worm had almost 3,600 hosts. CNET reports eEye&#39;s team began dissecting it on Monday. Marc Maiffret and Ryan Permeh worked through the night. They named it after the soda keeping them awake, and after the text it put on defaced sites: &#39;Hacked By Chinese!&#39;</p>
+<p>In server logs, the attack was a single web request. It asked for a file called default.ida, followed by a long wall of the letter N. The N&#39;s overflowed the buffer, and the worm&#39;s code ran in memory. It started 100 threads, or parallel tasks. Ninety-nine hunted for new servers. On US-English systems, the hundredth defaced the site for 10 hours.</p>
+<p>Its behavior followed the calendar. Days one to nineteen, spread. From the twentieth, flood the White House web server. Then go dormant. Sources differ on whether the flood ends on the 27th or 28th.</p>
+<h2>The one change</h2>
+<p>Now the bug that held version one back. It built its &#39;random&#39; target list from a fixed starting value, called a static seed. So every infected machine probed the same addresses, in the same order, and it spread slowly. As CNET put it, any computer attacked by the first worm would be attacked by each of its offspring. That let defenders build a list of infected machines. eEye said it wasn&#39;t sure why the author used a fixed seed. A friend&#39;s theory: it let the author build that list too.</p>
+<p>Remember the one small change? Around 10:00 UTC on July 19, a new version appeared. It shared almost all of its code with the first. The difference was a random seed. Now every copy searched different addresses. More than 359,000 hosts were infected in about fourteen hours. At the peak, over 2,000 new ones a minute, which CAIDA calls a lower bound.</p>
+<p>The United States had 43.91 percent, or 157,694 hosts. Then South Korea, China and Taiwan. The researchers say it mainly hit home and small-business machines, not the big corporations getting the attention. Devices that couldn&#39;t be infected were hit too. Routers, switches, DSL modems and printers with web interfaces crashed or rebooted when probed. And then the date rolled over to the twentieth.</p>
+<h2>The White House</h2>
+<p>At midnight UTC on July 20, the infected servers stopped scanning and aimed at the White House web server. eEye estimated each copy would send about 410 megabytes every four and a half hours. Marc Maiffret predicted the worst: &#39;If this goes along what it&#39;s looking like, parts of the Net will go down.&#39; It didn&#39;t happen. The worm aimed at an IP address, not a website name. According to press reports, the site moved from an address ending in 91 to one ending in 92.</p>
+<p>Officials acted on July 19 but wouldn&#39;t confirm the details. CAIDA says targeting by address made the worm easy to disable. The flood started on time, with little effect.</p>
+<h2>Code Red II</h2>
+<p>Then, on August 4, a different worm used the same flaw. CAIDA says it shared almost no code with Code Red. It got its name from a string inside it: CodeRedII. This one was worse. It survived reboots. It installed a backdoor, a hidden way in with root-level remote access. And it favored targets on nearby networks, where similar machines were likely.</p>
+<p>Rebooting didn&#39;t really cure the original either. A rebooted, unpatched server was likely to be reinfected. And on July 19, the probing got so heavy that this happened. What did it cost? One research paper&#39;s abstract cites an estimate of over 2.6 billion dollars. We couldn&#39;t verify how solid that number is. Who wrote Code Red is unknown, and our sources show no arrest. The first attacking address apparently belonged to a server at the University of Foshan in China. Eichman stressed it could have been infected from anywhere.</p>
+<h2>The lessons</h2>
+<p>Now the catch in Microsoft&#39;s workaround. Removing the mappings did work. But adding or removing any Windows component through Add/Remove Programs quietly put them back. So Microsoft said patch anyway. The practical lessons. Patch servers that face the internet quickly. Recheck hardening after any change. Remove features you don&#39;t use. Keep web servers in a DMZ, as stand-alone machines outside your main domain.</p>
+<p>One more. The researchers who measured the outbreak concluded patching machines one by one isn&#39;t enough. Sophos&#39;s twenty-year look back adds built-in exploit protections, like ASLR and DEP, that Windows lacked in 2001. So what made Code Red fast? Not a new exploit. A month-old flaw left unpatched, and one changed starting value.</p>
+<p>A patch only protects the servers it&#39;s actually on. Config it. Allow it. And subscribe for the next deep dive.</p>
+<section class="sources"><h2>Sources</h2><ol><li><a href="https://en.wikipedia.org/wiki/Code_Red_(computer_worm)" rel="nofollow noopener">Code Red (computer worm)</a> <span class="pub">(Wikipedia)</span></li><li><a href="https://web.archive.org/web/20060831221910/http://www.microsoft.com/technet/security/bulletin/MS01-033.mspx" rel="nofollow noopener">Microsoft Security Bulletin MS01-033</a> <span class="pub">(web.archive.org)</span></li><li><a href="https://web.archive.org/web/20110617101100/http://news.cnet.com/2009-1001-270471.html" rel="nofollow noopener">Code Red for security - CNET News</a> <span class="pub">(CNET)</span></li><li><a href="https://www.nsf.gov/discoveries/disc_videos.jsp?org=NSF&amp;cntn_id=100075&amp;media_id=51501" rel="nofollow noopener">News</a> <span class="pub">(NSF - U.S. National Science Foundation)</span></li><li><a href="https://www.cnet.com/tech/tech-industry/code-red-for-security/" rel="nofollow noopener">Code Red for security - CNET</a> <span class="pub">(CNET)</span></li><li><a href="https://web.archive.org/web/20110722192419/http://www.eeye.com/Resources/Security-Center/Research/Security-Advisories/AL20010717" rel="nofollow noopener">Security Advisories | eEye Digital Security</a> <span class="pub">(web.archive.org)</span></li><li><a href="http://www.caida.org/research/security/code-red/coderedv2_analysis.xml" rel="nofollow noopener">CAIDA Analysis of Code-Red</a> <span class="pub">(CAIDA)</span></li></ol></section>
+<p class="note">This article is the script of the video. It was narrated with AI and every claim was checked against the sources above before publishing.</p>
+</main>
+</body>
+</html>
