@@ -1,5 +1,15 @@
 [
  {
+  "slug": "2026-12-13-code-red-how-one-small-change-infected-359000-servers",
+  "title": "Code Red: How One Small Change Infected 359,000 Servers",
+  "date": "2026-12-13T17:00:00.000Z",
+  "url": "https://allowanyany.github.io/videos/2026-12-13-code-red-how-one-small-change-infected-359000-servers/",
+  "description": "In June 2001, a flaw in the indexing add-on for Microsoft's IIS web server was published, and Microsoft released a patch.",
+  "youtubeId": "mTcvFhuJm5U",
+  "formatLabel": "Deep dive",
+  "image": "https://allowanyany.github.io/videos/2026-12-13-code-red-how-one-small-change-infected-359000-servers/thumb.jpg"
+ },
+ {
   "slug": "2026-12-13-bangladesh-bank-heist-real-credentials-fake-payments",
   "title": "Bangladesh Bank heist: real credentials, fake payments",
   "date": "2026-12-13T14:00:00.000Z",
