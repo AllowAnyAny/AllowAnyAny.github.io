@@ -1,5 +1,15 @@
 [
  {
+  "slug": "2026-12-13-bangladesh-bank-heist-real-credentials-fake-payments",
+  "title": "Bangladesh Bank heist: real credentials, fake payments",
+  "date": "2026-12-13T14:00:00.000Z",
+  "url": "https://allowanyany.github.io/videos/2026-12-13-bangladesh-bank-heist-real-credentials-fake-payments/",
+  "description": "In February 2016, attackers inside Bangladesh Bank's network used the bank's own SWIFT credentials to send 35 payment orders to the Federal Reserve Bank of New York, asking for close to a billion dollars.",
+  "youtubeId": "FpQYw9S_Rzo",
+  "formatLabel": "Deep dive",
+  "image": "https://allowanyany.github.io/videos/2026-12-13-bangladesh-bank-heist-real-credentials-fake-payments/thumb.jpg"
+ },
+ {
   "slug": "2026-12-13-php2shell-vulnerability-news-black-october-and-your-website",
   "title": "PHP2Shell vulnerability news: Black October and your website",
   "date": "2026-12-13T04:55:43.298Z",
