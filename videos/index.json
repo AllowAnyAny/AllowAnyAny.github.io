@@ -1,5 +1,15 @@
 [
  {
+  "slug": "2026-12-13-php2shell-vulnerability-news-black-october-and-your-website",
+  "title": "PHP2Shell vulnerability news: Black October and your website",
+  "date": "2026-12-13T04:55:43.298Z",
+  "url": "https://allowanyany.github.io/videos/2026-12-13-php2shell-vulnerability-news-black-october-and-your-website/",
+  "description": "October 2026 brought a run of serious security bugs, and some in the industry now call it \"Black October.\" The one most likely to touch you is PHP2Shell, a pair of flaws in PHP, the language under WordPress, Drupal and Joomla sites.",
+  "youtubeId": "fc9rWh53gy8",
+  "formatLabel": "Explained",
+  "image": "https://allowanyany.github.io/videos/2026-12-13-php2shell-vulnerability-news-black-october-and-your-website/thumb.jpg"
+ },
+ {
   "slug": "2026-12-13-twitters-2020-hack-started-with-a-phone-call",
   "title": "Twitter's 2020 Hack Started With a Phone Call",
   "date": "2026-12-13T00:00:00.000Z",
