@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SQL Slammer: 376 Bytes That Jammed the Internet | Allow Any Any</title>
+<meta name="description" content="On Saturday, 25 January 2003, a 376-byte worm called SQL Slammer hit unpatched Microsoft SQL Server 2000 and MSDE machines.">
+<link rel="canonical" href="https://allowanyany.github.io/videos/2026-12-14-sql-slammer-376-bytes-that-jammed-the-internet/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="SQL Slammer: 376 Bytes That Jammed the Internet | Allow Any Any">
+<meta property="og:description" content="On Saturday, 25 January 2003, a 376-byte worm called SQL Slammer hit unpatched Microsoft SQL Server 2000 and MSDE machines.">
+<meta property="og:url" content="https://allowanyany.github.io/videos/2026-12-14-sql-slammer-376-bytes-that-jammed-the-internet/">
+<meta property="og:image" content="https://allowanyany.github.io/videos/2026-12-14-sql-slammer-376-bytes-that-jammed-the-internet/thumb.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/rss+xml" title="Allow Any Any" href="https://allowanyany.github.io/videos/feed.xml">
+<style>:root{--ink:#0F1D2E;--ink2:#16283D;--paper:#F7F5F0;--text:#1B2533;--soft:#5A6778;--amber:#FFB547;--rule:#E2DED5}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--text);font:18px/1.65 Georgia,'Iowan Old Style','Palatino Linotype',serif}
+a{color:#0E5DA8}a:hover{color:var(--ink)}
+.top{background:var(--ink);color:#EAF0F6;padding:14px 20px}.top a{color:#EAF0F6;text-decoration:none;font:700 17px/1 system-ui,'Segoe UI',sans-serif;letter-spacing:.01em}
+.top a span{color:var(--amber)}
+main{max-width:720px;margin:0 auto;padding:36px 20px 64px}
+.kicker{font:600 13px/1.4 system-ui,'Segoe UI',sans-serif;color:var(--soft)}
+h1{font:800 clamp(28px,4.6vw,42px)/1.15 system-ui,'Segoe UI',sans-serif;letter-spacing:-.01em;color:var(--ink);margin:8px 0 18px}
+h2{font:750 23px/1.3 system-ui,'Segoe UI',sans-serif;color:var(--ink);margin:38px 0 8px}
+.lede{font-size:21px;line-height:1.55;color:var(--ink)}
+.video{position:relative;padding-top:56.25%;margin:22px 0 8px;background:#000;border-radius:6px;overflow:hidden}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.watch{font:600 15px/1.4 system-ui,'Segoe UI',sans-serif}
+.sources{margin-top:42px;padding-top:18px;border-top:1px solid var(--rule);font:15px/1.55 system-ui,'Segoe UI',sans-serif}
+.sources ol{padding-left:22px}.sources li{margin:6px 0}.sources .pub{color:var(--soft)}
+.note{margin-top:28px;font:14px/1.5 system-ui,'Segoe UI',sans-serif;color:var(--soft)}
+.list{list-style:none;padding:0;margin:24px 0 0}.list li{display:grid;grid-template-columns:200px 1fr;gap:18px;padding:18px 0;border-top:1px solid var(--rule)}
+.list li.no-img{grid-template-columns:1fr}.list img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:4px;background:var(--ink2)}
+.list h3{font:750 20px/1.3 system-ui,'Segoe UI',sans-serif;margin:0 0 6px}.list h3 a{color:var(--ink);text-decoration:none}.list h3 a:hover{text-decoration:underline}
+.list p{margin:0;font-size:16px;color:var(--soft)}
+.links{display:grid;gap:10px;margin:24px 0 32px}.lnk{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:14px 18px;border:1px solid var(--rule);border-radius:10px;color:var(--ink);text-decoration:none;background:#fff}
+.lnk:hover{border-color:var(--ink)}.lnk b{font:750 19px/1.2 system-ui,'Segoe UI',sans-serif}.lnk span{color:var(--soft);font-size:15px}
+.latest{padding-left:20px}.latest li{margin:6px 0}
+@media (max-width:600px){.list li{grid-template-columns:1fr}body{font-size:17px}}</style>
+</head>
+<body>
+<header class="top"><a href="https://allowanyany.github.io/videos/">Allow Any Any <span>·</span> Articles</a></header>
+<main>
+<div class="kicker">Deep dive · <time datetime="2026-12-14T17:00:00.000Z">December 14, 2026</time></div>
+<h1>SQL Slammer: 376 Bytes That Jammed the Internet</h1>
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/EOk2XswpNpE" title="SQL Slammer: 376 Bytes That Jammed the Internet" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+<p class="watch"><a href="https://www.youtube.com/watch?v=EOk2XswpNpE">Watch on YouTube</a></p>
+<h2>The worm rated Low</h2>
+<p>Symantec rated Slammer&#39;s damage &quot;Low.&quot; It lived only in memory and never touched the disk. Yet almost all customers of South Korea&#39;s KT lost their internet connections. Microsoft had published the fix six months earlier. Slammer spread anyway, in January 2003. Its causes are still familiar: an awkward patch, a database open to the internet, and people slower than a worm.</p>
+<p>So how does a worm that barely touches a machine stop ATMs and a 911 center? And one unpatched network belonged to a name you&#39;ll know. I&#39;ll get to it.</p>
+<h2>Before the worm</h2>
+<p>SQL Server 2000 was Microsoft&#39;s database, used by businesses, government agencies and universities. A small helper inside it, the Resolution Service, listened on UDP port 1434. It told apps which port each database copy was using. The same service ran inside the Microsoft Desktop Engine, or MSDE, which shipped with products like Visual Studio. And UDP is a send-and-don&#39;t-wait protocol: no handshake, no reply needed.</p>
+<p>On 24 July 2002, Microsoft published bulletin MS02-039, rated Critical. It&#39;s tracked as CVE-2002-0649: a buffer overflow, where a crafted packet spills into memory it shouldn&#39;t touch and can run an attacker&#39;s code. The advice was plain. Install the patch immediately. And if your network had no internet-facing SQL Servers, block port 1434, and every other SQL Server port, at the firewall.</p>
+<p>The bug was found by David Litchfield, a UK researcher at NGSSoftware. He reported it, then demonstrated working proof-of-concept code at the Black Hat conference. Sources disagree on the month: August or October 2002.</p>
+<h2>Saturday morning</h2>
+<p>Then six quiet months. Slightly before 5:30 UTC on Saturday, 25 January 2003, the worm started infecting machines. The whole thing was 376 bytes, small enough to fit in one network packet. Each infected server picked random internet addresses and fired copies at them as fast as its connection allowed. Any unpatched server listening on port 1434 was infected on arrival, and started firing too.</p>
+<p>The number of infected machines doubled about every 8.5 seconds. More than 90 percent of vulnerable machines were infected within 10 minutes. Code Red, an earlier worm, doubled every 37 minutes. And the worm was buggy. Its random address generator was flawed, which limited the addresses each copy could reach. It still outran everyone. The next part is what actually stopped the ATMs.</p>
+<p>Scanning peaked above 55 million scans per second. When routers are overloaded, they&#39;re supposed to slow or drop traffic. Some crashed instead. Neighboring routers announced the crashed ones as gone. That flood of updates knocked over more routers. When admins restarted them, they announced themselves again, and another wave hit.</p>
+<h2>Who noticed</h2>
+<p>By 6:00 UTC, researchers counted 74,855 infected machines. The first public alarm came at 7:11, on the Bugtraq security mailing list, from Michael Bacarella. His subject line: block port 1434. At 8:35, network operator Robert Boyle posted that three infected customer servers had pushed his traffic from under 30 megabits to over 80. He wrote: &quot;I have seen several networks drop off the earth tonight.&quot;</p>
+<p>He also noted that none of the machines his company managed were affected. All had current patches, and none exposed SQL Server&#39;s port 1433 to the world. Early reports conflicted, too. Boyle saw traffic continue after a reboot, while later analysis found the worm lived only in memory. Reinfection may explain that. It isn&#39;t confirmed.</p>
+<h2>The damage</h2>
+<p>Bank of America said most of its roughly 13,000 ATMs couldn&#39;t process transactions that Saturday. The bank said service returned that evening. One Register reader still couldn&#39;t make a deposit on Sunday. Press reports say a 911 center near Seattle, serving two police departments and at least 14 fire departments, worked on paper for hours. Flights were cancelled. Continental&#39;s website was down most of Sunday.</p>
+<p>In South Korea, Reuters reported almost all of KT&#39;s customers lost their connections. In Portugal, a reader told The Register over 300,000 cable subscribers were offline for more than 12 hours. At least 75,000 machines were infected, and researchers call that a minimum. Damage estimates range from over 750 million dollars to about a billion. Neither comes from a real accounting.</p>
+<h2>Microsoft&#39;s own servers</h2>
+<p>Now, the name I promised. Microsoft. Internal emails obtained by the Associated Press showed it hadn&#39;t installed the fix on many of its own servers. Its Windows XP activation servers were also knocked offline. Spokesman Rick Miller wouldn&#39;t say how many machines were hit. He said some servers went unfixed because administrators &quot;didn&#39;t get around to it when they should have.&quot;</p>
+<p>Part of the reason: patching was awkward. A separate hotfix had to go on first, in a set order. A technician who lost his weekend described two different patches, conflicting bulletins and a required service pack. Bruce Schneier of Counterpane said admins faced several patches a week from Microsoft and other vendors. His verdict: &quot;You can&#39;t possibly keep up with this.&quot;</p>
+<h2>What changed</h2>
+<p>So, back to the opening question. Slammer barely touched its hosts. The harm came from speed. Infected servers flooded the internet, and some routers failed. Reports tie the ATM outage to the worm&#39;s spread. They don&#39;t explain exactly how it happened. Researchers at CAIDA, an internet measurement group, concluded human response was too slow, and filtering port 1434 came too late. They called for automated detection and response, and fair queuing, which shares bandwidth so one source can&#39;t hog it.</p>
+<p>Some things did change. Windows XP&#39;s firewall came on by default with Service Pack 2 in 2004. Litchfield estimated nine in ten SQL Servers were unpatched before Slammer, and said it improved patching. Litchfield thought his demo code saved the authors about 20 minutes. In February 2003 he said he&#39;d keep publishing full details. A year later, Computerworld reported he&#39;d stopped publishing sample exploit code.</p>
+<p>The author was never identified, and no arrests were found. Netscout thinks the release was likely accidental. Litchfield sees at least two coding styles in the code. Both call these theories. And the worm itself? In a 2023 study for APNIC, the Asia-Pacific internet address registry, John Kristoff captured traffic on about 300 systems for several weeks. No Slammer. He calls it effectively dead.</p>
+<p>The conditions aren&#39;t dead. Don&#39;t leave database services reachable from the internet unless they must be. Block that kind of port both ways: inbound from untrusted sources, and outbound, so your infected machine can&#39;t spray everyone else. And treat a confusing patch as a risk in itself. Write down the install order, and test it before an emergency, not during one.</p>
+<p>A worm rated Low knocked ATMs offline, six months after the fix was published. If this kind of story is your thing, subscribe. Config it. Allow it.</p>
+<section class="sources"><h2>Sources</h2><ol><li><a href="https://en.wikipedia.org/wiki/SQL_Slammer" rel="nofollow noopener">SQL Slammer</a> <span class="pub">(Wikipedia)</span></li><li><a href="https://web.archive.org/web/20061110180054/http://www.symantec.com/security_response/writeup.jsp?docid=2003-012502-3306-99" rel="nofollow noopener">W32.SQLExp.Worm - Symantec.com</a> <span class="pub">(web.archive.org)</span></li><li><a href="https://learn.microsoft.com/en-us/security-updates/securitybulletins/2002/ms02-039" rel="nofollow noopener">Microsoft Security Bulletin MS02-039 - Critical</a> <span class="pub">(learn.microsoft.com)</span></li><li><a href="https://www.theregister.com/2003/02/06/slammer_why_security_benefits/" rel="nofollow noopener">Slammer: Why security benefits from proof of concept code</a> <span class="pub">(theregister)</span></li><li><a href="https://www.wired.com/2003/01/microsoft-attacked-by-worm-too/" rel="nofollow noopener">Microsoft Attacked by Worm, Too</a> <span class="pub">(WIRED)</span></li><li><a href="https://www.theregister.com/2003/01/27/atms_isps_hit_by_slammer/" rel="nofollow noopener">ATMs, ISPs hit by Slammer worm spread</a> <span class="pub">(theregister)</span></li><li><a href="https://web.archive.org/web/20090219072838/http://archives.neohapsis.com/archives/ntbugtraq/2003-q1/0011.html" rel="nofollow noopener">Peace of Mind Through Integrity and Insight</a> <span class="pub">(web.archive.org)</span></li></ol></section>
+<p class="note">This article is the script of the video. It was narrated with AI and every claim was checked against the sources above before publishing.</p>
+</main>
+</body>
+</html>
