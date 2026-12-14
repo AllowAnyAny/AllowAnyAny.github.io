@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Conficker: The Worm That Grounded Planes With a Patched Bug | Allow Any Any</title>
+<meta name="description" content="In late 2008, a Windows worm called Conficker spread through a flaw Microsoft had already fixed with an emergency patch.">
+<link rel="canonical" href="https://allowanyany.github.io/videos/2026-12-14-conficker-the-worm-that-grounded-planes-with-a-patched-bug/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Conficker: The Worm That Grounded Planes With a Patched Bug | Allow Any Any">
+<meta property="og:description" content="In late 2008, a Windows worm called Conficker spread through a flaw Microsoft had already fixed with an emergency patch.">
+<meta property="og:url" content="https://allowanyany.github.io/videos/2026-12-14-conficker-the-worm-that-grounded-planes-with-a-patched-bug/">
+<meta property="og:image" content="https://allowanyany.github.io/videos/2026-12-14-conficker-the-worm-that-grounded-planes-with-a-patched-bug/thumb.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/rss+xml" title="Allow Any Any" href="https://allowanyany.github.io/videos/feed.xml">
+<style>:root{--ink:#0F1D2E;--ink2:#16283D;--paper:#F7F5F0;--text:#1B2533;--soft:#5A6778;--amber:#FFB547;--rule:#E2DED5}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--text);font:18px/1.65 Georgia,'Iowan Old Style','Palatino Linotype',serif}
+a{color:#0E5DA8}a:hover{color:var(--ink)}
+.top{background:var(--ink);color:#EAF0F6;padding:14px 20px}.top a{color:#EAF0F6;text-decoration:none;font:700 17px/1 system-ui,'Segoe UI',sans-serif;letter-spacing:.01em}
+.top a span{color:var(--amber)}
+main{max-width:720px;margin:0 auto;padding:36px 20px 64px}
+.kicker{font:600 13px/1.4 system-ui,'Segoe UI',sans-serif;color:var(--soft)}
+h1{font:800 clamp(28px,4.6vw,42px)/1.15 system-ui,'Segoe UI',sans-serif;letter-spacing:-.01em;color:var(--ink);margin:8px 0 18px}
+h2{font:750 23px/1.3 system-ui,'Segoe UI',sans-serif;color:var(--ink);margin:38px 0 8px}
+.lede{font-size:21px;line-height:1.55;color:var(--ink)}
+.video{position:relative;padding-top:56.25%;margin:22px 0 8px;background:#000;border-radius:6px;overflow:hidden}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.watch{font:600 15px/1.4 system-ui,'Segoe UI',sans-serif}
+.sources{margin-top:42px;padding-top:18px;border-top:1px solid var(--rule);font:15px/1.55 system-ui,'Segoe UI',sans-serif}
+.sources ol{padding-left:22px}.sources li{margin:6px 0}.sources .pub{color:var(--soft)}
+.note{margin-top:28px;font:14px/1.5 system-ui,'Segoe UI',sans-serif;color:var(--soft)}
+.list{list-style:none;padding:0;margin:24px 0 0}.list li{display:grid;grid-template-columns:200px 1fr;gap:18px;padding:18px 0;border-top:1px solid var(--rule)}
+.list li.no-img{grid-template-columns:1fr}.list img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:4px;background:var(--ink2)}
+.list h3{font:750 20px/1.3 system-ui,'Segoe UI',sans-serif;margin:0 0 6px}.list h3 a{color:var(--ink);text-decoration:none}.list h3 a:hover{text-decoration:underline}
+.list p{margin:0;font-size:16px;color:var(--soft)}
+.links{display:grid;gap:10px;margin:24px 0 32px}.lnk{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:14px 18px;border:1px solid var(--rule);border-radius:10px;color:var(--ink);text-decoration:none;background:#fff}
+.lnk:hover{border-color:var(--ink)}.lnk b{font:750 19px/1.2 system-ui,'Segoe UI',sans-serif}.lnk span{color:var(--soft);font-size:15px}
+.latest{padding-left:20px}.latest li{margin:6px 0}
+@media (max-width:600px){.list li{grid-template-columns:1fr}body{font-size:17px}}</style>
+</head>
+<body>
+<header class="top"><a href="https://allowanyany.github.io/videos/">Allow Any Any <span>·</span> Articles</a></header>
+<main>
+<div class="kicker">Deep dive · <time datetime="2026-12-14T14:00:00.000Z">December 14, 2026</time></div>
+<h1>Conficker: The Worm That Grounded Planes With a Patched Bug</h1>
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/kClw0XpDVHs" title="Conficker: The Worm That Grounded Planes With a Patched Bug" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+<p class="watch"><a href="https://www.youtube.com/watch?v=kClw0XpDVHs">Watch on YouTube</a></p>
+<h2>The worm that grounded planes</h2>
+<p>January 2009: French Navy aircraft sat grounded because flight plans wouldn&#39;t download. The cause was a Windows worm exploiting a flaw Microsoft had patched three months earlier. The fix existed before the worm did. Conficker still spread to millions of Windows PCs, and some stayed infected for years. The question: how did defenders keep the author from taking control, and still lose?</p>
+<p>The group that fought it wrote down its biggest success and its biggest failure. Hold on to the failure. It&#39;s the part that still applies to your network.</p>
+<h2>A patch many hadn&#39;t installed</h2>
+<p>The way in was a flaw in a network service built into Windows. Microsoft called it MS08-067. A specially crafted request let one infected PC run code on another. Microsoft shipped an emergency fix on October 23, 2008, outside its normal schedule. The first Conficker variant was spotted on November 21, and the second on December 29. By January 15, the French Navy was hit.</p>
+<p>In January 2009, the security firm Qualys surveyed nine million internet addresses. About 30 percent of Windows machines still lacked the patch. And the bug was only one way in. Later versions guessed admin passwords from a built-in list of weak ones. They also hid on USB sticks and waited for Windows AutoRun to launch them.</p>
+<p>Microsoft warned that on infected sticks, the AutoPlay box showed an extra choice: Open folder to view files, Publisher not specified. Picking it ran the worm. Real systems went down. The French Navy quarantined its network. Sheffield hospitals reported over 800 infected computers. Manchester City Council estimated about 1.5 million pounds in disruption.</p>
+<p>How many PCs in total? Nobody agrees. January 2009 estimates ran from 3.5 million to 15 million, in over 190 countries. The bigger question was who was giving them orders.</p>
+<h2>The domain game</h2>
+<p>Infected PCs formed a botnet: hijacked machines waiting for orders. Each day, every copy used the date to generate the same 250 web addresses to check. F-Secure published examples like these. The author only had to register one of them. Any of them could deliver orders, but the worm only ran code signed with the author&#39;s private key.</p>
+<p>On February 12, 2009, Microsoft announced a coalition: ICANN, which oversees web addresses, registries like VeriSign and Neustar, security firms and university researchers. It also offered a 250,000 dollar reward for the people behind the worm. Their plan was tedious and effective. Predict each day&#39;s list, then block or register every address before the author could. Members nicknamed themselves the Conficker Cabal.</p>
+<p>The author answered. A later variant generated 50,000 addresses a day across 110 domain endings, and tried 500 of them. The New York Times reported 10,000. Sources differ. Registries kept pace. Canada&#39;s locked every unregistered .ca name the worm would generate over the next year. Poland&#39;s locked more than 7,000. One member&#39;s credit card bills for domains reportedly hit six figures.</p>
+<p>The author kept up with research, too. Conficker used MD6, a brand-new way of fingerprinting data from MIT&#39;s Ron Rivest. When a flaw was fixed, it switched to the corrected version in about six weeks. Rodney Joffe, director of the Conficker Working Group, said: It&#39;s using the best current practices and state of the art to communicate and to protect itself.</p>
+<p>It also protected itself. It switched off Windows Update and Windows Defender, killed antivirus tools, and blocked security websites. It even patched the hole so only newer Conficker versions could get back in. Five variants arrived between November 2008 and April 2009. Later ones formed a peer-to-peer network, where infected PCs pass updates to each other, so no address list was needed. The Times reported a slip by the group helped that switch.</p>
+<h2>The April 1 scare</h2>
+<p>Fear peaked around April 1, 2009, when a variant&#39;s new update method was set to switch on. CBS&#39;s 60 Minutes called it one of the most dangerous threats ever. The date passed without incident. Its only clearly documented job came days later. Variant E installed Waledac, a program that sends spam, plus a fake antivirus product called SpyProtect 2009, from a server in Ukraine.</p>
+<p>Why so little? Most researchers believe Ukrainian criminals built it. Trend Micro&#39;s Bob McArdle said it got too hot, there was way too much attention on them, and they walked away from it. Who wrote it is disputed. A 2019 Times opinion piece says the FBI points to five men. Wikipedia says four were arrested and one got four years. Our research found no confirmed prosecution of the author.</p>
+<h2>The cleanup that failed</h2>
+<p>Remember the biggest failure? Here it is. The group&#39;s report, funded by US Homeland Security, named stopping the author&#39;s control as its biggest success. Its biggest failure: it couldn&#39;t clean up infected machines. F-Secure&#39;s Toni Koivunen explained the bind: We can see them, but we can&#39;t disinfect them. That would be seen as unauthorised use.</p>
+<p>So infections lingered. Microsoft&#39;s report for late 2014 ranked it the most detected malware on business PCs, spreading on weak passwords. Around 2015, a Delft study saw over a million infected addresses. Where did it hide? Researchers say it likely lingered on unpatched Windows XP machines and abandoned embedded systems. Separately, Paul Vixie, who helped fight the worm, recalled an infected hospital. One of its infected devices was a portable X-ray machine in an operating theatre.</p>
+<p>One internet provider contacted a single customer 36 times, and the infection kept coming back. Wikipedia puts the 2019 count at about 500,000. We found no current figures.</p>
+<h2>What still applies</h2>
+<p>So how did defenders take its controls away and still lose? Cutting off control isn&#39;t a cleanup. Every infected machine still needed someone to actually fix it. The lesson for today: install security updates promptly. Find old Windows XP machines, kiosks and embedded devices, and retire or isolate them. Use strong, unique admin passwords.</p>
+<p>Watch for the warning signs from back then: Windows Update or Defender switched off on their own, security sites that won&#39;t load, and accounts locking out for no clear reason. Criminals learned a lesson too. Many now stay small and split their machines across several botnets. F-Secure&#39;s Sean Sullivan said: It&#39;s a funny business, success can be their undoing.</p>
+<p>In 2009, defenders blocked the author&#39;s main way to send orders. But infected machines stayed infected for years. Config it. Allow it. Subscribe for the next deep dive.</p>
+<section class="sources"><h2>Sources</h2><ol><li><a href="https://en.wikipedia.org/wiki/Conficker" rel="nofollow noopener">Conficker</a> <span class="pub">(Wikipedia)</span></li><li><a href="https://web.archive.org/web/20090627012614/http://www.microsoft.com/protect/computer/viruses/worms/conficker.mspx" rel="nofollow noopener">Computer Worms - Conficker| Microsoft Security</a> <span class="pub">(web.archive.org)</span></li><li><a href="https://web.archive.org/web/20170518194901/http://www.nytimes.com/2009/08/27/technology/27compute.html" rel="nofollow noopener">Defying Experts, Rogue Computer Code Still Lurks</a> <span class="pub">(web.archive.org)</span></li><li><a href="https://web.archive.org/web/20200225070916/https://www.nytimes.com/2009/01/23/technology/internet/23worm.html" rel="nofollow noopener">Worm Infects Millions of Computers Worldwide</a> <span class="pub">(web.archive.org)</span></li><li><a href="https://web.archive.org/web/20090116204100/http://news.bbc.co.uk/1/hi/technology/7832652.stm" rel="nofollow noopener">BBC NEWS | Technology | Three million hit by Windows worm</a> <span class="pub">(web.archive.org)</span></li><li><a href="https://web.archive.org/web/20170118053116/http://www.zdnet.com/article/opening-up-a-can-of-worms-why-wont-conficker-just-die-die-die/" rel="nofollow noopener">Opening up a can of worms: Why won&#39;t Conficker just die, die, die? | ZDNet</a> <span class="pub">(ZDNet)</span></li><li><a href="https://web.archive.org/web/20190630000204/https://www.nytimes.com/2019/06/29/opinion/sunday/conficker-worm-ukraine.html" rel="nofollow noopener">Opinion | The Worm That Nearly Ate the Internet</a> <span class="pub">(web.archive.org)</span></li></ol></section>
+<p class="note">This article is the script of the video. It was narrated with AI and every claim was checked against the sources above before publishing.</p>
+</main>
+</body>
+</html>
