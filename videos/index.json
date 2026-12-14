@@ -1,5 +1,15 @@
 [
  {
+  "slug": "2026-12-14-sql-slammer-376-bytes-that-jammed-the-internet",
+  "title": "SQL Slammer: 376 Bytes That Jammed the Internet",
+  "date": "2026-12-14T17:00:00.000Z",
+  "url": "https://allowanyany.github.io/videos/2026-12-14-sql-slammer-376-bytes-that-jammed-the-internet/",
+  "description": "On Saturday, 25 January 2003, a 376-byte worm called SQL Slammer hit unpatched Microsoft SQL Server 2000 and MSDE machines.",
+  "youtubeId": "EOk2XswpNpE",
+  "formatLabel": "Deep dive",
+  "image": "https://allowanyany.github.io/videos/2026-12-14-sql-slammer-376-bytes-that-jammed-the-internet/thumb.jpg"
+ },
+ {
   "slug": "2026-12-14-conficker-the-worm-that-grounded-planes-with-a-patched-bug",
   "title": "Conficker: The Worm That Grounded Planes With a Patched Bug",
   "date": "2026-12-14T14:00:00.000Z",
