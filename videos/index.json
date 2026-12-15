@@ -1,5 +1,15 @@
 [
  {
+  "slug": "2026-12-15-capital-one-the-firewall-that-handed-over-the-keys",
+  "title": "Capital One: The Firewall That Handed Over the Keys",
+  "date": "2026-12-15T00:00:00.000Z",
+  "url": "https://allowanyany.github.io/videos/2026-12-15-capital-one-the-firewall-that-handed-over-the-keys/",
+  "description": "In 2019, Capital One's web application firewall, the filter in front of its websites, was misconfigured.",
+  "youtubeId": "9lYwgIJ7mzQ",
+  "formatLabel": "Deep dive",
+  "image": "https://allowanyany.github.io/videos/2026-12-15-capital-one-the-firewall-that-handed-over-the-keys/thumb.jpg"
+ },
+ {
   "slug": "2026-12-14-sql-slammer-376-bytes-that-jammed-the-internet",
   "title": "SQL Slammer: 376 Bytes That Jammed the Internet",
   "date": "2026-12-14T17:00:00.000Z",
