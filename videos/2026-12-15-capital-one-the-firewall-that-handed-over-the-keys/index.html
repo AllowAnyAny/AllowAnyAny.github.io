@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Capital One: The Firewall That Handed Over the Keys | Allow Any Any</title>
+<meta name="description" content="In 2019, Capital One&#39;s web application firewall, the filter in front of its websites, was misconfigured.">
+<link rel="canonical" href="https://allowanyany.github.io/videos/2026-12-15-capital-one-the-firewall-that-handed-over-the-keys/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Capital One: The Firewall That Handed Over the Keys | Allow Any Any">
+<meta property="og:description" content="In 2019, Capital One&#39;s web application firewall, the filter in front of its websites, was misconfigured.">
+<meta property="og:url" content="https://allowanyany.github.io/videos/2026-12-15-capital-one-the-firewall-that-handed-over-the-keys/">
+<meta property="og:image" content="https://allowanyany.github.io/videos/2026-12-15-capital-one-the-firewall-that-handed-over-the-keys/thumb.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/rss+xml" title="Allow Any Any" href="https://allowanyany.github.io/videos/feed.xml">
+<style>:root{--ink:#0F1D2E;--ink2:#16283D;--paper:#F7F5F0;--text:#1B2533;--soft:#5A6778;--amber:#FFB547;--rule:#E2DED5}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--text);font:18px/1.65 Georgia,'Iowan Old Style','Palatino Linotype',serif}
+a{color:#0E5DA8}a:hover{color:var(--ink)}
+.top{background:var(--ink);color:#EAF0F6;padding:14px 20px}.top a{color:#EAF0F6;text-decoration:none;font:700 17px/1 system-ui,'Segoe UI',sans-serif;letter-spacing:.01em}
+.top a span{color:var(--amber)}
+main{max-width:720px;margin:0 auto;padding:36px 20px 64px}
+.kicker{font:600 13px/1.4 system-ui,'Segoe UI',sans-serif;color:var(--soft)}
+h1{font:800 clamp(28px,4.6vw,42px)/1.15 system-ui,'Segoe UI',sans-serif;letter-spacing:-.01em;color:var(--ink);margin:8px 0 18px}
+h2{font:750 23px/1.3 system-ui,'Segoe UI',sans-serif;color:var(--ink);margin:38px 0 8px}
+.lede{font-size:21px;line-height:1.55;color:var(--ink)}
+.video{position:relative;padding-top:56.25%;margin:22px 0 8px;background:#000;border-radius:6px;overflow:hidden}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.watch{font:600 15px/1.4 system-ui,'Segoe UI',sans-serif}
+.sources{margin-top:42px;padding-top:18px;border-top:1px solid var(--rule);font:15px/1.55 system-ui,'Segoe UI',sans-serif}
+.sources ol{padding-left:22px}.sources li{margin:6px 0}.sources .pub{color:var(--soft)}
+.note{margin-top:28px;font:14px/1.5 system-ui,'Segoe UI',sans-serif;color:var(--soft)}
+.list{list-style:none;padding:0;margin:24px 0 0}.list li{display:grid;grid-template-columns:200px 1fr;gap:18px;padding:18px 0;border-top:1px solid var(--rule)}
+.list li.no-img{grid-template-columns:1fr}.list img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:4px;background:var(--ink2)}
+.list h3{font:750 20px/1.3 system-ui,'Segoe UI',sans-serif;margin:0 0 6px}.list h3 a{color:var(--ink);text-decoration:none}.list h3 a:hover{text-decoration:underline}
+.list p{margin:0;font-size:16px;color:var(--soft)}
+.links{display:grid;gap:10px;margin:24px 0 32px}.lnk{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:14px 18px;border:1px solid var(--rule);border-radius:10px;color:var(--ink);text-decoration:none;background:#fff}
+.lnk:hover{border-color:var(--ink)}.lnk b{font:750 19px/1.2 system-ui,'Segoe UI',sans-serif}.lnk span{color:var(--soft);font-size:15px}
+.latest{padding-left:20px}.latest li{margin:6px 0}
+@media (max-width:600px){.list li{grid-template-columns:1fr}body{font-size:17px}}</style>
+</head>
+<body>
+<header class="top"><a href="https://allowanyany.github.io/videos/">Allow Any Any <span>·</span> Articles</a></header>
+<main>
+<div class="kicker">Deep dive · <time datetime="2026-12-15T00:00:00.000Z">December 14, 2026</time></div>
+<h1>Capital One: The Firewall That Handed Over the Keys</h1>
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/9lYwgIJ7mzQ" title="Capital One: The Firewall That Handed Over the Keys" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+<p class="watch"><a href="https://www.youtube.com/watch?v=9lYwgIJ7mzQ">Watch on YouTube</a></p>
+<h2>The firewall</h2>
+<p>Capital One&#39;s firewall was meant to keep attackers out. Instead, an attacker tricked it into fetching its own cloud credentials, and it handed them over. The lesson: give every program only the access it needs. This is the 2019 Capital One breach, more than 100 million credit applications. And the person convicted for it was sentenced twice.</p>
+<p>So how does a security tool become the way in? And could the same two setup choices be sitting in your cloud today? By the end, you&#39;ll know what to check.</p>
+<h2>The setup</h2>
+<p>In 2019, Capital One ran a web application firewall on Amazon Web Services, Amazon&#39;s cloud. A web application firewall is a filter that sits in front of a website and inspects traffic. Theirs was open-source: ModSecurity, running with the Apache web server. It ran on a cloud server, and that server had a role, meaning a set of permissions for what it&#39;s allowed to touch.</p>
+<p>The data sat in S3, Amazon&#39;s cloud storage, split into containers called buckets. Keep an eye on that role. That&#39;s where this goes wrong.</p>
+<h2>The keys</h2>
+<p>Every AWS server can call a special internal address to learn about itself. It&#39;s called the instance metadata service. One thing it hands out is temporary access keys for that server&#39;s role. Capital One&#39;s firewall was misconfigured. That let an attacker use server-side request forgery, which means tricking a server into making a request on the attacker&#39;s behalf. Here, the request went to the metadata service.</p>
+<p>The metadata service answered with temporary credentials for the firewall&#39;s role. That role had more permissions than it needed. It could list and read S3 storage buckets. Default ModSecurity rule sets didn&#39;t detect this kind of request. According to secondary coverage of the criminal complaint, the attacker reached data in more than 700 buckets.</p>
+<p>Short summaries, including Wikipedia&#39;s breach list, call the cause an unsecured S3 bucket. The detailed account from KrebsOnSecurity is a chain: a misconfigured firewall, a forged request, and a role with too much access. Amazon&#39;s position is that the cause was the firewall&#39;s misconfiguration. It says the fault was not in AWS&#39;s permission system, the metadata service, or Amazon&#39;s own firewall product. We found no public post-mortem from Capital One.</p>
+<p>Evan Johnson of Cloudflare, quoted by Krebs: &quot;SSRF has become the most serious vulnerability facing organizations that use public clouds.&quot; SSRF is that same forged-request trick.</p>
+<h2>Arrest and fine</h2>
+<p>Then came the arrest. In late July 2019, on a Monday according to Krebs, Paige Thompson was arrested. She was a former Amazon Web Services employee, charged with stealing more than 100 million consumer credit applications. How was it discovered? Our sources don&#39;t say who noticed first. The dates usually given for the break-in and for Capital One&#39;s announcement aren&#39;t confirmed either, so we&#39;ll stick to what is.</p>
+<p>The number of people affected depends on who you ask. About 106 million, in some coverage and on Wikipedia&#39;s list. About 100 million accounts, per Fortune and CBS. About 98 million US residents, in coverage of the settlement. The regulator&#39;s reasoning matters more than the number. On August 6, 2020, the OCC, a US bank regulator, fined Capital One 80 million dollars. It also issued a consent order and a cease and desist order.</p>
+<p>The fine wasn&#39;t for being hacked. The OCC said Capital One moved major IT work to the public cloud without effective risk assessment, and didn&#39;t fix the gaps in time. It did credit the bank&#39;s customer notification. Separately, Capital One agreed to pay 190 million dollars to settle a consumer class action. Capital One and Amazon both denied liability. We couldn&#39;t confirm final court approval.</p>
+<h2>Sentenced twice</h2>
+<p>Now, the second sentencing from the start. In June 2022, Thompson was convicted of wire fraud, five counts of unauthorized access to a protected computer, and damaging a protected computer. She was acquitted of identity theft and access device fraud. On October 4, 2022, Judge Robert Lasnik sentenced her to time served and five years of probation. Prosecutors had asked for seven years. The judge cited her mental health and transgender status.</p>
+<p>Prosecutors appealed. The Ninth Circuit, a federal appeals court, threw out the probation-only sentence. It said probation alone did not meet the goal of deterrence. Our sources don&#39;t give the date of the ruling. In late October 2025, Lasnik sentenced her again: time served, five years of supervised release including three years of home confinement, and 250 hours of community service.</p>
+<p>Sentencing guidelines suggested 135 to 168 months. Prosecutors asked for 84. CyberScoop reports that a 40.7 million dollar restitution order, meaning money owed to victims, was kept. We found no Justice Department confirmation. So the second sentence still added no new prison time. What changed was supervision: home confinement and community service, where before there was probation alone.</p>
+<h2>What to check</h2>
+<p>Back to the question. The security tool became the way in through two ordinary setup choices. One was a firewall that could be tricked into fetching internal addresses. The other was a role with far wider access than the firewall needed. Rich Mogull, quoted by Krebs, pointed to a skills and knowledge gap as work moves to the cloud. AWS later released version 2 of the metadata service. It requires a token before it answers.</p>
+<p>If you run anything on AWS, check four things. Trim every role to only the access it needs. Move servers to metadata version 2. Test web apps for forged requests. And monitor access to credentials and storage. For IT leaders, the regulator&#39;s lesson: treat a cloud move as a security review, not just a hosting change. For anyone caught in a breach, the FTC advises checking statements monthly and reviewing credit reports for accounts you didn&#39;t open.</p>
+<p>A security tool with too much access is one more way in. Config it. Allow it. And subscribe for the next deep dive.</p>
+<section class="sources"><h2>Sources</h2><ol><li><a href="https://en.wikipedia.org/wiki/List_of_data_breaches" rel="nofollow noopener">List of data breaches</a> <span class="pub">(Wikipedia)</span></li><li><a href="https://web.archive.org/web/20100620010814/http://www.colorado.gov/cs/Satellite/HCPF/HCPF/1251575270108" rel="nofollow noopener">HCPF:HIPAA Data Incident</a> <span class="pub">(web.archive.org)</span></li><li><a href="https://web.archive.org/web/20121105015929/http://www.hhs.gov/ocr/privacy/hipaa/administrative/breachnotificationrule/breachtool.html" rel="nofollow noopener">Breaches Affecting 500 or More Individuals</a> <span class="pub">(web.archive.org)</span></li><li><a href="https://web.archive.org/web/20130619143218/https://www.bbc.co.uk/news/world-middle-east-18724328" rel="nofollow noopener">Wikileaks releasing &#39;Syria files&#39;</a> <span class="pub">(BBC News)</span></li><li><a href="https://web.archive.org/web/20120710135536/http://www.forbes.com/sites/andygreenberg/2012/07/05/wikileaks-announces-its-largest-release-yet-in-the-syria-files-2-4-million-emails-from-syrian-officials-and-companies/" rel="nofollow noopener">WikiLeaks Announces Massive Release With The &#39;Syria Files&#39;: 2.4 Million Emails From Syrian Officials And Companies - Forbes</a> <span class="pub">(Forbes)</span></li><li><a href="https://web.archive.org/web/20090808072159/http://www.ng.mil/features/identity/default.aspx" rel="nofollow noopener">The National Guard - Army NCO of The Year</a> <span class="pub">(web.archive.org)</span></li><li><a href="https://web.archive.org/web/20150113200531/http://www.reuters.com/article/2013/05/09/us-usa-hack-washingtonstate-idUSBRE9480YY20130509" rel="nofollow noopener">Washington State system hacked, data of thousands at risk</a> <span class="pub">(Reuters)</span></li></ol></section>
+<p class="note">This article is the script of the video. It was narrated with AI and every claim was checked against the sources above before publishing.</p>
+</main>
+</body>
+</html>
