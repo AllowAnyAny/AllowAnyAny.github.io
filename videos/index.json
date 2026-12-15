@@ -1,5 +1,15 @@
 [
  {
+  "slug": "2026-12-15-operation-aurora-the-database-google-didnt-mention",
+  "title": "Operation Aurora: The Database Google Didn't Mention",
+  "date": "2026-12-15T17:00:00.000Z",
+  "url": "https://allowanyany.github.io/videos/2026-12-15-operation-aurora-the-database-google-didnt-mention/",
+  "description": "In 2009, attackers working from China broke into Google and dozens of other companies.",
+  "youtubeId": "KaV2EMdzySw",
+  "formatLabel": "Deep dive",
+  "image": "https://allowanyany.github.io/videos/2026-12-15-operation-aurora-the-database-google-didnt-mention/thumb.jpg"
+ },
+ {
   "slug": "2026-12-15-apple-patches-keystroke-logging-flaw-what-admins-patch-first",
   "title": "Apple patches keystroke-logging flaw: what admins patch first",
   "date": "2026-12-15T14:57:12.482Z",
