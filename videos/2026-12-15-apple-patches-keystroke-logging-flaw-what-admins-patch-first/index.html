@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Apple patches keystroke-logging flaw: what admins patch first | Allow Any Any</title>
+<meta name="description" content="On December 14, 2026, Apple shipped security updates for iOS and iPadOS 27.3 and 26.7.4, macOS Golden Gate 27.3, Tahoe 26.7.4 and Sequoia 15.8.4, plus tvOS, watchOS, visionOS, Safari and Xcode.">
+<link rel="canonical" href="https://allowanyany.github.io/videos/2026-12-15-apple-patches-keystroke-logging-flaw-what-admins-patch-first/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Apple patches keystroke-logging flaw: what admins patch first | Allow Any Any">
+<meta property="og:description" content="On December 14, 2026, Apple shipped security updates for iOS and iPadOS 27.3 and 26.7.4, macOS Golden Gate 27.3, Tahoe 26.7.4 and Sequoia 15.8.4, plus tvOS, watchOS, visionOS, Safari and Xcode.">
+<meta property="og:url" content="https://allowanyany.github.io/videos/2026-12-15-apple-patches-keystroke-logging-flaw-what-admins-patch-first/">
+<meta property="og:image" content="https://allowanyany.github.io/videos/2026-12-15-apple-patches-keystroke-logging-flaw-what-admins-patch-first/thumb.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/rss+xml" title="Allow Any Any" href="https://allowanyany.github.io/videos/feed.xml">
+<style>:root{--ink:#0F1D2E;--ink2:#16283D;--paper:#F7F5F0;--text:#1B2533;--soft:#5A6778;--amber:#FFB547;--rule:#E2DED5}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--text);font:18px/1.65 Georgia,'Iowan Old Style','Palatino Linotype',serif}
+a{color:#0E5DA8}a:hover{color:var(--ink)}
+.top{background:var(--ink);color:#EAF0F6;padding:14px 20px}.top a{color:#EAF0F6;text-decoration:none;font:700 17px/1 system-ui,'Segoe UI',sans-serif;letter-spacing:.01em}
+.top a span{color:var(--amber)}
+main{max-width:720px;margin:0 auto;padding:36px 20px 64px}
+.kicker{font:600 13px/1.4 system-ui,'Segoe UI',sans-serif;color:var(--soft)}
+h1{font:800 clamp(28px,4.6vw,42px)/1.15 system-ui,'Segoe UI',sans-serif;letter-spacing:-.01em;color:var(--ink);margin:8px 0 18px}
+h2{font:750 23px/1.3 system-ui,'Segoe UI',sans-serif;color:var(--ink);margin:38px 0 8px}
+.lede{font-size:21px;line-height:1.55;color:var(--ink)}
+.video{position:relative;padding-top:56.25%;margin:22px 0 8px;background:#000;border-radius:6px;overflow:hidden}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.watch{font:600 15px/1.4 system-ui,'Segoe UI',sans-serif}
+.sources{margin-top:42px;padding-top:18px;border-top:1px solid var(--rule);font:15px/1.55 system-ui,'Segoe UI',sans-serif}
+.sources ol{padding-left:22px}.sources li{margin:6px 0}.sources .pub{color:var(--soft)}
+.note{margin-top:28px;font:14px/1.5 system-ui,'Segoe UI',sans-serif;color:var(--soft)}
+.list{list-style:none;padding:0;margin:24px 0 0}.list li{display:grid;grid-template-columns:200px 1fr;gap:18px;padding:18px 0;border-top:1px solid var(--rule)}
+.list li.no-img{grid-template-columns:1fr}.list img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:4px;background:var(--ink2)}
+.list h3{font:750 20px/1.3 system-ui,'Segoe UI',sans-serif;margin:0 0 6px}.list h3 a{color:var(--ink);text-decoration:none}.list h3 a:hover{text-decoration:underline}
+.list p{margin:0;font-size:16px;color:var(--soft)}
+.links{display:grid;gap:10px;margin:24px 0 32px}.lnk{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:14px 18px;border:1px solid var(--rule);border-radius:10px;color:var(--ink);text-decoration:none;background:#fff}
+.lnk:hover{border-color:var(--ink)}.lnk b{font:750 19px/1.2 system-ui,'Segoe UI',sans-serif}.lnk span{color:var(--soft);font-size:15px}
+.latest{padding-left:20px}.latest li{margin:6px 0}
+@media (max-width:600px){.list li{grid-template-columns:1fr}body{font-size:17px}}</style>
+</head>
+<body>
+<header class="top"><a href="https://allowanyany.github.io/videos/">Allow Any Any <span>·</span> Articles</a></header>
+<main>
+<div class="kicker">Exploited now · <time datetime="2026-12-15T14:57:12.482Z">December 15, 2026</time></div>
+<h1>Apple patches keystroke-logging flaw: what admins patch first</h1>
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/bjbQ5clcpqE" title="Apple patches keystroke-logging flaw: what admins patch first" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+<p class="watch"><a href="https://www.youtube.com/watch?v=bjbQ5clcpqE">Watch on YouTube</a></p>
+<h2>The verdict</h2>
+<p>Apple just patched a flaw that could let an unprivileged app log what you type in other apps, even in secure input mode. Patch this week, on schedule. This isn&#39;t an emergency. SANS counts 331 fixes, and none are labeled as already exploited. But two known issues may still be open after you update. I&#39;ll get to both.</p>
+<h2>What shipped</h2>
+<p>Apple shipped these on December 14. Five iPhone, iPad and Mac trains got fixes the same day: iOS and iPadOS 27.3 and 26.7.4, macOS Golden Gate 27.3, Tahoe 26.7.4 and Sequoia 15.8.4. tvOS, watchOS, visionOS, Safari and Xcode got 27.3 too. Malwarebytes reports the iPhone update alone fixes more than 100 security issues. Most headlines led with Siri AI instead.</p>
+<h2>The keystroke bug</h2>
+<p>Malwarebytes says that could include passwords, and that credential-stealing malware would value it. Apple credits the find to itself and fixed it with improved validation. No public exploit code was found. Which builds carry the fix? Apple&#39;s advisories list it for macOS Golden Gate 27.3 and tvOS 27.3. Malwarebytes calls it an iOS flaw, but Apple&#39;s iOS entry wasn&#39;t retrieved, so exact iOS versions are unconfirmed.</p>
+<h2>Admin triage</h2>
+<p>For a managed fleet, two other bugs matter more, because they&#39;re reachable over the network. In OpenSSH, a remote attacker may run arbitrary code. In Remote Management, a network attacker may log in without valid credentials. Exploitation status: none confirmed. The bugs checked are not on CISA&#39;s list of vulnerabilities used in real attacks. No source gives a severity score, and there are no exposure counts.</p>
+<p>Credential bugs cluster here too. A local attacker could pull Keychain items. A sandboxed app could reach the System Keychain. And in Messages, an app may leak credentials. Several macOS builds also fix bugs where an app may gain root, the top privilege level. Tahoe 26.7.4 fixes a quarantine bypass where an archive may slip past Gatekeeper, macOS&#39;s check on downloaded files. Next, the patch order.</p>
+<h2>Patch order</h2>
+<p>First, any Apple devices with Remote Management or SSH enabled. Our sources don&#39;t say which OS builds carry those two fixes, so confirm in Apple&#39;s advisories. Then every Mac: Golden Gate 27.3, Tahoe 26.7.4, Sequoia 15.8.4. Then iPhones and iPads to 27.3, or 26.7.4 for older models like the iPad 8th generation. On the device: Settings, General, Software Update. Apple TV 4K, second generation and later, goes to tvOS 27.3.</p>
+<h2>Not confirmed fixed</h2>
+<p>Now the two issues that aren&#39;t confirmed fixed. SANS says the hotd0g iOS sandbox escape, an app breaking out of its locked-down area, doesn&#39;t appear to be fixed. Another sandbox fix in this release might cover it. Second, Binance reported a flaw where a malicious app reads other apps&#39; local files on iOS 26.7.1, 27.0.1 and 27.2. It needs an app installed outside the App Store. A fix in 27.3 isn&#39;t confirmed.</p>
+<p>Until then, enforce App Store-only installs where your management tools allow it. And watch Apple&#39;s security releases page for a hotd0g fix.</p>
+<h2>Bigger picture</h2>
+<p>The bigger picture: SANS notes Apple&#39;s yearly patch counts are rising, though more slowly than at vendors like Microsoft. And this release widens Siri AI&#39;s reach into personal data across apps. At the same time, macOS adds tighter limits on what apps can touch. Both deserve a look in your device policy. Patch on schedule, and do the network-reachable Macs first. Config it. Allow it. Subscribe for the next triage.</p>
+<section class="sources"><h2>Sources</h2><ol><li><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-112411" rel="nofollow noopener">Structured vulnerability data</a> <span class="pub">(NVD / CISA KEV / FIRST EPSS)</span></li><li><a href="https://support.apple.com/en-us/150141" rel="nofollow noopener">About the security content of iOS 27.3 and iPadOS 27.3 - Apple Support</a> <span class="pub">(Apple security releases)</span></li><li><a href="https://support.apple.com/en-us/150142" rel="nofollow noopener">About the security content of iOS 26.7.4 and iPadOS 26.7.4 - Apple Support</a> <span class="pub">(Apple security releases)</span></li><li><a href="https://support.apple.com/en-us/150143" rel="nofollow noopener">About the security content of macOS Golden Gate 27.3 - Apple Support</a> <span class="pub">(Apple security releases)</span></li><li><a href="https://support.apple.com/en-us/150144" rel="nofollow noopener">About the security content of macOS Tahoe 26.7.4 - Apple Support</a> <span class="pub">(Apple security releases)</span></li><li><a href="https://support.apple.com/en-us/150145" rel="nofollow noopener">About the security content of macOS Sequoia 15.8.4 - Apple Support</a> <span class="pub">(Apple security releases)</span></li><li><a href="https://support.apple.com/en-us/150146" rel="nofollow noopener">About the security content of tvOS 27.3 - Apple Support</a> <span class="pub">(Apple security releases)</span></li><li><a href="https://www.malwarebytes.com/blog/bugs/2026/12/apple-fixes-flaw-that-could-expose-passwords-as-you-type" rel="nofollow noopener">Apple fixes flaw that could expose passwords as you type</a> <span class="pub">(Malwarebytes Labs)</span></li><li><a href="https://www.helpnetsecurity.com/2026/12/15/apple-27-3-software-updates/" rel="nofollow noopener">Apple 27.3 updates expand Siri AI’s reach into personal data</a> <span class="pub">(Help Net Security)</span></li><li><a href="https://isc.sans.edu/diary/rss/33626" rel="nofollow noopener">Apple Patches December 2026, (Tue, Dec 15th)</a> <span class="pub">(SANS ISC)</span></li><li><a href="https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability" rel="nofollow noopener">Apple’s iOS 27.3 update expands Siri AI</a> <span class="pub">(The Verge)</span></li><li><a href="https://www.macrumors.com/2026/12/14/apple-releases-macos-27-3/" rel="nofollow noopener">Apple Releases macOS Golden Gate 27.3 With Live Activities, Safari Vertical Tabs, AI Privacy Controls and More</a> <span class="pub">(MacRumors (updates and security))</span></li></ol></section>
+<p class="note">This article is the script of the video. It was narrated with AI and every claim was checked against the sources above before publishing.</p>
+</main>
+</body>
+</html>
