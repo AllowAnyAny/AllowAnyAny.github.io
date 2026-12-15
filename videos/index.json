@@ -1,5 +1,15 @@
 [
  {
+  "slug": "2026-12-15-apple-patches-keystroke-logging-flaw-what-admins-patch-first",
+  "title": "Apple patches keystroke-logging flaw: what admins patch first",
+  "date": "2026-12-15T14:57:12.482Z",
+  "url": "https://allowanyany.github.io/videos/2026-12-15-apple-patches-keystroke-logging-flaw-what-admins-patch-first/",
+  "description": "On December 14, 2026, Apple shipped security updates for iOS and iPadOS 27.3 and 26.7.4, macOS Golden Gate 27.3, Tahoe 26.7.4 and Sequoia 15.8.4, plus tvOS, watchOS, visionOS, Safari and Xcode.",
+  "youtubeId": "bjbQ5clcpqE",
+  "formatLabel": "Exploited now",
+  "image": "https://allowanyany.github.io/videos/2026-12-15-apple-patches-keystroke-logging-flaw-what-admins-patch-first/thumb.jpg"
+ },
+ {
   "slug": "2026-12-15-opms-big-bang-cleanup-missed-the-second-hacker",
   "title": "OPM's 'Big Bang' Cleanup Missed the Second Hacker",
   "date": "2026-12-15T14:00:00.000Z",
