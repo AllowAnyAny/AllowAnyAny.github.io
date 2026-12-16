@@ -1,5 +1,15 @@
 [
  {
+  "slug": "2026-12-16-cisco-asa-1010-vpn-bug-exploited-the-september-patch-catch",
+  "title": "Cisco ASA 10/10 VPN bug exploited: the September patch catch",
+  "date": "2026-12-16T19:25:40.568Z",
+  "url": "https://allowanyany.github.io/videos/2026-12-16-cisco-asa-1010-vpn-bug-exploited-the-september-patch-catch/",
+  "description": "Cisco has disclosed a heap buffer overflow in the VPN web server of Secure Firewall ASA and Firewall Threat Defense (FTD).",
+  "youtubeId": "f3uj37d8oJ0",
+  "formatLabel": "Exploited now",
+  "image": "https://allowanyany.github.io/videos/2026-12-16-cisco-asa-1010-vpn-bug-exploited-the-september-patch-catch/thumb.jpg"
+ },
+ {
   "slug": "2026-12-16-apple-273-install-this-week-older-devices-get-something-else",
   "title": "Apple 27.3: Install This Week (Older Devices Get Something Else)",
   "date": "2026-12-16T17:00:00.000Z",
