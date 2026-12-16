@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kaseya VSA: The Hot-Fix That Was Ransomware | Allow Any Any</title>
+<meta name="description" content="On Friday 2 July 2021, the REvil ransomware gang broke into internet-facing Kaseya VSA servers and pushed ransomware disguised as a routine &quot;Kaseya VSA Agent Hot-fix&quot; to the businesses those IT providers looked after.">
+<link rel="canonical" href="https://allowanyany.github.io/videos/2026-12-16-kaseya-vsa-the-hot-fix-that-was-ransomware/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Kaseya VSA: The Hot-Fix That Was Ransomware | Allow Any Any">
+<meta property="og:description" content="On Friday 2 July 2021, the REvil ransomware gang broke into internet-facing Kaseya VSA servers and pushed ransomware disguised as a routine &quot;Kaseya VSA Agent Hot-fix&quot; to the businesses those IT providers looked after.">
+<meta property="og:url" content="https://allowanyany.github.io/videos/2026-12-16-kaseya-vsa-the-hot-fix-that-was-ransomware/">
+<meta property="og:image" content="https://allowanyany.github.io/videos/2026-12-16-kaseya-vsa-the-hot-fix-that-was-ransomware/thumb.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/rss+xml" title="Allow Any Any" href="https://allowanyany.github.io/videos/feed.xml">
+<style>:root{--ink:#0F1D2E;--ink2:#16283D;--paper:#F7F5F0;--text:#1B2533;--soft:#5A6778;--amber:#FFB547;--rule:#E2DED5}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--text);font:18px/1.65 Georgia,'Iowan Old Style','Palatino Linotype',serif}
+a{color:#0E5DA8}a:hover{color:var(--ink)}
+.top{background:var(--ink);color:#EAF0F6;padding:14px 20px}.top a{color:#EAF0F6;text-decoration:none;font:700 17px/1 system-ui,'Segoe UI',sans-serif;letter-spacing:.01em}
+.top a span{color:var(--amber)}
+main{max-width:720px;margin:0 auto;padding:36px 20px 64px}
+.kicker{font:600 13px/1.4 system-ui,'Segoe UI',sans-serif;color:var(--soft)}
+h1{font:800 clamp(28px,4.6vw,42px)/1.15 system-ui,'Segoe UI',sans-serif;letter-spacing:-.01em;color:var(--ink);margin:8px 0 18px}
+h2{font:750 23px/1.3 system-ui,'Segoe UI',sans-serif;color:var(--ink);margin:38px 0 8px}
+.lede{font-size:21px;line-height:1.55;color:var(--ink)}
+.video{position:relative;padding-top:56.25%;margin:22px 0 8px;background:#000;border-radius:6px;overflow:hidden}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.watch{font:600 15px/1.4 system-ui,'Segoe UI',sans-serif}
+.sources{margin-top:42px;padding-top:18px;border-top:1px solid var(--rule);font:15px/1.55 system-ui,'Segoe UI',sans-serif}
+.sources ol{padding-left:22px}.sources li{margin:6px 0}.sources .pub{color:var(--soft)}
+.note{margin-top:28px;font:14px/1.5 system-ui,'Segoe UI',sans-serif;color:var(--soft)}
+.list{list-style:none;padding:0;margin:24px 0 0}.list li{display:grid;grid-template-columns:200px 1fr;gap:18px;padding:18px 0;border-top:1px solid var(--rule)}
+.list li.no-img{grid-template-columns:1fr}.list img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:4px;background:var(--ink2)}
+.list h3{font:750 20px/1.3 system-ui,'Segoe UI',sans-serif;margin:0 0 6px}.list h3 a{color:var(--ink);text-decoration:none}.list h3 a:hover{text-decoration:underline}
+.list p{margin:0;font-size:16px;color:var(--soft)}
+.links{display:grid;gap:10px;margin:24px 0 32px}.lnk{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:14px 18px;border:1px solid var(--rule);border-radius:10px;color:var(--ink);text-decoration:none;background:#fff}
+.lnk:hover{border-color:var(--ink)}.lnk b{font:750 19px/1.2 system-ui,'Segoe UI',sans-serif}.lnk span{color:var(--soft);font-size:15px}
+.latest{padding-left:20px}.latest li{margin:6px 0}
+@media (max-width:600px){.list li{grid-template-columns:1fr}body{font-size:17px}}</style>
+</head>
+<body>
+<header class="top"><a href="https://allowanyany.github.io/videos/">Allow Any Any <span>·</span> Articles</a></header>
+<main>
+<div class="kicker">Deep dive · <time datetime="2026-12-16T14:00:00.000Z">December 16, 2026</time></div>
+<h1>Kaseya VSA: The Hot-Fix That Was Ransomware</h1>
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/g-lItxlnpZQ" title="Kaseya VSA: The Hot-Fix That Was Ransomware" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+<p class="watch"><a href="https://www.youtube.com/watch?v=g-lItxlnpZQ">Watch on YouTube</a></p>
+<h2>Warned April 6</h2>
+<p>April 6, 2021: Dutch researchers warn Kaseya about flaws in its remote-management software. July 2: a ransomware gang exploits some of them. The fixes weren&#39;t finished. The ransomware arrived as a routine update from a tool those computers already trusted. Businesses that never bought Kaseya were still encrypted. If an outside IT company runs your computers, you have the same setup.</p>
+<p>So the question is: how did a three-month head start still lose? And at the end there&#39;s a twist. A key that could unlock every victim reportedly sat with someone for about three weeks.</p>
+<h2>The trusted tool</h2>
+<p>Kaseya makes VSA, short for Virtual System Administrator. It&#39;s remote-management software: one console that lets an IT team monitor and update many computers at once. Its customers include enterprises and managed service providers. Those are outside IT firms that look after computers for small and medium businesses. Kaseya says over 40,000 organizations use at least one of its products.</p>
+<p>Sophos, a security company, explained why that&#39;s a target. Customer computers trust a VSA server completely. Whatever task it sends, they carry out without question.</p>
+<h2>The race</h2>
+<p>Spring 2021. Wietse Boonstra, a researcher at the Dutch Institute for Vulnerability Disclosure, finds seven flaws in VSA. Sources disagree on exactly when. On April 6, the institute contacts Kaseya. Then the patching starts. Kaseya ships fixes on April 10 and May 8. On June 4, the researchers hand Kaseya a list of VSA servers exposed to the internet. A June 26 cloud update fixes more.</p>
+<p>The catch is that the June 26 fix was for Kaseya&#39;s cloud. Servers that IT firms ran on their own hardware got the full patch only after the attack. That was July 11 by Tenable&#39;s account. Another source says July 20. Victor Gevers at the institute said both sides did their best. He called it an easy-to-find bug and said that&#39;s probably why the attackers got there first. How the gang learned of it, he couldn&#39;t explain.</p>
+<h2>Friday, July 2</h2>
+<p>Here&#39;s how they used it. Friday, July 2, 2021, the start of the US Independence Day weekend. REvil, a Russia-based ransomware gang, goes after VSA servers that face the internet. Security firm Huntress said, with high confidence, that it started with an authentication bypass, which means logging in without valid credentials. Then the attackers uploaded a payload and ran commands. Other reports named different bug types.</p>
+<p>Next they turned VSA&#39;s own update feature against its customers. A task called &#39;Kaseya VSA Agent Hot-fix&#39; went out to the Windows computers those servers managed. The hot-fix was REvil ransomware. Two details helped it slip through. Antivirus was usually told to ignore VSA&#39;s working folders. And the payload dropped an old copy of Microsoft&#39;s own Windows Defender program, then used it to run the encryptor.</p>
+<p>Kaseya said there&#39;s no evidence its code was tampered with. Researchers think the attackers hit individual servers run by IT firms. According to Wired, whether Kaseya&#39;s central systems were reached was still unclear.</p>
+<h2>The response</h2>
+<p>At 2 PM Eastern that day, Kaseya&#39;s CEO, Fred Voccola, told customers to shut down their VSA servers immediately. He said one of the attacker&#39;s first moves was cutting off admin access. Kaseya also took its own cloud version offline and notified the FBI and CISA, the US cybersecurity agency. Late Friday, CISA told organizations to follow Kaseya&#39;s shutdown advice.</p>
+<h2>The fallout</h2>
+<p>In Sweden, the Coop supermarket chain&#39;s tills and self-checkouts stopped working. Early reports said 500 stores closed. Later reporting says about 800. Coop never used Kaseya, but one of its software suppliers, Visma, did. Some stores were in small villages with no other food shop. Coop paid no ransom and rebuilt its systems from scratch. Schools in New Zealand and a town in Maryland were also hit.</p>
+<p>So how many victims were there? Kaseya first said fewer than 40 direct customers, then fewer than 60. It estimated 800 to 1,500 businesses further down the chain. Other counts differ, and no total is settled. REvil claimed more than a million infected systems. It demanded 70 million dollars in Bitcoin for a universal decryptor, one key that unlocks everyone. The million figure was never verified.</p>
+<h2>The key</h2>
+<p>Remember that key? In late July, Kaseya announced it had a universal decryptor from a &#39;trusted third party&#39;. Emsisoft, a security company, helped turn it into a recovery tool. Kaseya said it paid no ransom. Here&#39;s the twist. In September, the Washington Post reported that the key came from the FBI. The FBI had held it for about three weeks to run an operation against REvil. On July 13 the gang went offline before that could happen.</p>
+<p>That account comes from the press, not an FBI statement. Director Wray said keys take time to validate. One business owner said that by the time the key arrived, they&#39;d already started full restoration.</p>
+<h2>The arrests</h2>
+<p>Ukrainian national Yaroslav Vasinskyi was arrested in Poland on October 8, 2021, and charged over the Kaseya attack. He was extradited to the US in March 2022. In May 2024 he was sentenced to 13 years and seven months and ordered to pay over 16 million dollars. Sources differ on whether he wrote REvil&#39;s code or only deployed it.</p>
+<p>A Russian national, Yevgeniy Polyanin, was charged, and 6.1 million dollars traced to him was seized. He&#39;s believed to be in Russia. Russia&#39;s own REvil prosecutions focused on bank-card fraud, not attacks abroad.</p>
+<h2>The lesson</h2>
+<p>The risk was already known. CISA warned in 2018 that attackers were targeting IT service providers. Former Kaseya staff told Bloomberg they raised security concerns between 2017 and 2020. So how did a three-month head start lose? The institute&#39;s Victor Gevers called the bug easy to find. The fix hadn&#39;t reached every server. And the target was the tool those computers obeyed without question.</p>
+<p>If an outside IT firm runs your computers, ask them three things. Which remote-management tool do you use? How fast do you patch it? Can its server be reached from the open internet? If you run that server yourself, treat it as your most sensitive system. Patch it fast, harden it, and isolate it. Then check what your antivirus is told to ignore.</p>
+<p>Coop never bought Kaseya, so look past your suppliers to their suppliers. For official ransomware prevention and response guidance, the US Justice Department points to StopRansomware.gov. The tool that can change every computer you own should be the hardest thing to reach and the fastest thing you patch. Config it. Allow it. Subscribe for the next deep dive.</p>
+<section class="sources"><h2>Sources</h2><ol><li><a href="https://en.wikipedia.org/wiki/Kaseya_VSA_ransomware_attack" rel="nofollow noopener">Kaseya VSA ransomware attack</a> <span class="pub">(Wikipedia)</span></li><li><a href="https://web.archive.org/web/20211110083212/https://www.wired.com/story/revil-ransomware-supply-chain-technique/" rel="nofollow noopener">How REvil Ransomware Took Out Thousands of Business at Once</a> <span class="pub">(Wired)</span></li><li><a href="https://web.archive.org/web/20210928164532/https://www.wsj.com/articles/ransomware-group-behind-meat-supply-attack-threatens-hundreds-of-new-targets-11625285071" rel="nofollow noopener">Ransomware Attack Affecting Likely Thousands of Targets Drags On</a> <span class="pub">(WSJ)</span></li><li><a href="https://web.archive.org/web/20210816092807/https://www.zdnet.com/article/updated-kaseya-ransomware-attack-faq-what-we-know-now/" rel="nofollow noopener">Updated Kaseya ransomware attack FAQ: What we know now | ZDNet</a> <span class="pub">(ZDNet)</span></li><li><a href="https://web.archive.org/web/20211111153625/https://www.justice.gov/opa/pr/ukrainian-arrested-and-charged-ransomware-attack-kaseya" rel="nofollow noopener">Ukrainian Arrested and Charged with Ransomware Attack on Kaseya</a> <span class="pub">(web.archive.org)</span></li><li><a href="https://web.archive.org/web/20210923062247/https://www.forbes.com/sites/martingiles/2021/07/03/ransomware-attacks-sparked-by-cyberattack-on-kaseya/" rel="nofollow noopener">A New Wave Of Ransomware Has Been Sparked By A Cyberattack On Tech Provider Kaseya</a> <span class="pub">(Forbes)</span></li><li><a href="https://web.archive.org/web/20211005194143/https://www.bbc.com/news/technology-57707530" rel="nofollow noopener">Swedish Coop supermarkets shut due to US ransomware cyber-attack</a> <span class="pub">(BBC News)</span></li></ol></section>
+<p class="note">This article is the script of the video. It was narrated with AI and every claim was checked against the sources above before publishing.</p>
+</main>
+</body>
+</html>
