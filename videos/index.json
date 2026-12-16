@@ -1,5 +1,15 @@
 [
  {
+  "slug": "2026-12-16-kaseya-vsa-the-hot-fix-that-was-ransomware",
+  "title": "Kaseya VSA: The Hot-Fix That Was Ransomware",
+  "date": "2026-12-16T14:00:00.000Z",
+  "url": "https://allowanyany.github.io/videos/2026-12-16-kaseya-vsa-the-hot-fix-that-was-ransomware/",
+  "description": "On Friday 2 July 2021, the REvil ransomware gang broke into internet-facing Kaseya VSA servers and pushed ransomware disguised as a routine \"Kaseya VSA Agent Hot-fix\" to the businesses those IT providers looked after.",
+  "youtubeId": "g-lItxlnpZQ",
+  "formatLabel": "Deep dive",
+  "image": "https://allowanyany.github.io/videos/2026-12-16-kaseya-vsa-the-hot-fix-that-was-ransomware/thumb.jpg"
+ },
+ {
   "slug": "2026-12-16-knight-capital-97-warnings-one-missed-server-460m-lost",
   "title": "Knight Capital: 97 Warnings, One Missed Server, $460M Lost",
   "date": "2026-12-16T00:00:00.000Z",
