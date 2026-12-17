@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Siemens SENTRON: Linux kernel bug, no fix yet | Allow Any Any</title>
+<meta name="description" content="A use-after-free bug in the Linux kernel&#39;s IPv4 TCP handshake code is rated 9.8 out of 10 for severity.">
+<link rel="canonical" href="https://allowanyany.github.io/videos/2026-12-17-siemens-sentron-linux-kernel-bug-no-fix-yet/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Siemens SENTRON: Linux kernel bug, no fix yet | Allow Any Any">
+<meta property="og:description" content="A use-after-free bug in the Linux kernel&#39;s IPv4 TCP handshake code is rated 9.8 out of 10 for severity.">
+<meta property="og:url" content="https://allowanyany.github.io/videos/2026-12-17-siemens-sentron-linux-kernel-bug-no-fix-yet/">
+<meta property="og:image" content="https://allowanyany.github.io/videos/2026-12-17-siemens-sentron-linux-kernel-bug-no-fix-yet/thumb.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/rss+xml" title="Allow Any Any" href="https://allowanyany.github.io/videos/feed.xml">
+<style>:root{--ink:#0F1D2E;--ink2:#16283D;--paper:#F7F5F0;--text:#1B2533;--soft:#5A6778;--amber:#FFB547;--rule:#E2DED5}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--text);font:18px/1.65 Georgia,'Iowan Old Style','Palatino Linotype',serif}
+a{color:#0E5DA8}a:hover{color:var(--ink)}
+.top{background:var(--ink);color:#EAF0F6;padding:14px 20px}.top a{color:#EAF0F6;text-decoration:none;font:700 17px/1 system-ui,'Segoe UI',sans-serif;letter-spacing:.01em}
+.top a span{color:var(--amber)}
+main{max-width:720px;margin:0 auto;padding:36px 20px 64px}
+.kicker{font:600 13px/1.4 system-ui,'Segoe UI',sans-serif;color:var(--soft)}
+h1{font:800 clamp(28px,4.6vw,42px)/1.15 system-ui,'Segoe UI',sans-serif;letter-spacing:-.01em;color:var(--ink);margin:8px 0 18px}
+h2{font:750 23px/1.3 system-ui,'Segoe UI',sans-serif;color:var(--ink);margin:38px 0 8px}
+.lede{font-size:21px;line-height:1.55;color:var(--ink)}
+.video{position:relative;padding-top:56.25%;margin:22px 0 8px;background:#000;border-radius:6px;overflow:hidden}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.watch{font:600 15px/1.4 system-ui,'Segoe UI',sans-serif}
+.sources{margin-top:42px;padding-top:18px;border-top:1px solid var(--rule);font:15px/1.55 system-ui,'Segoe UI',sans-serif}
+.sources ol{padding-left:22px}.sources li{margin:6px 0}.sources .pub{color:var(--soft)}
+.note{margin-top:28px;font:14px/1.5 system-ui,'Segoe UI',sans-serif;color:var(--soft)}
+.list{list-style:none;padding:0;margin:24px 0 0}.list li{display:grid;grid-template-columns:200px 1fr;gap:18px;padding:18px 0;border-top:1px solid var(--rule)}
+.list li.no-img{grid-template-columns:1fr}.list img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:4px;background:var(--ink2)}
+.list h3{font:750 20px/1.3 system-ui,'Segoe UI',sans-serif;margin:0 0 6px}.list h3 a{color:var(--ink);text-decoration:none}.list h3 a:hover{text-decoration:underline}
+.list p{margin:0;font-size:16px;color:var(--soft)}
+.links{display:grid;gap:10px;margin:24px 0 32px}.lnk{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:14px 18px;border:1px solid var(--rule);border-radius:10px;color:var(--ink);text-decoration:none;background:#fff}
+.lnk:hover{border-color:var(--ink)}.lnk b{font:750 19px/1.2 system-ui,'Segoe UI',sans-serif}.lnk span{color:var(--soft);font-size:15px}
+.latest{padding-left:20px}.latest li{margin:6px 0}
+@media (max-width:600px){.list li{grid-template-columns:1fr}body{font-size:17px}}</style>
+</head>
+<body>
+<header class="top"><a href="https://allowanyany.github.io/videos/">Allow Any Any <span>·</span> Articles</a></header>
+<main>
+<div class="kicker">Exploited now · <time datetime="2026-12-17T17:00:00.000Z">December 17, 2026</time></div>
+<h1>Siemens SENTRON: Linux kernel bug, no fix yet</h1>
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/_QAg4aS5CNk" title="Siemens SENTRON: Linux kernel bug, no fix yet" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+<p class="watch"><a href="https://www.youtube.com/watch?v=_QAg4aS5CNk">Watch on YouTube</a></p>
+<h2>The bug</h2>
+<p>Every version of the Siemens SENTRON 7KT PAC1261 Data Manager is exposed to a critical Linux kernel TCP bug. No patch exists yet. Here&#39;s what Siemens says to do instead. Wall it off. Siemens says keep the device in a controlled network zone, reachable only by trusted services. For the Linux servers you run, fixed kernels exist, so update them. And this device has a second, separate bug you can close today. That comes later.</p>
+<p>The kernel bug is CVE-2026-98432. It&#39;s rated 9.8 out of 10 for severity: reachable over the network, no login, no user interaction. It is not on the US government&#39;s list of bugs being used in attacks. The flaw goes back to kernel 4.4. The fix was written October 1 and the bug went public October 15. Siemens&#39; advisory followed December 8, and CISA, the US cybersecurity agency, republished it December 15.</p>
+<h2>How it breaks</h2>
+<p>So how does one TCP handshake get two CPUs reading the same memory? When a connection completes, the kernel hands the pending request&#39;s IP options to the new socket without copying them. Meanwhile, a second CPU handles a retransmitted SYN, the client&#39;s opening packet. It builds a reply that reads those options. If the new socket is freed first, the reply reads freed memory. That&#39;s a use-after-free.</p>
+<p>The fix is two one-line changes. Plain kfree becomes kfree_rcu, which waits until current readers finish before freeing. Eric Dumazet wrote it. Xinyang Ge of Anthropic reported the bug. There&#39;s a second path. Hosts with tcp_migrate_req set to 1, or a BPF program that migrates pending connections, hit a similar race. IPv6 avoids the main bug because it copies the options. Its migration path gets a separate patch.</p>
+<p>Affected kernels start at 4.4. The fixed long-term releases are 5.10.272, 5.15.223, 6.1.190, 6.6.159, 6.12.113 and 6.18.56.</p>
+<h2>Is it exploited?</h2>
+<p>This slot is called Exploited now. To be honest, exploitation isn&#39;t confirmed. But EPSS, a model that predicts the odds of attacks in the next 30 days, puts it at 86.66 percent. That&#39;s a prediction, not evidence. What does exist is a demonstration. On October 27, Anthropic showed an AI-built remote root chain, meaning full control of the targeted machine, against a Multipath TCP listener.</p>
+<p>Anthropic hasn&#39;t released the code, the kernel version or the configuration. One public GitHub repo claims a working exploit. That claim is unverified. A Cloud Security Alliance note on November 1 reported no real-world attacks.</p>
+<h2>What to do</h2>
+<p>Monday morning, step one: update the kernels you own through your distribution. AlmaLinux and Red Hat have published advisories. The 7.2 line is fixed in 7.2.10. NVD lists 7.3 as affected, with no fixed version named. Step two: list every Linux-based appliance that accepts IPv4 TCP connections, and check each vendor. Sophos, MikroTik, Veeam and AWS have advisories out. Step three: find any host with tcp_migrate_req set to 1.</p>
+<p>SENTRON units have no fix. Siemens says to run them only inside a controlled network zone. CISA adds: keep them off the internet and behind firewalls, away from business networks, with a VPN for remote access. Now the second bug I promised. Siemens&#39; May advisory covers a separate HTTP request smuggling flaw on this device, rated 9.1. Anything below V2.1.0 still has it. V2.1.0 fixes it, so update.</p>
+<h2>The patch gap</h2>
+<p>The bigger pattern: you patch servers on your own schedule. Appliances get patched on the vendor&#39;s. This one is used in energy and critical manufacturing networks worldwide, and its vendor says the fix is still in preparation. Patch the kernels you own, and wall off the Linux boxes you can&#39;t. Config it. Allow it. Subscribe for the next briefing.</p>
+<section class="sources"><h2>Sources</h2><ol><li><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-98432" rel="nofollow noopener">Structured vulnerability data</a> <span class="pub">(NVD / CISA KEV / FIRST EPSS)</span></li><li><a href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11" rel="nofollow noopener">Siemens SENTRON 7KT PAC1261 Data Manager | CISA</a> <span class="pub">(CISA Advisories)</span></li><li><a href="https://git.kernel.org/stable/c/11a03ce3c4a62d84c10ccdfe47f8075006498568" rel="nofollow noopener">ipv4: free inet_opt and ireq_opt after an RCU grace period - kernel/git/stable/linux.git</a> <span class="pub">(git.kernel.org)</span></li><li><a href="https://git.kernel.org/stable/c/26d4c36d318cffbbd160884a0e4cec0da4da4936" rel="nofollow noopener">ipv4: free inet_opt and ireq_opt after an RCU grace period - kernel/git/stable/linux.git</a> <span class="pub">(git.kernel.org)</span></li><li><a href="https://git.kernel.org/stable/c/742f73df544e03744f2981c467d6542fe8172a2a" rel="nofollow noopener">ipv4: free inet_opt and ireq_opt after an RCU grace period - kernel/git/stable/linux.git</a> <span class="pub">(git.kernel.org)</span></li><li><a href="https://git.kernel.org/stable/c/89b5b1eb7d633c33832b7ff2c02e19a144705036" rel="nofollow noopener">ipv4: free inet_opt and ireq_opt after an RCU grace period - kernel/git/stable/linux.git</a> <span class="pub">(git.kernel.org)</span></li><li><a href="https://git.kernel.org/stable/c/95a8c8fa9f27dce64c40c41c062de7728bf34ab5" rel="nofollow noopener">ipv4: free inet_opt and ireq_opt after an RCU grace period - kernel/git/stable/linux.git</a> <span class="pub">(git.kernel.org)</span></li></ol></section>
+<p class="note">This article is the script of the video. It was narrated with AI and every claim was checked against the sources above before publishing.</p>
+</main>
+</body>
+</html>
