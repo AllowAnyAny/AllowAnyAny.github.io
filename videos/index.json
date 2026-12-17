@@ -1,5 +1,15 @@
 [
  {
+  "slug": "2026-12-17-openssh-login-bypass-exploited-on-alpine-patch-to-106p2",
+  "title": "OpenSSH login bypass exploited on Alpine: patch to 10.6p2",
+  "date": "2026-12-17T00:00:00.000Z",
+  "url": "https://allowanyany.github.io/videos/2026-12-17-openssh-login-bypass-exploited-on-alpine-patch-to-106p2/",
+  "description": "OpenSSH shipped 10.6p2 on November 5 to fix a password login bypass in sshd.",
+  "youtubeId": "Jiyd1Cyki0c",
+  "formatLabel": "Exploited now",
+  "image": "https://allowanyany.github.io/videos/2026-12-17-openssh-login-bypass-exploited-on-alpine-patch-to-106p2/thumb.jpg"
+ },
+ {
   "slug": "2026-12-16-cisco-asa-1010-vpn-bug-exploited-the-september-patch-catch",
   "title": "Cisco ASA 10/10 VPN bug exploited: the September patch catch",
   "date": "2026-12-16T19:25:40.568Z",
