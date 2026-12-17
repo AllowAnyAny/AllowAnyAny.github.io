@@ -1,5 +1,15 @@
 [
  {
+  "slug": "2026-12-17-siemens-sentron-linux-kernel-bug-no-fix-yet",
+  "title": "Siemens SENTRON: Linux kernel bug, no fix yet",
+  "date": "2026-12-17T17:00:00.000Z",
+  "url": "https://allowanyany.github.io/videos/2026-12-17-siemens-sentron-linux-kernel-bug-no-fix-yet/",
+  "description": "A use-after-free bug in the Linux kernel's IPv4 TCP handshake code is rated 9.8 out of 10 for severity.",
+  "youtubeId": "_QAg4aS5CNk",
+  "formatLabel": "Exploited now",
+  "image": "https://allowanyany.github.io/videos/2026-12-17-siemens-sentron-linux-kernel-bug-no-fix-yet/thumb.jpg"
+ },
+ {
   "slug": "2026-12-17-youtube-banner-update-why-it-wont-make-you-go-viral",
   "title": "YouTube banner update: why it won't make you go viral",
   "date": "2026-12-17T15:58:19.775Z",
