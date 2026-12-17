@@ -1,5 +1,15 @@
 [
  {
+  "slug": "2026-12-16-apple-273-install-this-week-older-devices-get-something-else",
+  "title": "Apple 27.3: Install This Week (Older Devices Get Something Else)",
+  "date": "2026-12-17T04:36:59.444Z",
+  "url": "https://allowanyany.github.io/videos/2026-12-16-apple-273-install-this-week-older-devices-get-something-else/",
+  "description": "On December 14, 2026, Apple released 27.3 for iPhone, iPad, Mac, Apple Watch and Apple TV.",
+  "youtubeId": "-KWa7wjgJk8",
+  "formatLabel": "Should you update?",
+  "image": "https://allowanyany.github.io/videos/2026-12-16-apple-273-install-this-week-older-devices-get-something-else/thumb.jpg"
+ },
+ {
   "slug": "2026-12-17-openssh-login-bypass-exploited-on-alpine-patch-to-106p2",
   "title": "OpenSSH login bypass exploited on Alpine: patch to 10.6p2",
   "date": "2026-12-17T00:00:00.000Z",
@@ -18,16 +28,6 @@
   "youtubeId": "f3uj37d8oJ0",
   "formatLabel": "Exploited now",
   "image": "https://allowanyany.github.io/videos/2026-12-16-cisco-asa-1010-vpn-bug-exploited-the-september-patch-catch/thumb.jpg"
- },
- {
-  "slug": "2026-12-16-apple-273-install-this-week-older-devices-get-something-else",
-  "title": "Apple 27.3: Install This Week (Older Devices Get Something Else)",
-  "date": "2026-12-16T17:00:00.000Z",
-  "url": "https://allowanyany.github.io/videos/2026-12-16-apple-273-install-this-week-older-devices-get-something-else/",
-  "description": "On December 14, 2026, Apple released 27.3 for iPhone, iPad, Mac, Apple Watch and Apple TV.",
-  "youtubeId": "-_kyurI3C3I",
-  "formatLabel": "Should you update?",
-  "image": "https://allowanyany.github.io/videos/2026-12-16-apple-273-install-this-week-older-devices-get-something-else/thumb.jpg"
  },
  {
   "slug": "2026-12-16-kaseya-vsa-the-hot-fix-that-was-ransomware",
