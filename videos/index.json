@@ -1,5 +1,15 @@
 [
  {
+  "slug": "2026-12-17-vcenter-login-bypass-exploited-patched-in-november-isnt-enough",
+  "title": "vCenter login bypass exploited: patched in November isn't enough",
+  "date": "2026-12-17T14:00:00.000Z",
+  "url": "https://allowanyany.github.io/videos/2026-12-17-vcenter-login-bypass-exploited-patched-in-november-isnt-enough/",
+  "description": "On 15 December 2026, CISA added a VMware vCenter authentication bypass to its list of vulnerabilities being used in real attacks.",
+  "youtubeId": "sMd0YwupgRw",
+  "formatLabel": "Exploited now",
+  "image": "https://allowanyany.github.io/videos/2026-12-17-vcenter-login-bypass-exploited-patched-in-november-isnt-enough/thumb.jpg"
+ },
+ {
   "slug": "2026-12-17-incident-response-cybersecurity-nist-retired-the-2012-playbook",
   "title": "Incident response cybersecurity: NIST retired the 2012 playbook",
   "date": "2026-12-17T05:12:39.607Z",
