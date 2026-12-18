@@ -1,5 +1,15 @@
 [
  {
+  "slug": "2026-12-18-hmrc-accepted-the-risk-then-the-migration-slipped",
+  "title": "HMRC Accepted the Risk. Then the Migration Slipped.",
+  "date": "2026-12-18T16:08:38.397Z",
+  "url": "https://allowanyany.github.io/videos/2026-12-18-hmrc-accepted-the-risk-then-the-migration-slipped/",
+  "description": "HMRC, the UK tax agency, learned in March 2023 that one of its servers was running an Oracle WebLogic bug that had been fixed in October 2017.",
+  "youtubeId": "TMIfWFbxt7Y",
+  "formatLabel": "Exploited now",
+  "image": "https://allowanyany.github.io/videos/2026-12-18-hmrc-accepted-the-risk-then-the-migration-slipped/thumb.jpg"
+ },
+ {
   "slug": "2026-12-18-apples-keystroke-logging-bug-patch-ios-273-but-no-panic",
   "title": "Apple's keystroke-logging bug: patch iOS 27.3, but no panic",
   "date": "2026-12-18T14:00:00.000Z",
