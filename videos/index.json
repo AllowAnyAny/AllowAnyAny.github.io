@@ -1,5 +1,15 @@
 [
  {
+  "slug": "2026-12-18-moveit-hack-how-the-bbc-lost-data-it-never-held",
+  "title": "MOVEit Hack: How the BBC Lost Data It Never Held",
+  "date": "2026-12-18T17:00:00.000Z",
+  "url": "https://allowanyany.github.io/videos/2026-12-18-moveit-hack-how-the-bbc-lost-data-it-never-held/",
+  "description": "In May 2023, the Clop gang used an unknown SQL injection flaw in MOVEit Transfer, a widely used file-transfer tool.",
+  "youtubeId": "53phM9eHc1A",
+  "formatLabel": "Deep dive",
+  "image": "https://allowanyany.github.io/videos/2026-12-18-moveit-hack-how-the-bbc-lost-data-it-never-held/thumb.jpg"
+ },
+ {
   "slug": "2026-12-18-hmrc-accepted-the-risk-then-the-migration-slipped",
   "title": "HMRC Accepted the Risk. Then the Migration Slipped.",
   "date": "2026-12-18T16:08:38.397Z",
