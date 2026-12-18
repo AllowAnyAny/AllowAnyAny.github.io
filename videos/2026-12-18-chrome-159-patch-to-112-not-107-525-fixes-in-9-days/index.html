@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chrome 159: Patch to .112, Not .107 — 525 Fixes in 9 Days | Allow Any Any</title>
+<meta name="description" content="Google shipped three Chrome desktop security releases in nine days.">
+<link rel="canonical" href="https://allowanyany.github.io/videos/2026-12-18-chrome-159-patch-to-112-not-107-525-fixes-in-9-days/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Chrome 159: Patch to .112, Not .107 — 525 Fixes in 9 Days | Allow Any Any">
+<meta property="og:description" content="Google shipped three Chrome desktop security releases in nine days.">
+<meta property="og:url" content="https://allowanyany.github.io/videos/2026-12-18-chrome-159-patch-to-112-not-107-525-fixes-in-9-days/">
+<meta property="og:image" content="https://allowanyany.github.io/videos/2026-12-18-chrome-159-patch-to-112-not-107-525-fixes-in-9-days/thumb.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/rss+xml" title="Allow Any Any" href="https://allowanyany.github.io/videos/feed.xml">
+<style>:root{--ink:#0F1D2E;--ink2:#16283D;--paper:#F7F5F0;--text:#1B2533;--soft:#5A6778;--amber:#FFB547;--rule:#E2DED5}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--text);font:18px/1.65 Georgia,'Iowan Old Style','Palatino Linotype',serif}
+a{color:#0E5DA8}a:hover{color:var(--ink)}
+.top{background:var(--ink);color:#EAF0F6;padding:14px 20px}.top a{color:#EAF0F6;text-decoration:none;font:700 17px/1 system-ui,'Segoe UI',sans-serif;letter-spacing:.01em}
+.top a span{color:var(--amber)}
+main{max-width:720px;margin:0 auto;padding:36px 20px 64px}
+.kicker{font:600 13px/1.4 system-ui,'Segoe UI',sans-serif;color:var(--soft)}
+h1{font:800 clamp(28px,4.6vw,42px)/1.15 system-ui,'Segoe UI',sans-serif;letter-spacing:-.01em;color:var(--ink);margin:8px 0 18px}
+h2{font:750 23px/1.3 system-ui,'Segoe UI',sans-serif;color:var(--ink);margin:38px 0 8px}
+.lede{font-size:21px;line-height:1.55;color:var(--ink)}
+.video{position:relative;padding-top:56.25%;margin:22px 0 8px;background:#000;border-radius:6px;overflow:hidden}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.watch{font:600 15px/1.4 system-ui,'Segoe UI',sans-serif}
+.sources{margin-top:42px;padding-top:18px;border-top:1px solid var(--rule);font:15px/1.55 system-ui,'Segoe UI',sans-serif}
+.sources ol{padding-left:22px}.sources li{margin:6px 0}.sources .pub{color:var(--soft)}
+.note{margin-top:28px;font:14px/1.5 system-ui,'Segoe UI',sans-serif;color:var(--soft)}
+.list{list-style:none;padding:0;margin:24px 0 0}.list li{display:grid;grid-template-columns:200px 1fr;gap:18px;padding:18px 0;border-top:1px solid var(--rule)}
+.list li.no-img{grid-template-columns:1fr}.list img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:4px;background:var(--ink2)}
+.list h3{font:750 20px/1.3 system-ui,'Segoe UI',sans-serif;margin:0 0 6px}.list h3 a{color:var(--ink);text-decoration:none}.list h3 a:hover{text-decoration:underline}
+.list p{margin:0;font-size:16px;color:var(--soft)}
+.links{display:grid;gap:10px;margin:24px 0 32px}.lnk{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:14px 18px;border:1px solid var(--rule);border-radius:10px;color:var(--ink);text-decoration:none;background:#fff}
+.lnk:hover{border-color:var(--ink)}.lnk b{font:750 19px/1.2 system-ui,'Segoe UI',sans-serif}.lnk span{color:var(--soft);font-size:15px}
+.latest{padding-left:20px}.latest li{margin:6px 0}
+@media (max-width:600px){.list li{grid-template-columns:1fr}body{font-size:17px}}</style>
+</head>
+<body>
+<header class="top"><a href="https://allowanyany.github.io/videos/">Allow Any Any <span>·</span> Articles</a></header>
+<main>
+<div class="kicker">Exploited now · <time datetime="2026-12-18T00:52:27.457Z">December 17, 2026</time></div>
+<h1>Chrome 159: Patch to .112, Not .107 — 525 Fixes in 9 Days</h1>
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/SfNZJCBZyCg" title="Chrome 159: Patch to .112, Not .107 — 525 Fixes in 9 Days" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+<p class="watch"><a href="https://www.youtube.com/watch?v=SfNZJCBZyCg">Watch on YouTube</a></p>
+<h2>Chrome 159 target</h2>
+<p>Managing Chrome across a fleet? 159.0.8154.107 isn&#39;t the finish line. Your target is now 159.0.8154.112, and Google&#39;s rollout takes days to weeks. Verdict: a planned patch, not an incident. No source shows these Chrome bugs being used in attacks. Push 159.0.8154.112 and force a relaunch. And one credit line in Google&#39;s bug list includes two unusual words. I&#39;ll come back to it.</p>
+<h2>Three releases, nine days</h2>
+<p>Three security releases landed in nine days. On December 8, Chrome 159 shipped with 273 fixes. On December 15, build .107 added 236. On December 17, build .112 added 16 more. That&#39;s 525 security fixes. Google says each build rolls out over days to weeks. So a fleet left on auto-update will sit on mixed versions for a while.</p>
+<p>Here&#39;s the target by platform. Windows and Mac: 159.0.8154.112 or .113. Linux: 159.0.8154.112. Anything still on .107 is already one release behind.</p>
+<h2>The bugs</h2>
+<p>So what&#39;s actually in these builds? The highest-scoring bug we checked sits in BFCache. It&#39;s a use-after-free, meaning memory gets reused after it was freed. It&#39;s rated 9.6 out of 10 for severity. It needs no privileges. The user only has to open a crafted page. From there, an attacker could potentially run code outside Chrome&#39;s sandbox with this one bug.</p>
+<p>Other fixes line up as the two halves of a typical browser attack. A V8 type confusion, rated 8.8, runs code inside the renderer, the sandboxed process that handles web pages. Use-after-frees in UI and Bluetooth, rated 8.3, escape from it. December 17 added another escape: a FileSystem use-after-free. A third-party tracker rates it 8.3 and lists the fix in 159.0.8154.112. That&#39;s why .107 is no longer the target.</p>
+<h2>Exploited? No evidence</h2>
+<p>Now for how urgent this really is. Searches found no report of exploitation for any bug in either December release. None of the bugs we checked is on the US government&#39;s list of bugs being used in attacks. We checked exploit prediction scores, the estimated chance of attack within 30 days, for eight December 15 bugs. They range from 0.33 to 0.80 percent. One tracker found no public proof of concept and no attack traffic, and it calls its own data provisional.</p>
+<p>No threat actor has been named, and there&#39;s no exploitation date. We also couldn&#39;t read whether the December 17 post flags anything as exploited. The page body wasn&#39;t retrievable. For reference, the last confirmed Chrome exploit in our sources was a different bug. It was an XML use-after-free, fixed on November 9 in Chrome 157. Google said only that it was aware an exploit exists in the wild.</p>
+<p>Technical detail is thin on purpose. Google says access to bug details may stay restricted until a majority of users are updated with a fix.</p>
+<h2>What to do</h2>
+<p>Here&#39;s the Monday plan. Set compliance to 159.0.8154.112 or later. Push the update rather than waiting out the rollout. Then force the relaunch: Help, About Google Chrome, Relaunch. Next, hunt for stragglers on 159.0.8154.58 or 157. They&#39;re missing two or three rounds of fixes. Watch Chrome Releases and the government&#39;s exploited-bugs list. If Google flags one later, the plan stays the same. Only the urgency goes up.</p>
+<h2>Who found them</h2>
+<p>Remember those two unusual words? Several of the December fixes are credited to Xinyang Ge of Anthropic. One December 17 entry includes the words: assisted by Claude. Several December 15 critical bugs sit in Chrome components called Tint and Dawn. For admins, the real story is the pace. Three security releases came out in nine days, and the target version changed twice.</p>
+<p>Patch to 159.0.8154.112, force the relaunch, and treat this as fast maintenance, not an incident. Config it. Allow it. Subscribe for the next briefing.</p>
+<section class="sources"><h2>Sources</h2><ol><li><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-153096" rel="nofollow noopener">Structured vulnerability data</a> <span class="pub">(NVD / CISA KEV / FIRST EPSS)</span></li><li><a href="http://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html" rel="nofollow noopener">Stable Channel Update for Desktop</a> <span class="pub">(Chrome Releases (Stable desktop))</span></li><li><a href="http://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01147941507.html" rel="nofollow noopener">Stable Channel Update for Desktop</a> <span class="pub">(Chrome Releases (Stable desktop))</span></li></ol></section>
+<p class="note">This article is the script of the video. It was narrated with AI and every claim was checked against the sources above before publishing.</p>
+</main>
+</body>
+</html>
