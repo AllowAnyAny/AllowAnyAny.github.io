@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Apple&#39;s keystroke-logging bug: patch iOS 27.3, but no panic | Allow Any Any</title>
+<meta name="description" content="On December 14, 2026, Apple released security updates for iOS, iPadOS, macOS Golden Gate, Tahoe and Sequoia, tvOS, watchOS, visionOS, Safari and Xcode.">
+<link rel="canonical" href="https://allowanyany.github.io/videos/2026-12-18-apples-keystroke-logging-bug-patch-ios-273-but-no-panic/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Apple&#39;s keystroke-logging bug: patch iOS 27.3, but no panic | Allow Any Any">
+<meta property="og:description" content="On December 14, 2026, Apple released security updates for iOS, iPadOS, macOS Golden Gate, Tahoe and Sequoia, tvOS, watchOS, visionOS, Safari and Xcode.">
+<meta property="og:url" content="https://allowanyany.github.io/videos/2026-12-18-apples-keystroke-logging-bug-patch-ios-273-but-no-panic/">
+<meta property="og:image" content="https://allowanyany.github.io/videos/2026-12-18-apples-keystroke-logging-bug-patch-ios-273-but-no-panic/thumb.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/rss+xml" title="Allow Any Any" href="https://allowanyany.github.io/videos/feed.xml">
+<style>:root{--ink:#0F1D2E;--ink2:#16283D;--paper:#F7F5F0;--text:#1B2533;--soft:#5A6778;--amber:#FFB547;--rule:#E2DED5}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--text);font:18px/1.65 Georgia,'Iowan Old Style','Palatino Linotype',serif}
+a{color:#0E5DA8}a:hover{color:var(--ink)}
+.top{background:var(--ink);color:#EAF0F6;padding:14px 20px}.top a{color:#EAF0F6;text-decoration:none;font:700 17px/1 system-ui,'Segoe UI',sans-serif;letter-spacing:.01em}
+.top a span{color:var(--amber)}
+main{max-width:720px;margin:0 auto;padding:36px 20px 64px}
+.kicker{font:600 13px/1.4 system-ui,'Segoe UI',sans-serif;color:var(--soft)}
+h1{font:800 clamp(28px,4.6vw,42px)/1.15 system-ui,'Segoe UI',sans-serif;letter-spacing:-.01em;color:var(--ink);margin:8px 0 18px}
+h2{font:750 23px/1.3 system-ui,'Segoe UI',sans-serif;color:var(--ink);margin:38px 0 8px}
+.lede{font-size:21px;line-height:1.55;color:var(--ink)}
+.video{position:relative;padding-top:56.25%;margin:22px 0 8px;background:#000;border-radius:6px;overflow:hidden}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.watch{font:600 15px/1.4 system-ui,'Segoe UI',sans-serif}
+.sources{margin-top:42px;padding-top:18px;border-top:1px solid var(--rule);font:15px/1.55 system-ui,'Segoe UI',sans-serif}
+.sources ol{padding-left:22px}.sources li{margin:6px 0}.sources .pub{color:var(--soft)}
+.note{margin-top:28px;font:14px/1.5 system-ui,'Segoe UI',sans-serif;color:var(--soft)}
+.list{list-style:none;padding:0;margin:24px 0 0}.list li{display:grid;grid-template-columns:200px 1fr;gap:18px;padding:18px 0;border-top:1px solid var(--rule)}
+.list li.no-img{grid-template-columns:1fr}.list img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:4px;background:var(--ink2)}
+.list h3{font:750 20px/1.3 system-ui,'Segoe UI',sans-serif;margin:0 0 6px}.list h3 a{color:var(--ink);text-decoration:none}.list h3 a:hover{text-decoration:underline}
+.list p{margin:0;font-size:16px;color:var(--soft)}
+.links{display:grid;gap:10px;margin:24px 0 32px}.lnk{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:14px 18px;border:1px solid var(--rule);border-radius:10px;color:var(--ink);text-decoration:none;background:#fff}
+.lnk:hover{border-color:var(--ink)}.lnk b{font:750 19px/1.2 system-ui,'Segoe UI',sans-serif}.lnk span{color:var(--soft);font-size:15px}
+.latest{padding-left:20px}.latest li{margin:6px 0}
+@media (max-width:600px){.list li{grid-template-columns:1fr}body{font-size:17px}}</style>
+</head>
+<body>
+<header class="top"><a href="https://allowanyany.github.io/videos/">Allow Any Any <span>·</span> Articles</a></header>
+<main>
+<div class="kicker">Exploited now · <time datetime="2026-12-18T14:00:00.000Z">December 18, 2026</time></div>
+<h1>Apple&#39;s keystroke-logging bug: patch iOS 27.3, but no panic</h1>
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/2ZG1YeN-LI0" title="Apple&#39;s keystroke-logging bug: patch iOS 27.3, but no panic" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+<p class="watch"><a href="https://www.youtube.com/watch?v=2ZG1YeN-LI0">Watch on YouTube</a></p>
+<h2>The keystroke bug</h2>
+<p>Apple just fixed a bug that let an unprivileged app log your keystrokes in other apps, even ones using secure input mode. The fix is in iOS 27.3. Patch your Apple fleet fast, but on a plan, not in a panic. No source says any of these bugs is being used in attacks. And one bug rated 9.8 out of 10 for severity has a catch. I&#39;ll show you.</p>
+<h2>The release</h2>
+<p>On December 14, Apple shipped security updates for iOS, iPadOS, three macOS versions, tvOS, watchOS, visionOS, Safari and Xcode. Apple updated the older iPad advisory two days later. SANS counts 331 vulnerabilities fixed in total. None are labeled as already exploited. Malwarebytes says the iPhone update alone fixes more than 100.</p>
+<p>In Apple&#39;s words, an unprivileged app may be able to log keystrokes in other apps. That includes apps using secure input mode. Malwarebytes says it could expose passwords you type. Apple gives no workaround. Updating is the fix. The fix is listed for iOS and iPadOS 27.3, iPhone 11 and later, plus macOS Golden Gate 27.3 and tvOS 27.3. Other branches weren&#39;t confirmed. And the scariest-looking score belongs to a different bug.</p>
+<h2>The 9.8 catch</h2>
+<p>Here&#39;s the catch. It&#39;s a kernel memory leak in Apple&#39;s Compression component. NVD, the US government&#39;s vulnerability database, rates it 9.8 out of 10. It scores the bug as reachable over the network with no login. Apple describes an app as the trigger, not the network. The sources don&#39;t explain the mismatch. A second bug rated 9.8, a memory-corruption bug, has the same gap.</p>
+<p>None of the eight bugs we checked is on the US government&#39;s list of bugs used in attacks. Seven of them have scores from an industry prediction model. It puts their odds of exploitation in the next 30 days between 0.17 and 0.44 percent. No public exploit code turned up. No attacker group is named. No device counts were found. So the real work this week is getting versions right.</p>
+<h2>What to do</h2>
+<p>First, map every device to its branch. Older iPads, like the 8th generation and the mini 5th generation, need iPadOS 26.7.4. Macs split three ways: Golden Gate 27.3, Tahoe 26.7.4 and Sequoia 15.8.4. Don&#39;t skip the older branches. Tahoe and Sequoia fix a bug that lets an app gain root. Tahoe fixes a file quarantine bypass, where an archive could get past a macOS security check. And iPadOS 26.7.4 fixes a Bluetooth bug a paired device could use to run code.</p>
+<p>Second, add conference-room Apple TVs, since tvOS 27.3 carries the keystroke fix. Third, unmanaged iPhones and iPads update under Settings, General, Software Update. One thing not to assume. SANS says a recently disclosed iOS sandbox escape called hotd0g doesn&#39;t appear to be fixed here. It could be one of the other sandbox fixes. Treat it as open.</p>
+<h2>Bigger picture</h2>
+<p>This episode was filed as exploited now. The sources don&#39;t support that label. The keystroke bug is a good reason to move fast. It is not a confirmed attack. So keep watching CISA&#39;s known-exploited list and Apple&#39;s advisory pages. If any of these bugs gets marked as exploited, that&#39;s when it becomes an emergency. It&#39;s a big patch cycle with no confirmed attacks: schedule it fast and check every branch. Config it. Allow it. Subscribe for the next one.</p>
+<section class="sources"><h2>Sources</h2><ol><li><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-112411" rel="nofollow noopener">Structured vulnerability data</a> <span class="pub">(NVD / CISA KEV / FIRST EPSS)</span></li><li><a href="https://support.apple.com/en-us/150141" rel="nofollow noopener">About the security content of iOS 27.3 and iPadOS 27.3 - Apple Support</a> <span class="pub">(Apple security releases)</span></li><li><a href="https://support.apple.com/en-us/150142" rel="nofollow noopener">About the security content of iPadOS 26.7.4 - Apple Support</a> <span class="pub">(Apple security releases)</span></li><li><a href="https://support.apple.com/en-us/150143" rel="nofollow noopener">About the security content of macOS Golden Gate 27.3 - Apple Support</a> <span class="pub">(Apple security releases)</span></li><li><a href="https://support.apple.com/en-us/150144" rel="nofollow noopener">About the security content of macOS Tahoe 26.7.4 - Apple Support</a> <span class="pub">(Apple security releases)</span></li><li><a href="https://support.apple.com/en-us/150145" rel="nofollow noopener">About the security content of macOS Sequoia 15.8.4 - Apple Support</a> <span class="pub">(Apple security releases)</span></li><li><a href="https://support.apple.com/en-us/150146" rel="nofollow noopener">About the security content of tvOS 27.3 - Apple Support</a> <span class="pub">(Apple security releases)</span></li><li><a href="https://www.malwarebytes.com/blog/bugs/2026/12/apple-fixes-flaw-that-could-expose-passwords-as-you-type" rel="nofollow noopener">Apple fixes flaw that could expose passwords as you type</a> <span class="pub">(Malwarebytes Labs)</span></li><li><a href="https://isc.sans.edu/diary/rss/33626" rel="nofollow noopener">Apple Patches December 2026, (Tue, Dec 15th)</a> <span class="pub">(SANS ISC)</span></li></ol></section>
+<p class="note">This article is the script of the video. It was narrated with AI and every claim was checked against the sources above before publishing.</p>
+</main>
+</body>
+</html>
