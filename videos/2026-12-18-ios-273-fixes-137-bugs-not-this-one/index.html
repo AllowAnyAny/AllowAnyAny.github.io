@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>iOS 27.3 Fixes 137 Bugs. Not This One. | Allow Any Any</title>
+<meta name="description" content="Apple released iOS 27.3 and iPadOS 27.3 on December 14, along with updates for older iPhones, iPads and Macs.">
+<link rel="canonical" href="https://allowanyany.github.io/videos/2026-12-18-ios-273-fixes-137-bugs-not-this-one/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="iOS 27.3 Fixes 137 Bugs. Not This One. | Allow Any Any">
+<meta property="og:description" content="Apple released iOS 27.3 and iPadOS 27.3 on December 14, along with updates for older iPhones, iPads and Macs.">
+<meta property="og:url" content="https://allowanyany.github.io/videos/2026-12-18-ios-273-fixes-137-bugs-not-this-one/">
+<meta property="og:image" content="https://allowanyany.github.io/videos/2026-12-18-ios-273-fixes-137-bugs-not-this-one/thumb.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/rss+xml" title="Allow Any Any" href="https://allowanyany.github.io/videos/feed.xml">
+<style>:root{--ink:#0F1D2E;--ink2:#16283D;--paper:#F7F5F0;--text:#1B2533;--soft:#5A6778;--amber:#FFB547;--rule:#E2DED5}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--text);font:18px/1.65 Georgia,'Iowan Old Style','Palatino Linotype',serif}
+a{color:#0E5DA8}a:hover{color:var(--ink)}
+.top{background:var(--ink);color:#EAF0F6;padding:14px 20px}.top a{color:#EAF0F6;text-decoration:none;font:700 17px/1 system-ui,'Segoe UI',sans-serif;letter-spacing:.01em}
+.top a span{color:var(--amber)}
+main{max-width:720px;margin:0 auto;padding:36px 20px 64px}
+.kicker{font:600 13px/1.4 system-ui,'Segoe UI',sans-serif;color:var(--soft)}
+h1{font:800 clamp(28px,4.6vw,42px)/1.15 system-ui,'Segoe UI',sans-serif;letter-spacing:-.01em;color:var(--ink);margin:8px 0 18px}
+h2{font:750 23px/1.3 system-ui,'Segoe UI',sans-serif;color:var(--ink);margin:38px 0 8px}
+.lede{font-size:21px;line-height:1.55;color:var(--ink)}
+.video{position:relative;padding-top:56.25%;margin:22px 0 8px;background:#000;border-radius:6px;overflow:hidden}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.watch{font:600 15px/1.4 system-ui,'Segoe UI',sans-serif}
+.sources{margin-top:42px;padding-top:18px;border-top:1px solid var(--rule);font:15px/1.55 system-ui,'Segoe UI',sans-serif}
+.sources ol{padding-left:22px}.sources li{margin:6px 0}.sources .pub{color:var(--soft)}
+.note{margin-top:28px;font:14px/1.5 system-ui,'Segoe UI',sans-serif;color:var(--soft)}
+.list{list-style:none;padding:0;margin:24px 0 0}.list li{display:grid;grid-template-columns:200px 1fr;gap:18px;padding:18px 0;border-top:1px solid var(--rule)}
+.list li.no-img{grid-template-columns:1fr}.list img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:4px;background:var(--ink2)}
+.list h3{font:750 20px/1.3 system-ui,'Segoe UI',sans-serif;margin:0 0 6px}.list h3 a{color:var(--ink);text-decoration:none}.list h3 a:hover{text-decoration:underline}
+.list p{margin:0;font-size:16px;color:var(--soft)}
+.links{display:grid;gap:10px;margin:24px 0 32px}.lnk{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:14px 18px;border:1px solid var(--rule);border-radius:10px;color:var(--ink);text-decoration:none;background:#fff}
+.lnk:hover{border-color:var(--ink)}.lnk b{font:750 19px/1.2 system-ui,'Segoe UI',sans-serif}.lnk span{color:var(--soft);font-size:15px}
+.latest{padding-left:20px}.latest li{margin:6px 0}
+@media (max-width:600px){.list li{grid-template-columns:1fr}body{font-size:17px}}</style>
+</head>
+<body>
+<header class="top"><a href="https://allowanyany.github.io/videos/">Allow Any Any <span>·</span> Articles</a></header>
+<main>
+<div class="kicker">Should you update? · <time datetime="2026-12-18T00:00:00.000Z">December 17, 2026</time></div>
+<h1>iOS 27.3 Fixes 137 Bugs. Not This One.</h1>
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/I0KLXM-qciI" title="iOS 27.3 Fixes 137 Bugs. Not This One." allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+<p class="watch"><a href="https://www.youtube.com/watch?v=I0KLXM-qciI">Watch on YouTube</a></p>
+<h2>iOS 27.3</h2>
+<p>Until this week, an iPhone app could log what you typed into other apps, passwords included. iOS 27.3 fixes that hole. It doesn&#39;t fix a different one. Update now if you have an iPhone 11 or newer. iOS 27.3 closes 137 security holes. The one it leaves open is called hotd0g, and I&#39;ll show you why no update helps with it yet.</p>
+<h2>What it fixes</h2>
+<p>That 137 comes from Born City&#39;s reading of Apple&#39;s security notes. We didn&#39;t confirm it on Apple&#39;s own page. Twenty-four of the fixes are in WebKit, the engine behind Safari. The notable one is CVE-2026-145401, in a part of iOS called BackBoardServices. An app that should have been walled off could log what you typed into other apps, password fields included. Apple reports no sign it was used in attacks.</p>
+<h2>Your device</h2>
+<p>iOS 27.3 runs on iPhone 11 and later, including the second and third generation iPhone SE. iPadOS 27.3 runs on iPad 9th generation, iPad mini 6, iPad Air 4 and later models. Older devices get a different update. iPad 8th generation, iPad mini 5 and iPad Air 3 get iPadOS 26.7.4. iPhone XS, XS Max and XR get no iOS 27, and our sources don&#39;t confirm which update they get.</p>
+<p>On a Mac, install macOS Golden Gate 27.3. Older Macs, especially Intel models, should install Tahoe 26.7.4 or Sequoia 15.8.4. MacRumors counts 205 and 211 fixes in those two updates.</p>
+<h2>The catch: hotd0g</h2>
+<p>Now the catch. A researcher called lostfnm says he reported a bug to Apple on July 24. iOS 27.3 shipped December 14. The next day, he published the bug, called hotd0g, with no fix available. Apple walls each app off from the others. hotd0g breaks through that wall. It uses a gap in the Shortcuts background service plus a flaw in how Photos hands out files. A malicious app could then read and change other apps&#39; data.</p>
+<p>It can&#39;t reach the Keychain or Health data, so the Passwords app is safe. It can&#39;t change privacy permissions. It can&#39;t arrive through a website or a text. You have to install and open the app. He says the report stalled for five months, and that at least two other people already have the attack code. That second claim is unverified. No attacks are known, and Apple hasn&#39;t commented or released a fix.</p>
+<p>So why can&#39;t an update help yet? There&#39;s no fix to install. Your protection is your app habits. Skip untrusted apps and apps from outside the App Store. Tell family: not a text, not a website, only an app.</p>
+<h2>How to update</h2>
+<p>We found no reports of failed installs, new bugs or a pulled update. Back up first. Then open Settings, General, Software Update, and tap Update Now. Install 27.3 today, and be choosy about apps until Apple fixes hotd0g. Subscribe for the next update check. Config it. Allow it.</p>
+<section class="sources"><h2>Sources</h2><ol><li><a href="https://www.macrumors.com/2026/12/15/ios-zero-day-exploit-shared/" rel="nofollow noopener">Frustrated Researcher Shares iOS Exploit Apple Hasn&#39;t Fixed</a> <span class="pub">(MacRumors (updates and security))</span></li><li><a href="https://www.macrumors.com/2026/12/16/apple-fixes-security-vulnerabilities-on-older-macs/" rel="nofollow noopener">Apple Fixes Over 200 Security Vulnerabilities on Older Macs</a> <span class="pub">(MacRumors (updates and security))</span></li></ol></section>
+<p class="note">This article is the script of the video. It was narrated with AI and every claim was checked against the sources above before publishing.</p>
+</main>
+</body>
+</html>
