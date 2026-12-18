@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MOVEit Hack: How the BBC Lost Data It Never Held | Allow Any Any</title>
+<meta name="description" content="In May 2023, the Clop gang used an unknown SQL injection flaw in MOVEit Transfer, a widely used file-transfer tool.">
+<link rel="canonical" href="https://allowanyany.github.io/videos/2026-12-18-moveit-hack-how-the-bbc-lost-data-it-never-held/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="MOVEit Hack: How the BBC Lost Data It Never Held | Allow Any Any">
+<meta property="og:description" content="In May 2023, the Clop gang used an unknown SQL injection flaw in MOVEit Transfer, a widely used file-transfer tool.">
+<meta property="og:url" content="https://allowanyany.github.io/videos/2026-12-18-moveit-hack-how-the-bbc-lost-data-it-never-held/">
+<meta property="og:image" content="https://allowanyany.github.io/videos/2026-12-18-moveit-hack-how-the-bbc-lost-data-it-never-held/thumb.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/rss+xml" title="Allow Any Any" href="https://allowanyany.github.io/videos/feed.xml">
+<style>:root{--ink:#0F1D2E;--ink2:#16283D;--paper:#F7F5F0;--text:#1B2533;--soft:#5A6778;--amber:#FFB547;--rule:#E2DED5}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--text);font:18px/1.65 Georgia,'Iowan Old Style','Palatino Linotype',serif}
+a{color:#0E5DA8}a:hover{color:var(--ink)}
+.top{background:var(--ink);color:#EAF0F6;padding:14px 20px}.top a{color:#EAF0F6;text-decoration:none;font:700 17px/1 system-ui,'Segoe UI',sans-serif;letter-spacing:.01em}
+.top a span{color:var(--amber)}
+main{max-width:720px;margin:0 auto;padding:36px 20px 64px}
+.kicker{font:600 13px/1.4 system-ui,'Segoe UI',sans-serif;color:var(--soft)}
+h1{font:800 clamp(28px,4.6vw,42px)/1.15 system-ui,'Segoe UI',sans-serif;letter-spacing:-.01em;color:var(--ink);margin:8px 0 18px}
+h2{font:750 23px/1.3 system-ui,'Segoe UI',sans-serif;color:var(--ink);margin:38px 0 8px}
+.lede{font-size:21px;line-height:1.55;color:var(--ink)}
+.video{position:relative;padding-top:56.25%;margin:22px 0 8px;background:#000;border-radius:6px;overflow:hidden}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.watch{font:600 15px/1.4 system-ui,'Segoe UI',sans-serif}
+.sources{margin-top:42px;padding-top:18px;border-top:1px solid var(--rule);font:15px/1.55 system-ui,'Segoe UI',sans-serif}
+.sources ol{padding-left:22px}.sources li{margin:6px 0}.sources .pub{color:var(--soft)}
+.note{margin-top:28px;font:14px/1.5 system-ui,'Segoe UI',sans-serif;color:var(--soft)}
+.list{list-style:none;padding:0;margin:24px 0 0}.list li{display:grid;grid-template-columns:200px 1fr;gap:18px;padding:18px 0;border-top:1px solid var(--rule)}
+.list li.no-img{grid-template-columns:1fr}.list img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:4px;background:var(--ink2)}
+.list h3{font:750 20px/1.3 system-ui,'Segoe UI',sans-serif;margin:0 0 6px}.list h3 a{color:var(--ink);text-decoration:none}.list h3 a:hover{text-decoration:underline}
+.list p{margin:0;font-size:16px;color:var(--soft)}
+.links{display:grid;gap:10px;margin:24px 0 32px}.lnk{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:14px 18px;border:1px solid var(--rule);border-radius:10px;color:var(--ink);text-decoration:none;background:#fff}
+.lnk:hover{border-color:var(--ink)}.lnk b{font:750 19px/1.2 system-ui,'Segoe UI',sans-serif}.lnk span{color:var(--soft);font-size:15px}
+.latest{padding-left:20px}.latest li{margin:6px 0}
+@media (max-width:600px){.list li{grid-template-columns:1fr}body{font-size:17px}}</style>
+</head>
+<body>
+<header class="top"><a href="https://allowanyany.github.io/videos/">Allow Any Any <span>·</span> Articles</a></header>
+<main>
+<div class="kicker">Deep dive · <time datetime="2026-12-18T17:00:00.000Z">December 18, 2026</time></div>
+<h1>MOVEit Hack: How the BBC Lost Data It Never Held</h1>
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/53phM9eHc1A" title="MOVEit Hack: How the BBC Lost Data It Never Held" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+<p class="watch"><a href="https://www.youtube.com/watch?v=53phM9eHc1A">Watch on YouTube</a></p>
+<h2>The hack</h2>
+<p>BBC staff had their home addresses and national insurance numbers stolen in the MOVEit hack. But the BBC didn&#39;t use MOVEit. Its payroll provider, Zellis, did. If a supplier holds your data, their servers are part of your risk. One MOVEit flaw in 2023 reached 2,773 organizations, by one estimate. So what can you actually control? And keep count: this gang had done it before.</p>
+<h2>The tool in the middle</h2>
+<p>MOVEit Transfer is software for moving sensitive files between organizations. Progress Software makes it. It&#39;s used in government and heavily regulated industries, and most of its customers are in the US. Zellis, a UK payroll provider, used MOVEit to handle its clients&#39; data. When it was breached, data from eight of its client firms was stolen. They included the BBC, British Airways, Boots and Aer Lingus.</p>
+<h2>The bug</h2>
+<p>The flaw was SQL injection, one of the oldest types of bug. Specially crafted text sent to the website gets run as a database command. It&#39;s tracked as CVE-2023-34362, and it was rated 9.8 out of 10 for severity. The security firm Rapid7 traced the full chain. A trick with a request header set session values. The injection then created an admin account and read the encryption key. Finally, a tampered upload record let the attackers run their own code on the server.</p>
+<p>Next they installed a web shell, a hidden backdoor page, called LEMURLOOT. It was named human2.aspx, so it would pass for MOVEit&#39;s real file, human.aspx. It only answered requests that carried a hard-coded password in a special header. With it, attackers could download files, pull Azure cloud storage settings and logins, and create or delete users. Mandiant said that in some cases, data was stolen within minutes of the backdoor going in.</p>
+<h2>The first weeks</h2>
+<p>Mandiant and the US cyber defense agency CISA date the first attacks to May 27, 2023. The next day, a customer reported unusual activity to Progress. On May 31, Progress disclosed the flaw and released a patch. May 27 is the earliest date Mandiant and CISA cite for the mass attacks, but there are earlier claims. Trustwave reported activity going back to at least February 2023. Kroll said the attackers may have been testing exploits as early as July 2021.</p>
+<p>On June 4, Microsoft attributed the attacks to Clop, a ransomware gang thought to be based in Russia. By June 5, the first victims were going public. The BBC told staff that the stolen data included staff ID numbers, dates of birth, home addresses and national insurance numbers. Some British Airways staff were warned that their bank details may have been taken.</p>
+<p>Next came the UK media regulator, Ofcom. Confidential data on some of the companies it regulates was downloaded, along with personal data on 412 employees. Transport for London and EY said they had been hit too.</p>
+<h2>Extortion, not encryption</h2>
+<p>Notice what Clop mostly did: steal data. A joint advisory from CISA and the FBI says that since 2021, the group has mostly relied on stealing data rather than encrypting it, meaning scrambling files so the owner can&#39;t open them. Clop&#39;s leverage is the threat to publish. On June 6, it claimed responsibility and set a June 14 deadline. The next day, CISA and the FBI issued their joint warning. On June 14, Clop began naming victims on its leak website.</p>
+<p>Two claims need to be kept apart from the facts. Clop said it had deleted the data it stole from governments, which was later disproved. And the BBC&#39;s Joe Tidy noted that victims missing from the leak site may have paid in secret. That&#39;s an inference, not a confirmed fact. On the defense side, experts credited Progress for patching quickly. But in early June, researcher Kevin Beaumont said internet scans showed thousands of systems that could still be vulnerable. He was already tracking data theft at government and banking organizations.</p>
+<p>Then the security firm Huntress found more SQL injection flaws, which were patched on June 9. By November 29, Progress had patched eight MOVEit flaws in total. It said only the first one was known to have been used in attacks.</p>
+<h2>The count</h2>
+<p>The patch came four days after the first attacks, but the victim list kept growing for more than a year. Emsisoft, which tracked public disclosures, confirmed 63 organizations on June 15. By late August, it was over 1,000. One supplier helped push the count past 2,000: the National Student Clearinghouse, tied to about 900 schools. Maximus reported up to 11 million people exposed. BORN Ontario reported about 3.4 million, and CalPERS about 769,000 through its vendor, PBI.</p>
+<p>By August 2024, Emsisoft estimated 2,773 organizations and nearly 96 million people. Another figure puts it at about 93.3 million. Every count relies on public disclosures, so treat them all as incomplete. As of August 2023, about two-thirds of victims had been exposed through a third party, the way the BBC was exposed through Zellis.</p>
+<p>The US State Department offered up to $10 million for information on Clop. We found no arrests or charges tied to MOVEit. The SEC, which regulates US financial markets, subpoenaed Progress in October 2023. In August 2024, the SEC closed its inquiry without recommending action against Progress. Progress still faces class actions, combined into one case in federal court in Massachusetts. Some related settlements were reported this year, but we haven&#39;t verified them.</p>
+<h2>The playbook</h2>
+<p>Remember the count I asked you to keep? Here it is. Accellion file-transfer appliances in 2020 and 2021. GoAnywhere file-transfer servers in early 2023. Then MOVEit, in May 2023. In late September 2025, Clop&#39;s extortion emails started again. This time the entry point was a zero-day, a flaw the vendor didn&#39;t know about, in Oracle E-Business Suite. The pattern was the same: find the flaw, hit many servers, copy the data, threaten to publish.</p>
+<p>So what can you control? You can&#39;t patch a vendor&#39;s zero-day before anyone knows it exists. You can know which suppliers hold your data and which file-transfer tools they use. You can also limit what sits on internet-facing servers. If you run MOVEit, install every fix, not just the first one. If you suspect a compromise, CrowdStrike&#39;s published order is: preserve evidence, cut web traffic, redeploy patched servers, check for new users, then reset admin credentials.</p>
+<p>Don&#39;t hunt for human2.aspx alone, because Huntress notes the filename is easy to change. CrowdStrike points investigators to the file download entries in the MOVEit database log and to the web server logs. If you got a breach notice, watch for suspicious follow-up emails. The affected organizations warned their staff about exactly that.</p>
+<p>Your data is only as safe as the least-watched server holding it, and that&#39;s often a supplier&#39;s. Config it. Allow it. Subscribe for the next deep dive.</p>
+<section class="sources"><h2>Sources</h2><ol><li><a href="https://en.wikipedia.org/wiki/2023_MOVEit_data_breach" rel="nofollow noopener">2023 MOVEit data breach</a> <span class="pub">(Wikipedia)</span></li><li><a href="https://www.bbc.com/news/technology-65814104" rel="nofollow noopener">MOVEit hack: BBC, BA and Boots among cyber attack victims</a> <span class="pub">(BBC News)</span></li><li><a href="https://arstechnica.com/information-technology/2023/06/mass-exploitation-of-critical-moveit-flaw-is-ransacking-orgs-big-and-small/" rel="nofollow noopener">Mass exploitation of critical MOVEit flaw is ransacking orgs big and small</a> <span class="pub">(Ars Technica)</span></li><li><a href="https://www.bbc.com/news/technology-65877210" rel="nofollow noopener">MOVEit hack: Media watchdog Ofcom latest victim of mass hack</a> <span class="pub">(BBC News)</span></li><li><a href="https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-158a" rel="nofollow noopener">#StopRansomware: CL0P Ransomware Gang Exploits CVE-2023-34362 MOVEit Vulnerability | CISA</a> <span class="pub">(Cybersecurity and Infrastructure Security Agency CISA)</span></li><li><a href="https://www.crowdstrike.com/blog/identifying-data-exfiltration-in-moveit-transfer-investigations/" rel="nofollow noopener">Data Exfiltration for MOVEit Transfer Exploit | CrowdStrike</a> <span class="pub">(CrowdStrike.com)</span></li><li><a href="https://www.mandiant.com/resources/blog/zero-day-moveit-data-theft" rel="nofollow noopener">Mandiant Cybersecurity Consulting</a> <span class="pub">(Google Cloud)</span></li></ol></section>
+<p class="note">This article is the script of the video. It was narrated with AI and every claim was checked against the sources above before publishing.</p>
+</main>
+</body>
+</html>
