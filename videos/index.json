@@ -1,5 +1,15 @@
 [
  {
+  "slug": "2026-12-18-apples-keystroke-logging-bug-patch-ios-273-but-no-panic",
+  "title": "Apple's keystroke-logging bug: patch iOS 27.3, but no panic",
+  "date": "2026-12-18T14:00:00.000Z",
+  "url": "https://allowanyany.github.io/videos/2026-12-18-apples-keystroke-logging-bug-patch-ios-273-but-no-panic/",
+  "description": "On December 14, 2026, Apple released security updates for iOS, iPadOS, macOS Golden Gate, Tahoe and Sequoia, tvOS, watchOS, visionOS, Safari and Xcode.",
+  "youtubeId": "2ZG1YeN-LI0",
+  "formatLabel": "Exploited now",
+  "image": "https://allowanyany.github.io/videos/2026-12-18-apples-keystroke-logging-bug-patch-ios-273-but-no-panic/thumb.jpg"
+ },
+ {
   "slug": "2026-12-18-chrome-159-patch-to-112-not-107-525-fixes-in-9-days",
   "title": "Chrome 159: Patch to .112, Not .107 — 525 Fixes in 9 Days",
   "date": "2026-12-18T00:52:27.457Z",
