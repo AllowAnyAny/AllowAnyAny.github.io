@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HMRC Accepted the Risk. Then the Migration Slipped. | Allow Any Any</title>
+<meta name="description" content="HMRC, the UK tax agency, learned in March 2023 that one of its servers was running an Oracle WebLogic bug that had been fixed in October 2017.">
+<link rel="canonical" href="https://allowanyany.github.io/videos/2026-12-18-hmrc-accepted-the-risk-then-the-migration-slipped/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="HMRC Accepted the Risk. Then the Migration Slipped. | Allow Any Any">
+<meta property="og:description" content="HMRC, the UK tax agency, learned in March 2023 that one of its servers was running an Oracle WebLogic bug that had been fixed in October 2017.">
+<meta property="og:url" content="https://allowanyany.github.io/videos/2026-12-18-hmrc-accepted-the-risk-then-the-migration-slipped/">
+<meta property="og:image" content="https://allowanyany.github.io/videos/2026-12-18-hmrc-accepted-the-risk-then-the-migration-slipped/thumb.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/rss+xml" title="Allow Any Any" href="https://allowanyany.github.io/videos/feed.xml">
+<style>:root{--ink:#0F1D2E;--ink2:#16283D;--paper:#F7F5F0;--text:#1B2533;--soft:#5A6778;--amber:#FFB547;--rule:#E2DED5}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--text);font:18px/1.65 Georgia,'Iowan Old Style','Palatino Linotype',serif}
+a{color:#0E5DA8}a:hover{color:var(--ink)}
+.top{background:var(--ink);color:#EAF0F6;padding:14px 20px}.top a{color:#EAF0F6;text-decoration:none;font:700 17px/1 system-ui,'Segoe UI',sans-serif;letter-spacing:.01em}
+.top a span{color:var(--amber)}
+main{max-width:720px;margin:0 auto;padding:36px 20px 64px}
+.kicker{font:600 13px/1.4 system-ui,'Segoe UI',sans-serif;color:var(--soft)}
+h1{font:800 clamp(28px,4.6vw,42px)/1.15 system-ui,'Segoe UI',sans-serif;letter-spacing:-.01em;color:var(--ink);margin:8px 0 18px}
+h2{font:750 23px/1.3 system-ui,'Segoe UI',sans-serif;color:var(--ink);margin:38px 0 8px}
+.lede{font-size:21px;line-height:1.55;color:var(--ink)}
+.video{position:relative;padding-top:56.25%;margin:22px 0 8px;background:#000;border-radius:6px;overflow:hidden}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.watch{font:600 15px/1.4 system-ui,'Segoe UI',sans-serif}
+.sources{margin-top:42px;padding-top:18px;border-top:1px solid var(--rule);font:15px/1.55 system-ui,'Segoe UI',sans-serif}
+.sources ol{padding-left:22px}.sources li{margin:6px 0}.sources .pub{color:var(--soft)}
+.note{margin-top:28px;font:14px/1.5 system-ui,'Segoe UI',sans-serif;color:var(--soft)}
+.list{list-style:none;padding:0;margin:24px 0 0}.list li{display:grid;grid-template-columns:200px 1fr;gap:18px;padding:18px 0;border-top:1px solid var(--rule)}
+.list li.no-img{grid-template-columns:1fr}.list img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:4px;background:var(--ink2)}
+.list h3{font:750 20px/1.3 system-ui,'Segoe UI',sans-serif;margin:0 0 6px}.list h3 a{color:var(--ink);text-decoration:none}.list h3 a:hover{text-decoration:underline}
+.list p{margin:0;font-size:16px;color:var(--soft)}
+.links{display:grid;gap:10px;margin:24px 0 32px}.lnk{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:14px 18px;border:1px solid var(--rule);border-radius:10px;color:var(--ink);text-decoration:none;background:#fff}
+.lnk:hover{border-color:var(--ink)}.lnk b{font:750 19px/1.2 system-ui,'Segoe UI',sans-serif}.lnk span{color:var(--soft);font-size:15px}
+.latest{padding-left:20px}.latest li{margin:6px 0}
+@media (max-width:600px){.list li{grid-template-columns:1fr}body{font-size:17px}}</style>
+</head>
+<body>
+<header class="top"><a href="https://allowanyany.github.io/videos/">Allow Any Any <span>·</span> Articles</a></header>
+<main>
+<div class="kicker">Exploited now · <time datetime="2026-12-18T16:08:38.397Z">December 18, 2026</time></div>
+<h1>HMRC Accepted the Risk. Then the Migration Slipped.</h1>
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/TMIfWFbxt7Y" title="HMRC Accepted the Risk. Then the Migration Slipped." allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+<p class="watch"><a href="https://www.youtube.com/watch?v=TMIfWFbxt7Y">Watch on YouTube</a></p>
+<h2>HMRC&#39;s WebLogic breach</h2>
+<p>A UK tax agency left a 2017 Oracle WebLogic bug unpatched. Hackers stole names and addresses of 8.5 million people. Those people still haven&#39;t been told. If you run Oracle WebLogic, find every instance, including the ones due for retirement, and patch them. And there&#39;s a catch I&#39;ll come back to: this bug&#39;s official severity score would have pushed it down your list.</p>
+<p>In March 2023, a third party told HMRC, the UK tax agency, about the flaw. HMRC judged the risk acceptable. It planned to leave that data centre soon. The move slipped. On August 25, 2023, the ICO, Britain&#39;s data protection regulator, stopped requiring security progress reports from HMRC. A week later, the attack began. Attackers took data on multiple occasions, until at least October 25.</p>
+<p>HMRC didn&#39;t notice. Britain&#39;s National Cyber Security Centre alerted it in January 2024, three months after the attackers&#39; last recorded activity. HMRC had not scanned or penetration-tested those systems.</p>
+<h2>The bug</h2>
+<p>So why was this server so easy? The bug sits in WebLogic&#39;s WLS Security component. No login needed, just network access. NVD, the US vulnerability database, says a successful attack means server takeover. Affected versions: 10.3.6.0.0, 12.1.3.0.0, 12.2.1.1.0 and 12.2.1.2.0. Oracle&#39;s fix shipped in its October 2017 Critical Patch Update.</p>
+<p>Public exploit code sends one HTTP POST, with no credentials, to /wls-wsat/CoordinatorPortType. In the SOAP header, Java&#39;s XMLDecoder builds a ProcessBuilder. That runs operating system commands on the server.</p>
+<h2>Who&#39;s exploiting it</h2>
+<p>Public exploit code appeared in December 2017. Mandiant then saw high-volume exploitation by several unnamed, financially motivated groups installing cryptocurrency miners. Victims were in seven countries, including the UK. It&#39;s on the US government&#39;s CISA list of bugs being used in attacks, added in February 2022, with known ransomware use. FIRST&#39;s exploit-prediction model puts the chance of exploitation in the next 30 days at 99.99%.</p>
+<p>Who hit HMRC? Unknown. HMRC declined to say. It also wouldn&#39;t say whether this was part of a wider campaign. How the NCSC found out is unknown too. HMRC says the attacker also tried a second unpatched bug, and that attempt failed. The stolen data: call-centre records. Names, addresses, and when people called. HMRC&#39;s own breach report warned of phishing. It still won&#39;t notify them. Its Permanent Secretary: &quot;Customers do not need to contact us.&quot;</p>
+<h2>What to do</h2>
+<p>First, check every WebLogic server, legacy boxes included, against those four versions. Second, apply the October 2017 Critical Patch Update or later. The sources name no vendor workaround. Third, hunt. Search web and proxy logs for unauthenticated POSTs to /wls-wsat/ paths. Check for past compromise too, like miners. HMRC didn&#39;t find its intruders itself.</p>
+<p>Then measure honestly. HMRC&#39;s own policy said 30 days for high-risk fixes. Cyber Essentials, the UK baseline, says 14. HMRC began patching in February 2024 and finished in December. UK viewers: HMRC says be wary of unexpected calls, emails and texts claiming to be from it. If you&#39;re unsure, don&#39;t reply, click links, open attachments or share personal details.</p>
+<h2>The real failure</h2>
+<p>Now, the catch. NVD rates this bug 7.5 out of 10, scored for availability impact only. Yet the same entry says takeover, and CISA records ransomware use. Triage by score alone, and this one waits. But the deeper failure was the risk acceptance. It hung on a migration date. The date slipped, and the server stayed unpatched. HMRC now expects to close its remaining legacy data centres by the end of 2028.</p>
+<p>So give every migration-dependent exception an expiry date, and force a re-review when the date moves. Keep retiring systems in scanning and penetration testing until they&#39;re actually gone. A risk acceptance tied to a date is only as good as the date. Config it. Allow it. Subscribe if this was useful.</p>
+<section class="sources"><h2>Sources</h2><ol><li><a href="https://nvd.nist.gov/vuln/detail/CVE-2017-10271" rel="nofollow noopener">Structured vulnerability data</a> <span class="pub">(NVD / CISA KEV / FIRST EPSS)</span></li><li><a href="https://therecord.media/british-tax-agency-hacked-and-never-told-victims" rel="nofollow noopener">British tax agency was hacked and never told 8.5 million people their data was stolen</a> <span class="pub">(The Record)</span></li><li><a href="http://www.oracle.com/technetwork/security-advisory/cpuoct2017-3236626.html" rel="nofollow noopener">Oracle Critical Patch Update - October 2017</a> <span class="pub">(oracle.com)</span></li><li><a href="https://github.com/c0mmand3rOpSec/CVE-2017-10271" rel="nofollow noopener">GitHub - c0mmand3rOpSec/CVE-2017-10271: WebLogic Exploit</a> <span class="pub">(GitHub)</span></li><li><a href="https://www.exploit-db.com/exploits/43458/" rel="nofollow noopener">OffSec’s Exploit Database Archive</a> <span class="pub">(Exploit Database)</span></li></ol></section>
+<p class="note">This article is the script of the video. It was narrated with AI and every claim was checked against the sources above before publishing.</p>
+</main>
+</body>
+</html>
