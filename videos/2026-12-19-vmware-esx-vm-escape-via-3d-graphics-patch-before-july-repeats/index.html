@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VMware ESX VM escape via 3D graphics: patch before July repeats | Allow Any Any</title>
+<meta name="description" content="Broadcom has fixed 13 vulnerabilities across VMware ESX, vCenter, Workstation, Fusion and Remote Console.">
+<link rel="canonical" href="https://allowanyany.github.io/videos/2026-12-19-vmware-esx-vm-escape-via-3d-graphics-patch-before-july-repeats/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="VMware ESX VM escape via 3D graphics: patch before July repeats | Allow Any Any">
+<meta property="og:description" content="Broadcom has fixed 13 vulnerabilities across VMware ESX, vCenter, Workstation, Fusion and Remote Console.">
+<meta property="og:url" content="https://allowanyany.github.io/videos/2026-12-19-vmware-esx-vm-escape-via-3d-graphics-patch-before-july-repeats/">
+<meta property="og:image" content="https://allowanyany.github.io/videos/2026-12-19-vmware-esx-vm-escape-via-3d-graphics-patch-before-july-repeats/thumb.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/rss+xml" title="Allow Any Any" href="https://allowanyany.github.io/videos/feed.xml">
+<style>:root{--ink:#0F1D2E;--ink2:#16283D;--paper:#F7F5F0;--text:#1B2533;--soft:#5A6778;--amber:#FFB547;--rule:#E2DED5}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--text);font:18px/1.65 Georgia,'Iowan Old Style','Palatino Linotype',serif}
+a{color:#0E5DA8}a:hover{color:var(--ink)}
+.top{background:var(--ink);color:#EAF0F6;padding:14px 20px}.top a{color:#EAF0F6;text-decoration:none;font:700 17px/1 system-ui,'Segoe UI',sans-serif;letter-spacing:.01em}
+.top a span{color:var(--amber)}
+main{max-width:720px;margin:0 auto;padding:36px 20px 64px}
+.kicker{font:600 13px/1.4 system-ui,'Segoe UI',sans-serif;color:var(--soft)}
+h1{font:800 clamp(28px,4.6vw,42px)/1.15 system-ui,'Segoe UI',sans-serif;letter-spacing:-.01em;color:var(--ink);margin:8px 0 18px}
+h2{font:750 23px/1.3 system-ui,'Segoe UI',sans-serif;color:var(--ink);margin:38px 0 8px}
+.lede{font-size:21px;line-height:1.55;color:var(--ink)}
+.video{position:relative;padding-top:56.25%;margin:22px 0 8px;background:#000;border-radius:6px;overflow:hidden}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.watch{font:600 15px/1.4 system-ui,'Segoe UI',sans-serif}
+.sources{margin-top:42px;padding-top:18px;border-top:1px solid var(--rule);font:15px/1.55 system-ui,'Segoe UI',sans-serif}
+.sources ol{padding-left:22px}.sources li{margin:6px 0}.sources .pub{color:var(--soft)}
+.note{margin-top:28px;font:14px/1.5 system-ui,'Segoe UI',sans-serif;color:var(--soft)}
+.list{list-style:none;padding:0;margin:24px 0 0}.list li{display:grid;grid-template-columns:200px 1fr;gap:18px;padding:18px 0;border-top:1px solid var(--rule)}
+.list li.no-img{grid-template-columns:1fr}.list img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:4px;background:var(--ink2)}
+.list h3{font:750 20px/1.3 system-ui,'Segoe UI',sans-serif;margin:0 0 6px}.list h3 a{color:var(--ink);text-decoration:none}.list h3 a:hover{text-decoration:underline}
+.list p{margin:0;font-size:16px;color:var(--soft)}
+.links{display:grid;gap:10px;margin:24px 0 32px}.lnk{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:14px 18px;border:1px solid var(--rule);border-radius:10px;color:var(--ink);text-decoration:none;background:#fff}
+.lnk:hover{border-color:var(--ink)}.lnk b{font:750 19px/1.2 system-ui,'Segoe UI',sans-serif}.lnk span{color:var(--soft);font-size:15px}
+.latest{padding-left:20px}.latest li{margin:6px 0}
+@media (max-width:600px){.list li{grid-template-columns:1fr}body{font-size:17px}}</style>
+</head>
+<body>
+<header class="top"><a href="https://allowanyany.github.io/videos/">Allow Any Any <span>·</span> Articles</a></header>
+<main>
+<div class="kicker">Exploited now · <time datetime="2026-12-19T17:00:00.000Z">December 19, 2026</time></div>
+<h1>VMware ESX VM escape via 3D graphics: patch before July repeats</h1>
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/36Y_AGQDZwM" title="VMware ESX VM escape via 3D graphics: patch before July repeats" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+<p class="watch"><a href="https://www.youtube.com/watch?v=36Y_AGQDZwM">Watch on YouTube</a></p>
+<p class="lede">Admin rights inside one VM with 3D graphics enabled may be enough to run code on the VMware ESX host. Broadcom calls it a VM escape. Severity: 9.3 out of 10. Patch ESX to the December builds and turn off 3D graphics where it isn&#39;t needed. No attacks on these bugs are reported yet. But after Broadcom&#39;s last critical VMware batch, a campaign started five days after the fix. I&#39;ll show you how it ended.</p>
+<h2>The December batch</h2>
+<p>On Thursday, Broadcom released fixes for 13 vulnerabilities across VMware ESX, vCenter, Workstation, Fusion and Remote Console. Three are rated critical. The headline bug is in the SVGA device, the virtual graphics adapter. It&#39;s a heap out-of-bounds memory access. The attacker needs admin rights inside a guest that has 3D acceleration turned on.</p>
+<p>From there, the attacker may be able to run code on the host itself. The severity score marks the scope as changed, which means the impact crosses from the guest to the host. The fixed ESX builds are 9.1.2.0, 9.0.2.0200 and 8.0 Update 3m. Cloud Foundation 5 goes to 5.2.5. Workstation and Fusion 26H1 are fixed in 26H2. The other two critical bugs, also rated 9.3, affect Workstation and Fusion. One is a heap overflow in the 9PFS shared folders feature, which is off by default. The other is in the VMXNET3 virtual network adapter.</p>
+<p>Both need admin rights in the guest. A fourth bug, rated 8.8, only needs a user to open a crafted link in Workstation, Fusion or Remote Console. Remote Console is fixed in 13.1.2.</p>
+<h2>vCenter backups</h2>
+<p>One more bug worth your attention isn&#39;t rated critical. vCenter&#39;s SMB backup workflow has a command injection, rated 8.8 out of 10. Anyone with write access to the backup repository can tamper with backup data and run commands on vCenter. Fixes are 9.1.2.0100 and 8.0 Update 3n. On 9.0.x, the fix is still pending. Broadcom&#39;s guidance: update vCenter, and restrict write access to the repository to the vCenter backup account and the administrators who manage it.</p>
+<h2>Is anyone exploiting it?</h2>
+<p>None of our sources report attacks on any December bug. The SVGA bug isn&#39;t on CISA&#39;s list of bugs being used in attacks. Remember the five days? Here&#39;s that story. On July 29, Broadcom patched two vCenter bugs, both rated 9.8. One is an authentication bypass. The other is a Syslog flaw that leads to code execution. On July 30, Rapid7 saw no exploitation.</p>
+<p>Researchers at QUIRSO report possible auth bypass exploitation from August 1, then Syslog bug abuse on the same system on August 3. It ended with ransomware built from Babuk running on ESXi hosts. QUIRSO counted 361 victim IPs in 47 countries, led by Germany and the US. That counts victims, not exposed systems. QUIRSO links it to a suspected China-nexus actor, with moderate confidence. It also suspects the ransomware was a smokescreen to destroy logs. Neither claim is confirmed.</p>
+<h2>Monday plan</h2>
+<p>First, confirm July&#39;s vCenter fixes are installed: 9.1.0.0300, 9.0.2.0100 or 8.0 Update 3k. Those bugs have reported attacks. Second, patch ESX to the December builds. Third, list the VMs with 3D graphics on. Disable it where it isn&#39;t needed, and schedule the guest reboot each one requires. Fourth, update vCenter and lock down write access to the backup repository, especially on 9.0. Restrict network access to vCenter management until you&#39;re patched. Telco Cloud customers, follow KB467817.</p>
+<p>In July, the day after the patch, there were no reported attacks either. A campaign followed within days. The time between patch and attack is when you plan, so use it. July&#39;s vCenter fixes first, December&#39;s ESX builds next, and 3D graphics off where you don&#39;t need it. Config it. Allow it. Subscribe for the next briefing.</p>
+<section class="sources"><h2>Sources</h2><ol><li><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-149556" rel="nofollow noopener">Structured vulnerability data</a> <span class="pub">(NVD / CISA KEV / FIRST EPSS)</span></li><li><a href="https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html" rel="nofollow noopener">Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts</a> <span class="pub">(The Hacker News)</span></li></ol></section>
+<p class="note">This article is the script of the video. It was narrated with AI and every claim was checked against the sources above before publishing.</p>
+</main>
+</body>
+</html>
