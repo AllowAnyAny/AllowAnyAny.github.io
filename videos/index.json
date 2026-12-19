@@ -1,5 +1,15 @@
 [
  {
+  "slug": "2026-12-19-vmware-esx-vm-escape-via-3d-graphics-patch-before-july-repeats",
+  "title": "VMware ESX VM escape via 3D graphics: patch before July repeats",
+  "date": "2026-12-19T17:00:00.000Z",
+  "url": "https://allowanyany.github.io/videos/2026-12-19-vmware-esx-vm-escape-via-3d-graphics-patch-before-july-repeats/",
+  "description": "Broadcom has fixed 13 vulnerabilities across VMware ESX, vCenter, Workstation, Fusion and Remote Console.",
+  "youtubeId": "36Y_AGQDZwM",
+  "formatLabel": "Exploited now",
+  "image": "https://allowanyany.github.io/videos/2026-12-19-vmware-esx-vm-escape-via-3d-graphics-patch-before-july-repeats/thumb.jpg"
+ },
+ {
   "slug": "2026-12-19-cisco-firewall-vpn-bug-under-attack-and-4-more-stories",
   "title": "Cisco firewall VPN bug under attack, and 4 more stories",
   "date": "2026-12-19T14:00:00.000Z",
