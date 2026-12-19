@@ -600,6 +600,16 @@
   "image": "https://allowanyany.github.io/videos/2026-12-06-classic-outlook-exploited-bug-yes-update-office-check-your-build/thumb.jpg"
  },
  {
+  "slug": "2026-12-06-acronis-backup-for-cpanel-exploited-septembers-patch-isnt-enough",
+  "title": "Acronis Backup for cPanel exploited: September's patch isn't enough",
+  "date": "2026-12-06T01:29:58.029Z",
+  "url": "https://allowanyany.github.io/videos/2026-12-06-acronis-backup-for-cpanel-exploited-septembers-patch-isnt-enough/",
+  "description": "Acronis has confirmed limited, targeted exploitation of an incorrect authorization flaw in its Backup plugin for cPanel & WHM.",
+  "youtubeId": "yxWyHMcJIYE",
+  "formatLabel": "Exploited now",
+  "image": "https://allowanyany.github.io/videos/2026-12-06-acronis-backup-for-cpanel-exploited-septembers-patch-isnt-enough/thumb.jpg"
+ },
+ {
   "slug": "2026-12-06-azure-center-for-sap-the-cvss-10-you-cant-patch-and-dont-need-to",
   "title": "Azure Center for SAP: The CVSS 10 You Can't Patch (and Don't Need To)",
   "date": "2026-12-06T01:25:01.877Z",
