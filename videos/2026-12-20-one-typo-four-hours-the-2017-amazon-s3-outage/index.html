@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One Typo, Four Hours: The 2017 Amazon S3 Outage | Allow Any Any</title>
+<meta name="description" content="On February 28, 2017, an Amazon S3 team member was debugging a slow billing system.">
+<link rel="canonical" href="https://allowanyany.github.io/videos/2026-12-20-one-typo-four-hours-the-2017-amazon-s3-outage/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="One Typo, Four Hours: The 2017 Amazon S3 Outage | Allow Any Any">
+<meta property="og:description" content="On February 28, 2017, an Amazon S3 team member was debugging a slow billing system.">
+<meta property="og:url" content="https://allowanyany.github.io/videos/2026-12-20-one-typo-four-hours-the-2017-amazon-s3-outage/">
+<meta property="og:image" content="https://allowanyany.github.io/videos/2026-12-20-one-typo-four-hours-the-2017-amazon-s3-outage/thumb.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/rss+xml" title="Allow Any Any" href="https://allowanyany.github.io/videos/feed.xml">
+<style>:root{--ink:#0F1D2E;--ink2:#16283D;--paper:#F7F5F0;--text:#1B2533;--soft:#5A6778;--amber:#FFB547;--rule:#E2DED5}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--text);font:18px/1.65 Georgia,'Iowan Old Style','Palatino Linotype',serif}
+a{color:#0E5DA8}a:hover{color:var(--ink)}
+.top{background:var(--ink);color:#EAF0F6;padding:14px 20px}.top a{color:#EAF0F6;text-decoration:none;font:700 17px/1 system-ui,'Segoe UI',sans-serif;letter-spacing:.01em}
+.top a span{color:var(--amber)}
+main{max-width:720px;margin:0 auto;padding:36px 20px 64px}
+.kicker{font:600 13px/1.4 system-ui,'Segoe UI',sans-serif;color:var(--soft)}
+h1{font:800 clamp(28px,4.6vw,42px)/1.15 system-ui,'Segoe UI',sans-serif;letter-spacing:-.01em;color:var(--ink);margin:8px 0 18px}
+h2{font:750 23px/1.3 system-ui,'Segoe UI',sans-serif;color:var(--ink);margin:38px 0 8px}
+.lede{font-size:21px;line-height:1.55;color:var(--ink)}
+.video{position:relative;padding-top:56.25%;margin:22px 0 8px;background:#000;border-radius:6px;overflow:hidden}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.watch{font:600 15px/1.4 system-ui,'Segoe UI',sans-serif}
+.sources{margin-top:42px;padding-top:18px;border-top:1px solid var(--rule);font:15px/1.55 system-ui,'Segoe UI',sans-serif}
+.sources ol{padding-left:22px}.sources li{margin:6px 0}.sources .pub{color:var(--soft)}
+.note{margin-top:28px;font:14px/1.5 system-ui,'Segoe UI',sans-serif;color:var(--soft)}
+.list{list-style:none;padding:0;margin:24px 0 0}.list li{display:grid;grid-template-columns:200px 1fr;gap:18px;padding:18px 0;border-top:1px solid var(--rule)}
+.list li.no-img{grid-template-columns:1fr}.list img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:4px;background:var(--ink2)}
+.list h3{font:750 20px/1.3 system-ui,'Segoe UI',sans-serif;margin:0 0 6px}.list h3 a{color:var(--ink);text-decoration:none}.list h3 a:hover{text-decoration:underline}
+.list p{margin:0;font-size:16px;color:var(--soft)}
+.links{display:grid;gap:10px;margin:24px 0 32px}.lnk{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:14px 18px;border:1px solid var(--rule);border-radius:10px;color:var(--ink);text-decoration:none;background:#fff}
+.lnk:hover{border-color:var(--ink)}.lnk b{font:750 19px/1.2 system-ui,'Segoe UI',sans-serif}.lnk span{color:var(--soft);font-size:15px}
+.latest{padding-left:20px}.latest li{margin:6px 0}
+@media (max-width:600px){.list li{grid-template-columns:1fr}body{font-size:17px}}</style>
+</head>
+<body>
+<header class="top"><a href="https://allowanyany.github.io/videos/">Allow Any Any <span>·</span> Articles</a></header>
+<main>
+<div class="kicker">Deep dive · <time datetime="2026-12-20T17:00:00.000Z">December 20, 2026</time></div>
+<h1>One Typo, Four Hours: The 2017 Amazon S3 Outage</h1>
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/TgpjyiZNRKw" title="One Typo, Four Hours: The 2017 Amazon S3 Outage" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+<p class="watch"><a href="https://www.youtube.com/watch?v=TgpjyiZNRKw">Watch on YouTube</a></p>
+<h2>The typo</h2>
+<p>9:37 AM Pacific: an Amazon S3 team member runs a playbook command. One input is wrong. S3 isn&#39;t back to normal until 1:54 PM. That wrong input was only the trigger. It isn&#39;t why S3 took over four hours to recover. We&#39;ll find the real reason, and why Amazon couldn&#39;t update its own status page for about two hours. This was February 28, 2017, in Amazon&#39;s US-EAST-1 region in Northern Virginia. A region is a group of Amazon data centers in one area. The lesson applies to systems people run today.</p>
+<h2>What S3 is</h2>
+<p>First, the setting. Amazon S3, short for Simple Storage Service, is Amazon&#39;s online file storage. It launched in the US in March 2006. Apps keep photos, backups and all kinds of files there. Size matters in this story. As of 2025, S3 holds 500 trillion objects, which are basically files, and serves 200 million requests a second. Between 2013 and 2021, the count went from 2 trillion to 100 trillion.</p>
+<p>Two parts of S3 matter here. The index subsystem tracks where every file lives, and S3 needs it to read, list, write or delete anything. The placement subsystem picks where new files go. It depends on the index.</p>
+<h2>One wrong input</h2>
+<p>So how does a slow billing system reach those two? On the morning of February 28, the S3 team was debugging exactly that: S3&#39;s billing system was running slow. At 9:37 AM Pacific, an authorized team member ran a command from an established playbook, a written procedure the team already used. The goal was to remove a small number of servers. One input was entered incorrectly.</p>
+<p>A much larger set of servers was removed. Some of them supported the index and placement subsystems. With reads, lists, writes and deletes all depending on the index, both needed a full restart. Some things remain unknown. AWS never named the engineer. It says only an authorized S3 team member. It also didn&#39;t publish the exact command or the tool&#39;s name.</p>
+<h2>The long restart</h2>
+<p>A wrong input in one command sounds like a few minutes of trouble. It turned into more than four hours. Here&#39;s where the time went. By 12:26 PM, the index had enough capacity for reads, lists and deletes. It was fully recovered at 1:18 PM. Placement, which new uploads need, finished at 1:54 PM. S3 was operating normally again.</p>
+<p>Why so slow? AWS said the restarts took longer than expected. So did the integrity checks on its metadata, meaning the records of where every file is. The deeper reason: AWS had not fully restarted these subsystems in its larger regions for many years. S3 had grown a lot since then, and the restart had grown slower with it.</p>
+<p>That answers the opening question. The wrong input started the outage. What made it long was a full restart that AWS hadn&#39;t done in its larger regions for years, now running at a much bigger size.</p>
+<h2>The status page catch</h2>
+<p>Now the catch I promised. AWS&#39;s Service Health Dashboard is where customers check whether AWS is working. Its admin console, used to post updates, depended on S3 in US-EAST-1. That was the service that was down. So AWS couldn&#39;t update the dashboard until about 11:37 AM Pacific, roughly two hours in. Until then, it posted updates on Twitter, from @AWSCloud, and in banner text.</p>
+<p>The sources don&#39;t say who noticed first. One thing went right afterward. On March 2, AWS published a detailed public summary. It described the wrong input plainly and listed fixes. Most of this story comes from it.</p>
+<h2>The blast radius</h2>
+<p>Other AWS services relied on S3 too. The S3 console was affected. So were launches of new EC2 virtual servers, EBS disk volumes that needed snapshot data from S3, and Lambda. Outside Amazon, services reported affected included Slack, Quora, Twitch, Expedia, Twilio, Netflix, Airbnb and Spotify. TechCrunch also named Giphy and image hosting on publisher sites. The sources don&#39;t say how badly each was hit.</p>
+<p>NPR headlined it &#39;Amazon And The $150 Million Typo.&#39; That figure is one firm&#39;s estimate. Cyence put losses at at least $150 million, and only for S&amp;P 500 companies. MIT Technology Review says the true cost is hard to measure. Another firm, Apica, reported that 54 of the top 100 online retailers saw site performance drop by at least 20 percent. Our research found no lawsuits, no regulatory action and no totals for refunds owed under service agreements.</p>
+<h2>What changed</h2>
+<p>AWS apologized, then changed the tool. It now removes capacity more slowly. It won&#39;t take a subsystem below its minimum required capacity. AWS also said it was checking its other tools for the same kind of safeguard. AWS also moved up a plan to split the index into smaller cells, to speed up recovery. And the dashboard&#39;s admin console now runs across multiple regions, not just one.</p>
+<p>MIT Technology Review made a wider point. A lot of the web relies on one cloud provider. Running across several regions was possible in 2017, it noted, but it cost more. Teams still have to make that call.</p>
+<h2>The lesson</h2>
+<p>If you run systems, here&#39;s what carries over, much of it from Gremlin&#39;s look back at the outage. First, cap how much one command can remove, and make it refuse to go below minimum capacity. Second, time a full cold restart of your critical systems at today&#39;s size. Don&#39;t trust an old number. AWS&#39;s own restart times turned out to be out of date.</p>
+<p>Third, list your hidden dependencies, including your vendors&#39; reliance on one region or provider. Host your status page somewhere that doesn&#39;t rely on what it reports on. And decide on purpose whether multi-region is worth the cost. One wrong input started it. A restart AWS hadn&#39;t done in years made it last four hours. Config it. Allow it. If this was useful, subscribe.</p>
+<section class="sources"><h2>Sources</h2><ol><li><a href="https://en.wikipedia.org/wiki/Amazon_S3" rel="nofollow noopener">Amazon S3</a> <span class="pub">(Wikipedia)</span></li><li><a href="https://web.archive.org/web/20180920181620/https://aws.amazon.com/what-is-cloud-object-storage/" rel="nofollow noopener">What is Cloud Object Storage? – AWS</a> <span class="pub">(Amazon Web Services, Inc.)</span></li><li><a href="https://web.archive.org/web/20180517083922/https://aws.amazon.com/s3/" rel="nofollow noopener">Cloud Object Storage | Store &amp; Retrieve Data Anywhere | Amazon Simple Storage Service</a> <span class="pub">(Amazon Web Services, Inc.)</span></li><li><a href="https://web.archive.org/web/20171224010324/http://docs.aws.amazon.com/AmazonS3/latest/API/ErrorResponses.html" rel="nofollow noopener">Error Responses - Amazon Simple Storage Service</a> <span class="pub">(web.archive.org)</span></li><li><a href="https://web.archive.org/web/20220222091551/https://docs.aws.amazon.com/AmazonS3/latest/userguide/Versioning.html" rel="nofollow noopener">Using versioning in S3 buckets</a> <span class="pub">(web.archive.org)</span></li><li><a href="https://web.archive.org/web/20180512235723/https://docs.aws.amazon.com/AmazonS3/latest/dev/Introduction.html" rel="nofollow noopener">Introduction to Amazon S3 - Amazon Simple Storage Service</a> <span class="pub">(web.archive.org)</span></li><li><a href="https://web.archive.org/web/20141223092055/http://docs.aws.amazon.com/AmazonS3/latest/dev/ServerLogs.html" rel="nofollow noopener">Server Access Logging - Amazon Simple Storage Service</a> <span class="pub">(web.archive.org)</span></li></ol></section>
+<p class="note">This article is the script of the video. It was narrated with AI and every claim was checked against the sources above before publishing.</p>
+</main>
+</body>
+</html>
