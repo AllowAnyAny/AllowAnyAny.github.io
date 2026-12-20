@@ -1,5 +1,15 @@
 [
  {
+  "slug": "2026-12-20-one-typo-four-hours-the-2017-amazon-s3-outage",
+  "title": "One Typo, Four Hours: The 2017 Amazon S3 Outage",
+  "date": "2026-12-20T17:00:00.000Z",
+  "url": "https://allowanyany.github.io/videos/2026-12-20-one-typo-four-hours-the-2017-amazon-s3-outage/",
+  "description": "On February 28, 2017, an Amazon S3 team member was debugging a slow billing system.",
+  "youtubeId": "TgpjyiZNRKw",
+  "formatLabel": "Deep dive",
+  "image": "https://allowanyany.github.io/videos/2026-12-20-one-typo-four-hours-the-2017-amazon-s3-outage/thumb.jpg"
+ },
+ {
   "slug": "2026-12-20-youtube-facebook-monetizing-ai-tools-and-short-form-content",
   "title": "YouTube & Facebook: Monetizing AI tools and short-form content",
   "date": "2026-12-20T14:00:00.000Z",
