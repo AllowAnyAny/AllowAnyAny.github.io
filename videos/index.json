@@ -1,5 +1,15 @@
 [
  {
+  "slug": "2026-12-22-blaster-the-worm-that-rebooted-xp-and-missed-microsoft",
+  "title": "Blaster: The Worm That Rebooted XP and Missed Microsoft",
+  "date": "2026-12-22T14:00:00.000Z",
+  "url": "https://allowanyany.github.io/videos/2026-12-22-blaster-the-worm-that-rebooted-xp-and-missed-microsoft/",
+  "description": "In August 2003, Windows XP and Windows 2000 machines began rebooting on a 60-second countdown.",
+  "youtubeId": "iq5rM_9_vQQ",
+  "formatLabel": "Deep dive",
+  "image": "https://allowanyany.github.io/videos/2026-12-22-blaster-the-worm-that-rebooted-xp-and-missed-microsoft/thumb.jpg"
+ },
+ {
   "slug": "2026-12-21-apple-patch-ios-2731-fixes-exploited-iphone-bug",
   "title": "Apple patch: iOS 27.3.1 fixes exploited iPhone bug",
   "date": "2026-12-21T19:48:19.274Z",
