@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Change Healthcare: Nine Days From Password to Ransomware | Allow Any Any</title>
+<meta name="description" content="On February 12, 2024, attackers used stolen credentials to sign in to a Change Healthcare Citrix remote-access portal that had no multi-factor authentication.">
+<link rel="canonical" href="https://allowanyany.github.io/videos/2026-12-22-change-healthcare-nine-days-from-password-to-ransomware/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Change Healthcare: Nine Days From Password to Ransomware | Allow Any Any">
+<meta property="og:description" content="On February 12, 2024, attackers used stolen credentials to sign in to a Change Healthcare Citrix remote-access portal that had no multi-factor authentication.">
+<meta property="og:url" content="https://allowanyany.github.io/videos/2026-12-22-change-healthcare-nine-days-from-password-to-ransomware/">
+<meta property="og:image" content="https://allowanyany.github.io/videos/2026-12-22-change-healthcare-nine-days-from-password-to-ransomware/thumb.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/rss+xml" title="Allow Any Any" href="https://allowanyany.github.io/videos/feed.xml">
+<style>:root{--ink:#0F1D2E;--ink2:#16283D;--paper:#F7F5F0;--text:#1B2533;--soft:#5A6778;--amber:#FFB547;--rule:#E2DED5}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--text);font:18px/1.65 Georgia,'Iowan Old Style','Palatino Linotype',serif}
+a{color:#0E5DA8}a:hover{color:var(--ink)}
+.top{background:var(--ink);color:#EAF0F6;padding:14px 20px}.top a{color:#EAF0F6;text-decoration:none;font:700 17px/1 system-ui,'Segoe UI',sans-serif;letter-spacing:.01em}
+.top a span{color:var(--amber)}
+main{max-width:720px;margin:0 auto;padding:36px 20px 64px}
+.kicker{font:600 13px/1.4 system-ui,'Segoe UI',sans-serif;color:var(--soft)}
+h1{font:800 clamp(28px,4.6vw,42px)/1.15 system-ui,'Segoe UI',sans-serif;letter-spacing:-.01em;color:var(--ink);margin:8px 0 18px}
+h2{font:750 23px/1.3 system-ui,'Segoe UI',sans-serif;color:var(--ink);margin:38px 0 8px}
+.lede{font-size:21px;line-height:1.55;color:var(--ink)}
+.video{position:relative;padding-top:56.25%;margin:22px 0 8px;background:#000;border-radius:6px;overflow:hidden}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.watch{font:600 15px/1.4 system-ui,'Segoe UI',sans-serif}
+.sources{margin-top:42px;padding-top:18px;border-top:1px solid var(--rule);font:15px/1.55 system-ui,'Segoe UI',sans-serif}
+.sources ol{padding-left:22px}.sources li{margin:6px 0}.sources .pub{color:var(--soft)}
+.note{margin-top:28px;font:14px/1.5 system-ui,'Segoe UI',sans-serif;color:var(--soft)}
+.list{list-style:none;padding:0;margin:24px 0 0}.list li{display:grid;grid-template-columns:200px 1fr;gap:18px;padding:18px 0;border-top:1px solid var(--rule)}
+.list li.no-img{grid-template-columns:1fr}.list img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:4px;background:var(--ink2)}
+.list h3{font:750 20px/1.3 system-ui,'Segoe UI',sans-serif;margin:0 0 6px}.list h3 a{color:var(--ink);text-decoration:none}.list h3 a:hover{text-decoration:underline}
+.list p{margin:0;font-size:16px;color:var(--soft)}
+.links{display:grid;gap:10px;margin:24px 0 32px}.lnk{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:14px 18px;border:1px solid var(--rule);border-radius:10px;color:var(--ink);text-decoration:none;background:#fff}
+.lnk:hover{border-color:var(--ink)}.lnk b{font:750 19px/1.2 system-ui,'Segoe UI',sans-serif}.lnk span{color:var(--soft);font-size:15px}
+.latest{padding-left:20px}.latest li{margin:6px 0}
+@media (max-width:600px){.list li{grid-template-columns:1fr}body{font-size:17px}}</style>
+</head>
+<body>
+<header class="top"><a href="https://allowanyany.github.io/videos/">Allow Any Any <span>·</span> Articles</a></header>
+<main>
+<div class="kicker">Deep dive · <time datetime="2026-12-22T17:00:00.000Z">December 22, 2026</time></div>
+<h1>Change Healthcare: Nine Days From Password to Ransomware</h1>
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/qF_SwweaAW4" title="Change Healthcare: Nine Days From Password to Ransomware" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+<p class="watch"><a href="https://www.youtube.com/watch?v=qF_SwweaAW4">Watch on YouTube</a></p>
+<h2>The nine days</h2>
+<p>February 12th, 2024: someone logs into Change Healthcare with stolen credentials. February 21st: ransomware. Nine days in between. Here&#39;s what happened in them. This was not a clever hack. One login page had a password and no second check. It stalled pharmacy claims across the US, and an estimated 192.7 million people were affected. Possibly you.</p>
+<p>Here&#39;s the catch I&#39;ll come back to: the company already had a policy requiring multi-factor login, a second check beyond the password, on its internet-facing systems. So why didn&#39;t it work? Three acts: the way in, nine quiet days, the fallout.</p>
+<h2>The setting</h2>
+<p>Most people have never heard of Change Healthcare. It does payment processing and billing for US healthcare providers and insurers: the plumbing between your doctor and your insurance. In 2011, under its old name Emdeon, it was described as the leading clearinghouse for claims. That means the middleman passing bills between doctors, hospitals and insurers.</p>
+<p>In October 2022, UnitedHealth Group&#39;s Optum bought it in a 13 billion dollar deal, including debt. Researchers have since warned that this much concentration is a security risk. One door, a lot behind it.</p>
+<h2>The way in</h2>
+<p>February 12th, 2024. Attackers sign in to a Citrix remote-access portal. That&#39;s the web page staff use to reach internal systems from outside. They have a valid username and password, stolen. The portal had no multi-factor authentication. That&#39;s the second check after the password, like a code sent to your phone. So the stolen password alone opened the door.</p>
+<p>Early coverage called this a Citrix vulnerability. So, was a Citrix software flaw used? ... No. Later reporting says no Citrix flaw was exploited. No exploit. Just a login. That correction matters. A software flaw means waiting on the vendor for a patch. A missing second check is a setting the company itself controls.</p>
+<h2>Nine quiet days</h2>
+<p>So what do you do with nine days inside? Per UnitedHealth CEO Andrew Witty&#39;s testimony to Congress, they moved laterally, hopping from system to system, and took about six terabytes of data. Then, on February 21st, they deployed ransomware: software that locks up systems so the owner can&#39;t use them. Nothing in our sources says anyone spotted them during those nine days.</p>
+<p>February 21st: claims and payments stop. February 22nd: UnitedHealth tells the SEC, the US markets regulator, it suspects a nation-state hacker. February 29th: it says the group presented itself as ALPHV, also called BlackCat.</p>
+<h2>Response and fallout</h2>
+<p>Witty&#39;s written testimony says Change disconnected its network from its data centers and contacted the FBI within hours. UnitedHealth also named Mandiant and Palo Alto Networks as outside consultants. Then it spread outward. CVS Health, Walgreens, Publix, GoodRx and BlueCross BlueShield of Montana reported disrupted insurance claims. Naval Hospital Camp Pendleton and Athenahealth were hit too.</p>
+<p>At the pharmacy counter, coupons and co-pays couldn&#39;t be processed. So patients paid for many of their medications out of pocket. Providers said they were losing up to 100 million dollars a day, and some were at risk of insolvency. Those are their own figures, not independently verified. On March 13th, the HHS Office for Civil Rights, which enforces health privacy rules, opened an investigation. It said the attack posed a direct threat to critically needed patient care. Then came a decision the CEO later explained to Congress.</p>
+<p>Next, the money. On March 4th, Reuters reported a bitcoin payment worth nearly 22 million dollars to a wallet associated with ALPHV. Witty&#39;s testimony later described his decision to pay a ransom. It didn&#39;t buy silence. In April, a second group, RansomHub, posted some of the stolen files on its leak site and threatened to sell the data.</p>
+<p>Paid. Leaked anyway. Why did RansomHub have it? Not confirmed. Nebraska&#39;s attorney general alleges in a lawsuit that a BlackCat affiliate, a partner hacker, said it was cut out of the payment. That&#39;s a claim, not a finding.</p>
+<h2>The aftermath</h2>
+<p>Some services came back within weeks. Secondary timelines put pharmacy systems restoring around March 7th. By March 18th, the payment platform and pharmacy network were restored, and UnitedHealth had advanced over 2 billion dollars to providers. Those advances passed 6 billion by mid-April, and 9 billion over 2024. They were advances, not gifts. More than a year after the attack, UnitedHealth began taking them back.</p>
+<p>The American Hospital Association criticized the terms. Optum could recoup funds immediately and without prior notification, and change the agreement simply by providing notice. The scale: UnitedHealth&#39;s 2025 estimate is nearly 192.7 million people. Secondary sources put that near two-thirds of the US population. So if you live in the US, odds are your records are in there. We couldn&#39;t check that figure against federal breach records.</p>
+<p>In court, dozens of federal class actions were combined in December 2024 into one case in Minnesota. One track for patients, one for providers. Trackers report no global settlement yet. Nebraska&#39;s attorney general sued separately, citing over 575,000 affected residents. In November 2025, a court refused to dismiss it. Secondary sources say HHS had announced no penalty as of 2026.</p>
+<h2>The lesson</h2>
+<p>Remember the catch? Here it is. Company policy required multi-factor login on systems facing the internet. This portal didn&#39;t have it. The rule existed. The setting didn&#39;t. Why did the gap exist? The sources don&#39;t say. Nor have we confirmed who the attackers really were, or any new federal law that came out of this. The bigger point: when one company sits in the middle of an industry&#39;s payments, one weak login becomes everyone&#39;s outage. That&#39;s the concentration risk researchers have flagged.</p>
+<p>For IT teams: list every login page you expose to the internet, remote-access portals included. Test that each one really asks for a second check. And assume passwords will get stolen. Running a practice or pharmacy? Know which company processes your claims, and plan for weeks without it. If you took Optum&#39;s advances, read the repayment terms.</p>
+<p>If you believe your health privacy was violated, HHS names one route: a complaint to its Office for Civil Rights, at hhs.gov slash ocr slash complaints. One portal skipped one rule, and pharmacy counters across the country felt it. Check that your settings match your policy. Config it. Allow it. Subscribe for the next deep dive.</p>
+<section class="sources"><h2>Sources</h2><ol><li><a href="https://en.wikipedia.org/wiki/Change_Healthcare" rel="nofollow noopener">Change Healthcare</a> <span class="pub">(Wikipedia)</span></li><li><a href="https://web.archive.org/web/20150924173507/http://www.bloomberg.com/apps/news?pid=newsarchive&amp;sid=agO.Bu7qGAPo" rel="nofollow noopener">Emdeon Acquires EquiClaim to Expand Its Suite of Payment Integrity Solutions</a> <span class="pub">(web.archive.org)</span></li><li><a href="https://web.archive.org/web/20150111154101/http://www.bloomberg.com/news/2011-08-04/blackstone-to-buy-health-care-biller-emdeon-in-deal-valued-at-3-billion.html" rel="nofollow noopener">Blackstone Group Agrees to Acquire Medical-Biller Emdeon for $3 Billion</a> <span class="pub">(Bloomberg)</span></li><li><a href="https://web.archive.org/web/20180420010716/https://dealbook.nytimes.com/2011/08/04/blackstone-to-buy-emdeon-for-3-billion/" rel="nofollow noopener">Blackstone to Buy Emdeon for $3 Billion</a> <span class="pub">(DealBook)</span></li><li><a href="https://web.archive.org/web/20240313181029/https://www.hhs.gov/about/news/2024/03/13/hhs-office-civil-rights-issues-letter-opens-investigation-change-healthcare-cyberattack.html" rel="nofollow noopener">HHS Office for Civil Rights Issues Letter and Opens Investigation of Change Healthcare Cyberattack</a> <span class="pub">(HHS.gov)</span></li><li><a href="https://www.bloomberg.com/apps/news?pid=newsarchive&amp;sid=agO.Bu7qGAPo" rel="nofollow noopener">Politics - Bloomberg</a> <span class="pub">(Bloomberg.com)</span></li><li><a href="https://www.bloomberg.com/news/2011-08-04/blackstone-to-buy-health-care-biller-emdeon-in-deal-valued-at-3-billion.html" rel="nofollow noopener">Blackstone Will Buy Medical-Biller Emdeon for $3 Billion</a> <span class="pub">(Bloomberg)</span></li></ol></section>
+<p class="note">This article is the script of the video. It was narrated with AI and every claim was checked against the sources above before publishing.</p>
+</main>
+</body>
+</html>
