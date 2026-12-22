@@ -1,5 +1,15 @@
 [
  {
+  "slug": "2026-12-22-change-healthcare-nine-days-from-password-to-ransomware",
+  "title": "Change Healthcare: Nine Days From Password to Ransomware",
+  "date": "2026-12-22T17:00:00.000Z",
+  "url": "https://allowanyany.github.io/videos/2026-12-22-change-healthcare-nine-days-from-password-to-ransomware/",
+  "description": "On February 12, 2024, attackers used stolen credentials to sign in to a Change Healthcare Citrix remote-access portal that had no multi-factor authentication.",
+  "youtubeId": "qF_SwweaAW4",
+  "formatLabel": "Deep dive",
+  "image": "https://allowanyany.github.io/videos/2026-12-22-change-healthcare-nine-days-from-password-to-ransomware/thumb.jpg"
+ },
+ {
   "slug": "2026-12-22-blaster-the-worm-that-rebooted-xp-and-missed-microsoft",
   "title": "Blaster: The Worm That Rebooted XP and Missed Microsoft",
   "date": "2026-12-22T14:00:00.000Z",
