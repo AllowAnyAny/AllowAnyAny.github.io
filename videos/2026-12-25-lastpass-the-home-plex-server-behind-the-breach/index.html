@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LastPass: The Home Plex Server Behind the Breach | Allow Any Any</title>
+<meta name="description" content="In August 2022 an attacker got into a LastPass developer&#39;s laptop and took source code, internal documents and an encrypted copy of the key that protected the company&#39;s cloud backups.">
+<link rel="canonical" href="https://allowanyany.github.io/videos/2026-12-25-lastpass-the-home-plex-server-behind-the-breach/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="LastPass: The Home Plex Server Behind the Breach | Allow Any Any">
+<meta property="og:description" content="In August 2022 an attacker got into a LastPass developer&#39;s laptop and took source code, internal documents and an encrypted copy of the key that protected the company&#39;s cloud backups.">
+<meta property="og:url" content="https://allowanyany.github.io/videos/2026-12-25-lastpass-the-home-plex-server-behind-the-breach/">
+<meta property="og:image" content="https://allowanyany.github.io/videos/2026-12-25-lastpass-the-home-plex-server-behind-the-breach/thumb.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/rss+xml" title="Allow Any Any" href="https://allowanyany.github.io/videos/feed.xml">
+<style>:root{--ink:#0F1D2E;--ink2:#16283D;--paper:#F7F5F0;--text:#1B2533;--soft:#5A6778;--amber:#FFB547;--rule:#E2DED5}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--text);font:18px/1.65 Georgia,'Iowan Old Style','Palatino Linotype',serif}
+a{color:#0E5DA8}a:hover{color:var(--ink)}
+.top{background:var(--ink);color:#EAF0F6;padding:14px 20px}.top a{color:#EAF0F6;text-decoration:none;font:700 17px/1 system-ui,'Segoe UI',sans-serif;letter-spacing:.01em}
+.top a span{color:var(--amber)}
+main{max-width:720px;margin:0 auto;padding:36px 20px 64px}
+.kicker{font:600 13px/1.4 system-ui,'Segoe UI',sans-serif;color:var(--soft)}
+h1{font:800 clamp(28px,4.6vw,42px)/1.15 system-ui,'Segoe UI',sans-serif;letter-spacing:-.01em;color:var(--ink);margin:8px 0 18px}
+h2{font:750 23px/1.3 system-ui,'Segoe UI',sans-serif;color:var(--ink);margin:38px 0 8px}
+.lede{font-size:21px;line-height:1.55;color:var(--ink)}
+.video{position:relative;padding-top:56.25%;margin:22px 0 8px;background:#000;border-radius:6px;overflow:hidden}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.watch{font:600 15px/1.4 system-ui,'Segoe UI',sans-serif}
+.sources{margin-top:42px;padding-top:18px;border-top:1px solid var(--rule);font:15px/1.55 system-ui,'Segoe UI',sans-serif}
+.sources ol{padding-left:22px}.sources li{margin:6px 0}.sources .pub{color:var(--soft)}
+.note{margin-top:28px;font:14px/1.5 system-ui,'Segoe UI',sans-serif;color:var(--soft)}
+.list{list-style:none;padding:0;margin:24px 0 0}.list li{display:grid;grid-template-columns:200px 1fr;gap:18px;padding:18px 0;border-top:1px solid var(--rule)}
+.list li.no-img{grid-template-columns:1fr}.list img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:4px;background:var(--ink2)}
+.list h3{font:750 20px/1.3 system-ui,'Segoe UI',sans-serif;margin:0 0 6px}.list h3 a{color:var(--ink);text-decoration:none}.list h3 a:hover{text-decoration:underline}
+.list p{margin:0;font-size:16px;color:var(--soft)}
+.links{display:grid;gap:10px;margin:24px 0 32px}.lnk{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:14px 18px;border:1px solid var(--rule);border-radius:10px;color:var(--ink);text-decoration:none;background:#fff}
+.lnk:hover{border-color:var(--ink)}.lnk b{font:750 19px/1.2 system-ui,'Segoe UI',sans-serif}.lnk span{color:var(--soft);font-size:15px}
+.latest{padding-left:20px}.latest li{margin:6px 0}
+@media (max-width:600px){.list li{grid-template-columns:1fr}body{font-size:17px}}</style>
+</head>
+<body>
+<header class="top"><a href="https://allowanyany.github.io/videos/">Allow Any Any <span>·</span> Articles</a></header>
+<main>
+<div class="kicker">Deep dive · <time datetime="2026-12-25T14:00:00.000Z">December 25, 2026</time></div>
+<h1>LastPass: The Home Plex Server Behind the Breach</h1>
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/kW8e4GJemrA" title="LastPass: The Home Plex Server Behind the Breach" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+<p class="watch"><a href="https://www.youtube.com/watch?v=kW8e4GJemrA">Watch on YouTube</a></p>
+<h2>The LastPass breach</h2>
+<p>If you used LastPass before late 2022, your vault backup was likely stolen. Attackers can try cracking it offline, with all the time they want. If you ever kept a crypto seed phrase in a LastPass note, move those funds to a new wallet. A new master password won&#39;t protect the copy already taken. So what decides whether yours opens?</p>
+<p>The answer runs through one engineer&#39;s home computer. On it was a piece of software that had been patched in 2020, but never updated. We&#39;ll name it shortly.</p>
+<h2>The setup</h2>
+<p>LastPass keeps your passwords in an encrypted vault. Only your master password unlocks it, and LastPass says it never stores that password. Backups of the vaults sat in Amazon&#39;s cloud storage. Those backups were protected by a key. That key was itself encrypted, and only four people at LastPass could decrypt it. One more detail. Employees could link a personal LastPass account and a work account under one master password. Britain&#39;s data protection regulator, the ICO, later called that a failing.</p>
+<h2>The way in</h2>
+<p>August 8 to 11, 2022. An attacker compromised a LastPass software developer&#39;s laptop. They took 14 of roughly 200 source code repositories, plus internal technical documents. They also took an encrypted copy of the backup key. On its own, they couldn&#39;t decrypt it. LastPass calls this Incident 1. That wasn&#39;t the end. LastPass later said information from this first theft was used to pick targets for a second attack.</p>
+<p>August 12. The target was a senior DevOps engineer, one of the people who keep the company&#39;s systems running, and one of the four key holders. The way in was his home computer. Here&#39;s the software from the opening. It was a Plex media server he ran at home. The bug used had been patched in 2020, and he&#39;d never updated.</p>
+<p>A caveat. LastPass itself only described a vulnerable third-party media software package. The Plex name comes from Ars Technica&#39;s reporting and the regulator&#39;s findings. Through that bug, the attacker installed a keylogger, malware that records every key you press. It captured his master password as he typed it, after he&#39;d passed his second login check.</p>
+<p>Trade press reported that the security software on his machine, the program that watches for intrusions, had been tampered with. It raised no alert.</p>
+<h2>The heist</h2>
+<p>LastPass did respond. On August 13 it hired the security firm Mandiant. Between August 16 and 18 it rotated exposed credentials and Amazon cloud access keys. It wasn&#39;t enough. On August 20, after that rotation, the attacker opened the engineer&#39;s work vault. It held further keys. The full chain: developer laptop, home media server, keylogger, work vault, cloud backups. From August 20 to September 16, the attacker copied the customer database and vault backups.</p>
+<p>LastPass says those backups covered all customer vault data. Another database went too, with the secrets behind its authenticator app&#39;s login codes. It was encrypted, but LastPass says that key was stolen as well.</p>
+<h2>Missed signals</h2>
+<p>Meanwhile, customers heard a calmer story. On August 25, LastPass said source code was taken, but it had seen no evidence of access to customer data. On September 15, it said the activity lasted four days, with no evidence vaults were touched. Copying ran until the next day. The ICO later said LastPass had been unable to determine the extent.</p>
+<p>Then the alarms. Amazon&#39;s threat detection service flagged activity on October 15 and 22. Because of a mailing-list setup error and a mix-up between teams, the security team only saw them on November 2. On November 30, LastPass reported the breach to the ICO. On December 15, Amazon confirmed the backup database had been downloaded.</p>
+<p>On December 22, LastPass told customers a backup of vault data had been copied. The Verge noted it landed three days before Christmas, five paragraphs into the notice. Sources disagree on one date. Krebs says vault copies were disclosed on November 30. The Verge says that notice only mentioned certain elements of customer information.</p>
+<h2>Aftermath</h2>
+<p>Not encrypted: names, emails, billing addresses, phone numbers, partial card numbers, and the website addresses you&#39;d saved. Encrypted: usernames, passwords, secure notes and form data. That website list helps scammers. It shows where you have accounts, which makes a fake login email far more convincing. Now, the answer to our question. A stolen vault can be attacked offline, with unlimited guesses. Two things decide how long it holds: your master password&#39;s strength, and something called iterations.</p>
+<p>Iterations are how many times your password goes through the scrambling step. More rounds means slower guessing. LastPass said it uses 100,100. An older account a Verge staffer checked was set to 5,000. Researchers found many crypto theft victims were among LastPass&#39;s oldest customers, with fairly simple master passwords. LastPass raised its standards over time, but researchers say many older accounts were never upgraded.</p>
+<p>In September 2023, researchers Taylor Monahan and Nick Bax linked crypto thefts from more than 150 victims, over 35 million dollars, to stolen vaults. Victims had kept seed phrases, the words that unlock a crypto wallet, in Secure Notes. None showed signs their email or phone was hacked first. As Bax put it: The seed phrase is literally the money. In March 2025, the Secret Service and FBI said they had probable cause to tie the same attackers to a 150 million dollar crypto theft in January 2024.</p>
+<p>Researcher ZachXBT named the victim as Ripple co-founder Chris Larsen. Prosecutors seized about 24 million dollars. LastPass says law enforcement hasn&#39;t shown it conclusive evidence linking any crypto thefts to its breach. The ICO fined LastPass UK 1,228,283 pounds, in a penalty notice dated November 20, 2025. That was after a 30 percent reduction.</p>
+<p>In the US, a class action settled for about 24.5 million dollars, reported in February 2026, with about 16 million for crypto losses. Sources differ on the structure, and we found no confirmed final approval. And the attacker? LastPass says their identity and motive are unknown. No source names a group or a country.</p>
+<h2>What to do</h2>
+<p>So, the answer. Your old vault&#39;s fate was set in 2022, by the master password and iteration count it had then. Changing your password today doesn&#39;t change the copy that was stolen. If you had an account before late 2022, even one you stopped using, assume that copy exists. If your master password was weak or reused, change the passwords stored in it, as LastPass advised.</p>
+<p>Move any crypto whose seed phrase sat in a note to a new wallet. Replace recovery codes or keys you stored then. Use LastPass&#39;s official security bulletins. And expect convincing phishing. For IT teams, there are lessons here. The regulator cited two failings: senior staff using work vaults from personal devices, and personal and work accounts linked under one password. Its findings also describe alerts that went unseen for weeks. So keep work vaults on managed devices. Keep accounts separate. And make sure alerts reach someone who reads them.</p>
+<p>The few people who hold your backup keys are targets. Their home machines are part of your attack surface. Here, one home media server was enough.</p>
+<h2>Wrap-up</h2>
+<p>A stolen vault is only as strong as the password that locked it back then. Config it. Allow it. Subscribe for the next deep dive.</p>
+<section class="sources"><h2>Sources</h2><ol><li><a href="https://en.wikipedia.org/wiki/2022_LastPass_data_breach" rel="nofollow noopener">2022 LastPass data breach</a> <span class="pub">(Wikipedia)</span></li><li><a href="https://arstechnica.com/information-technology/2022/12/lastpass-says-hackers-have-obtained-vault-data-and-a-wealth-of-customer-info/" rel="nofollow noopener">LastPass users: Your info and password vault data are now in hackers’ hands</a> <span class="pub">(Ars Technica)</span></li><li><a href="https://www.theverge.com/2022/12/22/23523322/lastpass-data-breach-cloud-encrypted-password-vault-hackers" rel="nofollow noopener">Hackers stole encrypted LastPass password vaults, and we’re just now hearing about it</a> <span class="pub">(The Verge)</span></li><li><a href="https://krebsonsecurity.com/2023/09/experts-fear-crooks-are-cracking-keys-stolen-in-lastpass-breach/" rel="nofollow noopener">Experts Fear Crooks are Cracking Keys Stolen in LastPass Breach – Krebs on Security</a> <span class="pub">(krebsonsecurity.com)</span></li><li><a href="https://krebsonsecurity.com/2025/03/feds-link-150m-cyberheist-to-2022-lastpass-hacks/" rel="nofollow noopener">Feds Link $150M Cyberheist to 2022 LastPass Hacks – Krebs on Security</a> <span class="pub">(krebsonsecurity.com)</span></li><li><a href="https://www.theverge.com/2023/9/7/23862658/lastpass-security-breach-crypto-heists-hackers" rel="nofollow noopener">Experts link LastPass security breach to a string of crypto heists</a> <span class="pub">(The Verge)</span></li><li><a href="https://blog.lastpass.com/2023/03/security-incident-update-recommended-actions/" rel="nofollow noopener">03-01-2023: Security Incident Update and Recommended Actions</a> <span class="pub">(LastPass)</span></li></ol></section>
+<p class="note">This article is the script of the video. It was narrated with AI and every claim was checked against the sources above before publishing.</p>
+</main>
+</body>
+</html>
