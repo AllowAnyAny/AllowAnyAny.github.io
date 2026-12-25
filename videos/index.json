@@ -1,5 +1,15 @@
 [
  {
+  "slug": "2026-12-25-lastpass-the-home-plex-server-behind-the-breach",
+  "title": "LastPass: The Home Plex Server Behind the Breach",
+  "date": "2026-12-25T14:00:00.000Z",
+  "url": "https://allowanyany.github.io/videos/2026-12-25-lastpass-the-home-plex-server-behind-the-breach/",
+  "description": "In August 2022 an attacker got into a LastPass developer's laptop and took source code, internal documents and an encrypted copy of the key that protected the company's cloud backups.",
+  "youtubeId": "kW8e4GJemrA",
+  "formatLabel": "Deep dive",
+  "image": "https://allowanyany.github.io/videos/2026-12-25-lastpass-the-home-plex-server-behind-the-breach/thumb.jpg"
+ },
+ {
   "slug": "2026-12-25-isc2-security-getting-started-in-cybersecurity-in-2026",
   "title": "ISC2 & Security+: Getting Started in Cybersecurity in 2026",
   "date": "2026-12-25T05:21:08.444Z",
