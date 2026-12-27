@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meltdown: Six Months Secret, Then One Week Early | Allow Any Any</title>
+<meta name="description" content="In 2017, three research teams working separately found Meltdown.">
+<link rel="canonical" href="https://allowanyany.github.io/videos/2026-12-27-meltdown-six-months-secret-then-one-week-early/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Meltdown: Six Months Secret, Then One Week Early | Allow Any Any">
+<meta property="og:description" content="In 2017, three research teams working separately found Meltdown.">
+<meta property="og:url" content="https://allowanyany.github.io/videos/2026-12-27-meltdown-six-months-secret-then-one-week-early/">
+<meta property="og:image" content="https://allowanyany.github.io/videos/2026-12-27-meltdown-six-months-secret-then-one-week-early/thumb.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/rss+xml" title="Allow Any Any" href="https://allowanyany.github.io/videos/feed.xml">
+<style>:root{--ink:#0F1D2E;--ink2:#16283D;--paper:#F7F5F0;--text:#1B2533;--soft:#5A6778;--amber:#FFB547;--rule:#E2DED5}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--text);font:18px/1.65 Georgia,'Iowan Old Style','Palatino Linotype',serif}
+a{color:#0E5DA8}a:hover{color:var(--ink)}
+.top{background:var(--ink);color:#EAF0F6;padding:14px 20px}.top a{color:#EAF0F6;text-decoration:none;font:700 17px/1 system-ui,'Segoe UI',sans-serif;letter-spacing:.01em}
+.top a span{color:var(--amber)}
+main{max-width:720px;margin:0 auto;padding:36px 20px 64px}
+.kicker{font:600 13px/1.4 system-ui,'Segoe UI',sans-serif;color:var(--soft)}
+h1{font:800 clamp(28px,4.6vw,42px)/1.15 system-ui,'Segoe UI',sans-serif;letter-spacing:-.01em;color:var(--ink);margin:8px 0 18px}
+h2{font:750 23px/1.3 system-ui,'Segoe UI',sans-serif;color:var(--ink);margin:38px 0 8px}
+.lede{font-size:21px;line-height:1.55;color:var(--ink)}
+.video{position:relative;padding-top:56.25%;margin:22px 0 8px;background:#000;border-radius:6px;overflow:hidden}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.watch{font:600 15px/1.4 system-ui,'Segoe UI',sans-serif}
+.sources{margin-top:42px;padding-top:18px;border-top:1px solid var(--rule);font:15px/1.55 system-ui,'Segoe UI',sans-serif}
+.sources ol{padding-left:22px}.sources li{margin:6px 0}.sources .pub{color:var(--soft)}
+.note{margin-top:28px;font:14px/1.5 system-ui,'Segoe UI',sans-serif;color:var(--soft)}
+.list{list-style:none;padding:0;margin:24px 0 0}.list li{display:grid;grid-template-columns:200px 1fr;gap:18px;padding:18px 0;border-top:1px solid var(--rule)}
+.list li.no-img{grid-template-columns:1fr}.list img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:4px;background:var(--ink2)}
+.list h3{font:750 20px/1.3 system-ui,'Segoe UI',sans-serif;margin:0 0 6px}.list h3 a{color:var(--ink);text-decoration:none}.list h3 a:hover{text-decoration:underline}
+.list p{margin:0;font-size:16px;color:var(--soft)}
+.links{display:grid;gap:10px;margin:24px 0 32px}.lnk{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:14px 18px;border:1px solid var(--rule);border-radius:10px;color:var(--ink);text-decoration:none;background:#fff}
+.lnk:hover{border-color:var(--ink)}.lnk b{font:750 19px/1.2 system-ui,'Segoe UI',sans-serif}.lnk span{color:var(--soft);font-size:15px}
+.latest{padding-left:20px}.latest li{margin:6px 0}
+@media (max-width:600px){.list li{grid-template-columns:1fr}body{font-size:17px}}</style>
+</head>
+<body>
+<header class="top"><a href="https://allowanyany.github.io/videos/">Allow Any Any <span>·</span> Articles</a></header>
+<main>
+<div class="kicker">Deep dive · <time datetime="2026-12-27T17:00:00.000Z">December 27, 2026</time></div>
+<h1>Meltdown: Six Months Secret, Then One Week Early</h1>
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/3chhQGLJxW8" title="Meltdown: Six Months Secret, Then One Week Early" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+<p class="watch"><a href="https://www.youtube.com/watch?v=3chhQGLJxW8">Watch on YouTube</a></p>
+<h2>The bug</h2>
+<p>In 2018, researchers showed a CPU itself could leak. A rogue program could read operating system memory. Researchers said nearly every Intel chip since 1995 was affected. Meltdown was fixable. The rollout was chaos, and that&#39;s a lesson for anyone who installs updates. How did months of secrecy collapse about a week early? And why had Black Hat rejected the fix?</p>
+<h2>The speed trick</h2>
+<p>Start with the speed trick. Modern chips work ahead before they know the work is allowed. That&#39;s called speculative execution. If the guess turns out wrong, the chip throws the work away. The operating system leans on two more things. It maps its own memory into every program&#39;s view, for speed. And the chip&#39;s privilege check keeps ordinary apps out of it.</p>
+<p>Warnings came early. In 1995, a paper warned of a timing channel in the CPU cache. In July 2017, researcher Anders Fogh outlined reading kernel data through speculative operations.</p>
+<h2>How it leaks</h2>
+<p>Here&#39;s the flaw. A program asks for kernel memory it isn&#39;t allowed to touch. The chip fetches it anyway while the permission check catches up. The read fails, but a trace stays in the cache, the chip&#39;s fast scratch memory. Then the program times its own memory reads. A fast read means cached, which reveals the secret value. Repeat that millions of times a second, and thousands of bytes leak per second.</p>
+<p>The researchers explained the name: the vulnerability basically melts security boundaries which are normally enforced by the hardware. And it leaves no traces in traditional log files. Affected: Intel x86, IBM Power and some ARM chips. AMD was never vulnerable to the original variant. Apple said every Mac and iOS device was affected, but not Apple Watch.</p>
+<p>The reach was wide. At disclosure, that meant nearly every unpatched Windows, Linux, macOS and iOS device, plus cloud servers and many ARM-based phones, smart TVs, printers and network gear.</p>
+<h2>Three teams, one secret</h2>
+<p>Three teams found it separately in 2017. Jann Horn at Google Project Zero. Werner Haas and Thomas Prescher at Cyberus Technology. And Daniel Gruss, Moritz Lipp, Stefan Mangard and Michael Schwarz at Graz University of Technology. Remember the rejected talk? In June 2017, Graz researchers built a defense called KAISER, which blocks access to memory pages a program isn&#39;t authorized to see. Black Hat, a major security conference, turned their talk down.</p>
+<p>That rejected work became kernel page-table isolation, the main Linux fix for Meltdown. Now the strangest gap. Project Zero reportedly told Intel, AMD and ARM on June 1, 2017. Google&#39;s own incident response team only heard in mid-July, about six weeks later. The reason: the chip makers assumed Google already knew. Google&#39;s Matt Linton later called it an act of extraordinary miscommunication. One caveat: Wikipedia dates vendor notification to July 28, 2017 instead.</p>
+<h2>The leak</h2>
+<p>Meanwhile, the secret was starting to show. Rival vendors met face to face that November. On November 14, 2017, researcher Alex Ionescu flagged Windows 10 changes that would cost some speed, without saying why. Linux kernel changes were public too. On January 2, 2018, The Register reported the story from those changes and tips. The plan was January 9. Vendors went public on January 3.</p>
+<p>Some platforms weren&#39;t ready. Ubuntu, for one, had no patch at disclosure. And CERT/CC published an advisory without having been briefed. Its first advice was to replace vulnerable CPUs. That was wrong: it lacked details of the available patches, and it was corrected later. US-CERT issued its formal alert on January 4.</p>
+<h2>The scramble</h2>
+<p>Then the patches had to land. Apple&#39;s Meltdown fixes came in iOS 11.2, macOS 10.13.2 and tvOS 11.2, plus Security Update 2018-001 for Sierra and El Capitan. Apple measured no slowdown on its benchmarks. Intel&#39;s chip firmware was rougher. It caused extra reboots, first on Broadwell and Haswell, then on newer chips through Kaby Lake. Intel told manufacturers not to pull the updates already released.</p>
+<p>Speed costs varied. On Intel&#39;s Skylake Xeon servers, common workloads lost zero to two percent. One storage test at full CPU load lost 18 percent of its throughput. Criminals used the confusion. They spread fake Meltdown and Spectre patches carrying malware, with pitches like this one. Real fixes came through normal system updates.</p>
+<h2>Aftermath</h2>
+<p>Quick question. Was Meltdown ever used in a real attack? As of late January 2018, none had been reported, only proof-of-concept demos. But it leaves no log traces, so nobody can say for certain. The disclosure drew scrutiny too. Reports said Intel told Chinese tech companies, including Lenovo, before the US government. A Lenovo staffer denied the Chinese government was told, saying only a couple dozen Lenovo people knew.</p>
+<p>Then the lawsuits. In January 2022, a federal judge in Oregon let claims for purchases from September 1, 2017 go ahead. The theory: Intel delayed disclosure to protect holiday sales. The final outcome isn&#39;t confirmed.</p>
+<h2>The lesson</h2>
+<p>So what changed? In March 2018, Intel said it would redesign its CPUs. By October, it was reported to have added hardware and firmware mitigations to its latest chips. A 2023 Cambridge paper says Meltdown-type flaws can now be designed out of chips with reasonable effort. Spectre-type flaws have been harder. Retbleed, Inception, Downfall and Zenbleed followed.</p>
+<p>The people inside the disclosure drew lessons too. Face-to-face meetings between rivals built trust. Microsoft&#39;s Eric Doerr called the sharing a leap of faith. Linton warned that press releases claiming superiority over partners can undermine cooperation. So how did months of secrecy collapse about a week early? Kernel changes were visible, and a reporter connected the dots. Separately, some key responders heard late. Google&#39;s own incident team learned weeks after the chip makers. CERT/CC hadn&#39;t been briefed when it published its advisory. Linton&#39;s summary: It really is all about communications.</p>
+<p>For you: keep system and browser updates on. Install apps only from trusted sources. Ignore patch downloads from emails or ads. If you run servers, test chip firmware updates and measure your own workloads.</p>
+<h2>Outro</h2>
+<p>Meltdown was fixable; the hard part was who knew what, and when. Config it. Allow it. And subscribe for the next deep dive.</p>
+<section class="sources"><h2>Sources</h2><ol><li><a href="https://en.wikipedia.org/wiki/Meltdown_(security_vulnerability)" rel="nofollow noopener">Meltdown (security vulnerability)</a> <span class="pub">(Wikipedia)</span></li><li><a href="https://web.archive.org/web/20210327083711/https://support.apple.com/en-us/HT208394" rel="nofollow noopener">About speculative execution vulnerabilities in ARM-based and Intel CPUs</a> <span class="pub">(Apple Support)</span></li><li><a href="https://web.archive.org/web/20180120213941/https://www.zdnet.com/article/meltdown-spectre-intel-says-newer-chips-also-hit-by-unwanted-reboots-after-patch/" rel="nofollow noopener">Meltdown-Spectre: Intel says newer chips also hit by unwanted reboots after patch | ZDNet</a> <span class="pub">(ZDNet)</span></li></ol></section>
+<p class="note">This article is the script of the video. It was narrated with AI and every claim was checked against the sources above before publishing.</p>
+</main>
+</body>
+</html>
