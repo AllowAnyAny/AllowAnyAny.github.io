@@ -1,5 +1,15 @@
 [
  {
+  "slug": "2026-12-27-meltdown-six-months-secret-then-one-week-early",
+  "title": "Meltdown: Six Months Secret, Then One Week Early",
+  "date": "2026-12-27T17:00:00.000Z",
+  "url": "https://allowanyany.github.io/videos/2026-12-27-meltdown-six-months-secret-then-one-week-early/",
+  "description": "In 2017, three research teams working separately found Meltdown.",
+  "youtubeId": "3chhQGLJxW8",
+  "formatLabel": "Deep dive",
+  "image": "https://allowanyany.github.io/videos/2026-12-27-meltdown-six-months-secret-then-one-week-early/thumb.jpg"
+ },
+ {
   "slug": "2026-12-27-melissa-the-word-file-that-jammed-email-and-caught-its-author",
   "title": "Melissa: The Word File That Jammed Email and Caught Its Author",
   "date": "2026-12-27T14:00:00.000Z",
