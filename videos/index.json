@@ -1,5 +1,15 @@
 [
  {
+  "slug": "2026-12-29-sharepoint-toolshell-still-sent-and-patching-isnt-the-last-step",
+  "title": "SharePoint ToolShell: still sent, and patching isn't the last step",
+  "date": "2026-12-29T12:22:17.716Z",
+  "url": "https://allowanyany.github.io/videos/2026-12-29-sharepoint-toolshell-still-sent-and-patching-isnt-the-last-step/",
+  "description": "ToolShell, the exploit chain against on-premises Microsoft SharePoint Server, is still showing up.",
+  "youtubeId": "Z5V4aQZj1jA",
+  "formatLabel": "Exploited now",
+  "image": "https://allowanyany.github.io/videos/2026-12-29-sharepoint-toolshell-still-sent-and-patching-isnt-the-last-step/thumb.jpg"
+ },
+ {
   "slug": "2026-12-28-ai-prompt-generator-skip-the-add-ons-openais-is-gone",
   "title": "AI prompt generator: skip the add-ons, OpenAI's is gone",
   "date": "2026-12-28T17:00:00.000Z",
