@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SharePoint ToolShell: still sent, and patching isn&#39;t the last step | Allow Any Any</title>
+<meta name="description" content="ToolShell, the exploit chain against on-premises Microsoft SharePoint Server, is still showing up.">
+<link rel="canonical" href="https://allowanyany.github.io/videos/2026-12-29-sharepoint-toolshell-still-sent-and-patching-isnt-the-last-step/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="SharePoint ToolShell: still sent, and patching isn&#39;t the last step | Allow Any Any">
+<meta property="og:description" content="ToolShell, the exploit chain against on-premises Microsoft SharePoint Server, is still showing up.">
+<meta property="og:url" content="https://allowanyany.github.io/videos/2026-12-29-sharepoint-toolshell-still-sent-and-patching-isnt-the-last-step/">
+<meta property="og:image" content="https://allowanyany.github.io/videos/2026-12-29-sharepoint-toolshell-still-sent-and-patching-isnt-the-last-step/thumb.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/rss+xml" title="Allow Any Any" href="https://allowanyany.github.io/videos/feed.xml">
+<style>:root{--ink:#0F1D2E;--ink2:#16283D;--paper:#F7F5F0;--text:#1B2533;--soft:#5A6778;--amber:#FFB547;--rule:#E2DED5}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--text);font:18px/1.65 Georgia,'Iowan Old Style','Palatino Linotype',serif}
+a{color:#0E5DA8}a:hover{color:var(--ink)}
+.top{background:var(--ink);color:#EAF0F6;padding:14px 20px}.top a{color:#EAF0F6;text-decoration:none;font:700 17px/1 system-ui,'Segoe UI',sans-serif;letter-spacing:.01em}
+.top a span{color:var(--amber)}
+main{max-width:720px;margin:0 auto;padding:36px 20px 64px}
+.kicker{font:600 13px/1.4 system-ui,'Segoe UI',sans-serif;color:var(--soft)}
+h1{font:800 clamp(28px,4.6vw,42px)/1.15 system-ui,'Segoe UI',sans-serif;letter-spacing:-.01em;color:var(--ink);margin:8px 0 18px}
+h2{font:750 23px/1.3 system-ui,'Segoe UI',sans-serif;color:var(--ink);margin:38px 0 8px}
+.lede{font-size:21px;line-height:1.55;color:var(--ink)}
+.video{position:relative;padding-top:56.25%;margin:22px 0 8px;background:#000;border-radius:6px;overflow:hidden}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.watch{font:600 15px/1.4 system-ui,'Segoe UI',sans-serif}
+.sources{margin-top:42px;padding-top:18px;border-top:1px solid var(--rule);font:15px/1.55 system-ui,'Segoe UI',sans-serif}
+.sources ol{padding-left:22px}.sources li{margin:6px 0}.sources .pub{color:var(--soft)}
+.note{margin-top:28px;font:14px/1.5 system-ui,'Segoe UI',sans-serif;color:var(--soft)}
+.list{list-style:none;padding:0;margin:24px 0 0}.list li{display:grid;grid-template-columns:200px 1fr;gap:18px;padding:18px 0;border-top:1px solid var(--rule)}
+.list li.no-img{grid-template-columns:1fr}.list img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:4px;background:var(--ink2)}
+.list h3{font:750 20px/1.3 system-ui,'Segoe UI',sans-serif;margin:0 0 6px}.list h3 a{color:var(--ink);text-decoration:none}.list h3 a:hover{text-decoration:underline}
+.list p{margin:0;font-size:16px;color:var(--soft)}
+.links{display:grid;gap:10px;margin:24px 0 32px}.lnk{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:14px 18px;border:1px solid var(--rule);border-radius:10px;color:var(--ink);text-decoration:none;background:#fff}
+.lnk:hover{border-color:var(--ink)}.lnk b{font:750 19px/1.2 system-ui,'Segoe UI',sans-serif}.lnk span{color:var(--soft);font-size:15px}
+.latest{padding-left:20px}.latest li{margin:6px 0}
+@media (max-width:600px){.list li{grid-template-columns:1fr}body{font-size:17px}}</style>
+</head>
+<body>
+<header class="top"><a href="https://allowanyany.github.io/videos/">Allow Any Any <span>·</span> Articles</a></header>
+<main>
+<div class="kicker">Exploited now · <time datetime="2026-12-29T12:22:17.716Z">December 29, 2026</time></div>
+<h1>SharePoint ToolShell: still sent, and patching isn&#39;t the last step</h1>
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/Z5V4aQZj1jA" title="SharePoint ToolShell: still sent, and patching isn&#39;t the last step" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+<p class="watch"><a href="https://www.youtube.com/watch?v=Z5V4aQZj1jA">Watch on YouTube</a></p>
+<h2>ToolShell, still sent</h2>
+<p>Running internet-facing on-prem SharePoint? ToolShell exploit requests are still hitting a honeypot, and the US government lists the bug as used in ransomware. Check that your ToolShell fix is finished, not just installed. It hits SharePoint Server 2016, 2019 and Subscription Edition on your own hardware. Microsoft&#39;s fix includes a step beyond installing the update: rotating the machine keys. One attacker group, Storm-2603, is reported to steal those keys.</p>
+<p>Microsoft says exploitation attempts began as early as July 7, 2025. Its guidance came on the 19th. CISA, the US cyber defense agency, added the bug to its list of actively exploited flaws on July 20. The headline bug is CVE-2025-53770. It&#39;s rated 9.8 out of 10 for severity, and needs no login and no user interaction. It&#39;s one of four IDs in the chain, two of them bypasses of Microsoft&#39;s first patches.</p>
+<h2>How it works</h2>
+<p>Here&#39;s the mechanism. The exploit is a single POST to ToolPane.aspx, under _layouts/15. Set the Referer header to the SignOut page, and SharePoint skips authentication. The body field MSOTlPn_DWP carries a PerformancePoint ExcelDataSet control. Its CompressedDataTable attribute holds a serialized object, base64 encoded and gzip compressed. SharePoint unpacks it, and that&#39;s where the attacker&#39;s code runs.</p>
+<p>Only on-premises SharePoint Server is affected; SharePoint Online isn&#39;t. Fixes: KB5002768 for Subscription Edition. KB5002754 plus language pack KB5002753 for 2019. KB5002760 plus KB5002759 for 2016, which shipped later. 2013 and earlier are end of life. CISA says to disconnect public-facing ones.</p>
+<h2>Who used it</h2>
+<p>Microsoft names two Chinese nation-state groups, Linen Typhoon and Violet Typhoon. A third, Storm-2603, is China-based, by Microsoft&#39;s moderate-confidence assessment. It steals machine keys, and began deploying Warlock ransomware on July 18. Hold that thought about keys. Scale in 2025: Censys counted 9,665 exposed on-premises SharePoint devices on August 3, but couldn&#39;t confirm which were vulnerable. Secondary coverage cites Shadowserver at 424 vulnerable servers on July 23. Our research found no newer counts than these 2025 figures.</p>
+<h2>Still sent in 2026</h2>
+<p>So is anyone still sending it? A SANS honeypot logged SharePoint requests on all 32 days from November 4 to December 5, 2026. 519 requests. 51 were the exploit itself. SharePoint requests, every single day. Quick check: were those 51 requests real takeover attempts? The author decoded one payload of every size. None was trying to take over a server. Next: the step that finishes the fix.</p>
+<h2>Finish the fix</h2>
+<p>Remember the step teams skip? After patching, rotate the ASP.NET machine keys with Set-SPMachineKey, then restart IIS with iisreset. Storm-2603 steals those keys, so a July patch without rotation isn&#39;t finished. The full order: list every on-prem SharePoint server and its version. Install the matching update. Confirm AMSI, Windows&#39; built-in malware scanning hook, runs in Full Mode alongside Defender or equivalent. Then rotate keys and restart IIS.</p>
+<p>If AMSI can&#39;t be enabled, take the server off the internet or put it behind an authenticated gateway or VPN. For public-facing SharePoint 2013 or older, CISA&#39;s instruction is simple: disconnect it. Then check your web logs. Look for POST requests to ToolPane.aspx with a Referer of the SignOut page. That&#39;s the exact pattern the diary describes.</p>
+<h2>Bigger picture</h2>
+<p>FIRST&#39;s exploit prediction score rates the odds of exploitation attempts in the next 30 days at 100 percent. Public proof-of-concept code is reported on GitHub; nobody has verified what&#39;s in it. The chain traces to Viettel Cyber Security&#39;s research at Pwn2Own Berlin, a hacking contest, in May 2025, per Trellix. Who sends today&#39;s traffic is unknown. Scanning may mean someone is checking who remains exposed.</p>
+<p>Patching in July was the start; rotating the keys finishes it. Config it. Allow it. Subscribe for the next one.</p>
+<section class="sources"><h2>Sources</h2><ol><li><a href="https://nvd.nist.gov/vuln/detail/CVE-2017-9791" rel="nofollow noopener">Structured vulnerability data</a> <span class="pub">(NVD / CISA KEV / FIRST EPSS)</span></li><li><a href="http://struts.apache.org/docs/s2-048.html" rel="nofollow noopener">S2-048 - Apache Struts 2 Wiki</a> <span class="pub">(struts.apache.org)</span></li><li><a href="http://www.oracle.com/technetwork/security-advisory/alert-cve-2017-9805-3889403.html" rel="nofollow noopener">Oracle Security Alert CVE-2017-9805</a> <span class="pub">(oracle.com)</span></li><li><a href="https://isc.sans.edu/diary/rss/33658" rel="nofollow noopener">Scan or Attack? 51 ToolShell Requests Hit My Honeypot [Guest Diary], (Tue, Dec 29th)</a> <span class="pub">(SANS ISC)</span></li></ol></section>
+<p class="note">This article is the script of the video. It was narrated with AI and every claim was checked against the sources above before publishing.</p>
+</main>
+</body>
+</html>
