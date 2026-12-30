@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Citrix NetScaler: 94 sessions, zero logins, and a leaked target list | Allow Any Any</title>
+<meta name="description" content="Citrix fixed an authentication bypass in NetScaler ADC and NetScaler Gateway on August 19, 2026.">
+<link rel="canonical" href="https://allowanyany.github.io/videos/2026-12-30-citrix-netscaler-94-sessions-zero-logins-and-a-leaked-target-list/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Citrix NetScaler: 94 sessions, zero logins, and a leaked target list | Allow Any Any">
+<meta property="og:description" content="Citrix fixed an authentication bypass in NetScaler ADC and NetScaler Gateway on August 19, 2026.">
+<meta property="og:url" content="https://allowanyany.github.io/videos/2026-12-30-citrix-netscaler-94-sessions-zero-logins-and-a-leaked-target-list/">
+<meta property="og:image" content="https://allowanyany.github.io/videos/2026-12-30-citrix-netscaler-94-sessions-zero-logins-and-a-leaked-target-list/thumb.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/rss+xml" title="Allow Any Any" href="https://allowanyany.github.io/videos/feed.xml">
+<style>:root{--ink:#0F1D2E;--ink2:#16283D;--paper:#F7F5F0;--text:#1B2533;--soft:#5A6778;--amber:#FFB547;--rule:#E2DED5}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--text);font:18px/1.65 Georgia,'Iowan Old Style','Palatino Linotype',serif}
+a{color:#0E5DA8}a:hover{color:var(--ink)}
+.top{background:var(--ink);color:#EAF0F6;padding:14px 20px}.top a{color:#EAF0F6;text-decoration:none;font:700 17px/1 system-ui,'Segoe UI',sans-serif;letter-spacing:.01em}
+.top a span{color:var(--amber)}
+main{max-width:720px;margin:0 auto;padding:36px 20px 64px}
+.kicker{font:600 13px/1.4 system-ui,'Segoe UI',sans-serif;color:var(--soft)}
+h1{font:800 clamp(28px,4.6vw,42px)/1.15 system-ui,'Segoe UI',sans-serif;letter-spacing:-.01em;color:var(--ink);margin:8px 0 18px}
+h2{font:750 23px/1.3 system-ui,'Segoe UI',sans-serif;color:var(--ink);margin:38px 0 8px}
+.lede{font-size:21px;line-height:1.55;color:var(--ink)}
+.video{position:relative;padding-top:56.25%;margin:22px 0 8px;background:#000;border-radius:6px;overflow:hidden}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.watch{font:600 15px/1.4 system-ui,'Segoe UI',sans-serif}
+.sources{margin-top:42px;padding-top:18px;border-top:1px solid var(--rule);font:15px/1.55 system-ui,'Segoe UI',sans-serif}
+.sources ol{padding-left:22px}.sources li{margin:6px 0}.sources .pub{color:var(--soft)}
+.note{margin-top:28px;font:14px/1.5 system-ui,'Segoe UI',sans-serif;color:var(--soft)}
+.list{list-style:none;padding:0;margin:24px 0 0}.list li{display:grid;grid-template-columns:200px 1fr;gap:18px;padding:18px 0;border-top:1px solid var(--rule)}
+.list li.no-img{grid-template-columns:1fr}.list img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:4px;background:var(--ink2)}
+.list h3{font:750 20px/1.3 system-ui,'Segoe UI',sans-serif;margin:0 0 6px}.list h3 a{color:var(--ink);text-decoration:none}.list h3 a:hover{text-decoration:underline}
+.list p{margin:0;font-size:16px;color:var(--soft)}
+.links{display:grid;gap:10px;margin:24px 0 32px}.lnk{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:14px 18px;border:1px solid var(--rule);border-radius:10px;color:var(--ink);text-decoration:none;background:#fff}
+.lnk:hover{border-color:var(--ink)}.lnk b{font:750 19px/1.2 system-ui,'Segoe UI',sans-serif}.lnk span{color:var(--soft);font-size:15px}
+.latest{padding-left:20px}.latest li{margin:6px 0}
+@media (max-width:600px){.list li{grid-template-columns:1fr}body{font-size:17px}}</style>
+</head>
+<body>
+<header class="top"><a href="https://allowanyany.github.io/videos/">Allow Any Any <span>·</span> Articles</a></header>
+<main>
+<div class="kicker">Exploited now · <time datetime="2026-12-30T16:19:56.897Z">December 30, 2026</time></div>
+<h1>Citrix NetScaler: 94 sessions, zero logins, and a leaked target list</h1>
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/ogYeRyhrlfI" title="Citrix NetScaler: 94 sessions, zero logins, and a leaked target list" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+<p class="watch"><a href="https://www.youtube.com/watch?v=ogYeRyhrlfI">Watch on YouTube</a></p>
+<h2>NetScaler auth bypass</h2>
+<p>December 24: 94 Citrix NetScaler gateways gave a valid session to someone who never logged in. Citrix had shipped the fix in August. If you run NetScaler Gateway or ADC, check your build against Citrix bulletin CTX696939 and patch. Then stay for what the attacker left on the open internet. It&#39;s why patching alone isn&#39;t enough.</p>
+<h2>The bug</h2>
+<p>The bug, CVE-2026-19490, is an authentication bypass through an alternate path. It&#39;s rated 9.3 out of 10 for severity. It needs no account and no user interaction, and it&#39;s on the US government&#39;s list of bugs used in attacks. Citrix published the fix on August 19, with no workaround. Rapid7 saw no exploitation that day. On September 3, sensors logged attempts matching public exploit code. CISA listed the bug on September 9, with a federal deadline of September 12.</p>
+<p>Affected builds: 14.1 before 14.1-73.32, and 13.1 before 13.1-63.21. FIPS builds are fixed at 14.1-73.32 FIPS. The 13.1 FIPS and NDcPP builds are fixed at 13.1-37.277. Your config decides exposure. On 14.1-43.56 and later, it takes a SAML action plus a Gateway or AAA virtual server. On 13.1-61.28 and later, a SAML action. On older builds, a Gateway or AAA virtual server alone is enough.</p>
+<h2>December 24</h2>
+<p>So who used it? On December 24, one operator ran public checkers and exploits against 9,337 NetScaler endpoints in 69 countries. 98 came back vulnerable, about 1 percent. 2,597 were patched. 4,718 had no SAML endpoint. 1,924 were inconclusive. Of the 98, 94 handed out a session without a login. 81 reached a StoreFront page. 9 switched to clientless VPN mode. In a relay test on fewer than a dozen, two gateways forwarded requests to outside websites.</p>
+<p>SOCRadar&#39;s read on those two: a gateway that relays requests for an attacker may also pass them to systems inside the network, although the files do not show that this happened. Then the operator picked six of those gateways and tried for root, using a separate NetScaler bug Citrix fixed in late September. It failed.</p>
+<h2>What&#39;s unverified</h2>
+<p>The headline on this story says 94 sessions in 8 seconds. How long did the checks actually take? About three minutes, 06:45 to 06:48 UTC. The 8-second figure is unverified. Nobody is named. The report is in Russian, and that doesn&#39;t establish nationality. SOCRadar suspects, with medium confidence and no direct proof, that an AI agent helped. The files show no data theft, ransomware or access sales.</p>
+<p>Remember what the operator left behind? Their working directory was open on the internet: scan results, exploit scripts, logs, and the vulnerable-gateway list. On December 25, at least 34 IP addresses downloaded that list. Anyone with that list can skip the scanning.</p>
+<h2>What to do</h2>
+<p>Monday&#39;s list. One: inventory every ADC and Gateway, including FIPS and NDcPP, against CTX696939. Two: upgrade to a fixed build. There&#39;s no workaround. Three: check the SAML and virtual server conditions for your build. If a box was unpatched, internet-facing and running the vulnerable SAML configuration on December 24, treat it as possibly on that list and check it. A model that predicts exploitation puts this bug&#39;s odds over the next 30 days at 74.24 percent, the top percentile.</p>
+<p>A patch doesn&#39;t show whether a session was already handed out. Run CISA&#39;s forensic triage. Look for sessions without a login, StoreFront access, clientless VPN mode and outbound relays. And patch the September NetScaler fixes this operator also probed.</p>
+<h2>Bigger picture</h2>
+<p>SOCRadar put it plainly: nothing in this operation was new. Public exploits, a four-month-old fix, a root payload that failed. Automation tests every address on a list. Being uninteresting protects no one. An unpatched NetScaler gets found whether anyone cares about you or not, so patch it and check what it already handed out. Config it. Allow it. Subscribe for the next one.</p>
+<section class="sources"><h2>Sources</h2><ol><li><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-19490" rel="nofollow noopener">Structured vulnerability data</a> <span class="pub">(NVD / CISA KEV / FIRST EPSS)</span></li><li><a href="https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html" rel="nofollow noopener">Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds</a> <span class="pub">(The Hacker News)</span></li></ol></section>
+<p class="note">This article is the script of the video. It was narrated with AI and every claim was checked against the sources above before publishing.</p>
+</main>
+</body>
+</html>
