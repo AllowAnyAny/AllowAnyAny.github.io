@@ -1,5 +1,15 @@
 [
  {
+  "slug": "2026-12-30-citrix-netscaler-94-sessions-zero-logins-and-a-leaked-target-list",
+  "title": "Citrix NetScaler: 94 sessions, zero logins, and a leaked target list",
+  "date": "2026-12-30T16:19:56.897Z",
+  "url": "https://allowanyany.github.io/videos/2026-12-30-citrix-netscaler-94-sessions-zero-logins-and-a-leaked-target-list/",
+  "description": "Citrix fixed an authentication bypass in NetScaler ADC and NetScaler Gateway on August 19, 2026.",
+  "youtubeId": "ogYeRyhrlfI",
+  "formatLabel": "Exploited now",
+  "image": "https://allowanyany.github.io/videos/2026-12-30-citrix-netscaler-94-sessions-zero-logins-and-a-leaked-target-list/thumb.jpg"
+ },
+ {
   "slug": "2026-12-30-rocket-sonicwall-movable-type-exploited-and-patching-isnt-enough",
   "title": "Rocket, SonicWall, Movable Type: Exploited, and Patching Isn't Enough",
   "date": "2026-12-30T14:00:00.000Z",
