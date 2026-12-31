@@ -1,5 +1,15 @@
 [
  {
+  "slug": "2026-12-31-papercut-ngmf-exploited-why-patching-isnt-enough",
+  "title": "PaperCut NG/MF exploited: why patching isn't enough",
+  "date": "2026-12-31T17:00:00.000Z",
+  "url": "https://allowanyany.github.io/videos/2026-12-31-papercut-ngmf-exploited-why-patching-isnt-enough/",
+  "description": "PaperCut warned on December 24 that attackers were chaining up to four new flaws against internet-reachable PaperCut NG/MF servers.",
+  "youtubeId": "rnZgff8pKHA",
+  "formatLabel": "Exploited now",
+  "image": "https://allowanyany.github.io/videos/2026-12-31-papercut-ngmf-exploited-why-patching-isnt-enough/thumb.jpg"
+ },
+ {
   "slug": "2026-12-31-task-manager-virus-its-a-windows-11-bug-and-its-fixed",
   "title": "Task Manager virus? It's a Windows 11 bug, and it's fixed",
   "date": "2026-12-31T14:00:00.000Z",
